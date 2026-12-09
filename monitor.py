@@ -9,7 +9,7 @@ import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, unquote, urlencode, urljoin, urlsplit, urlunsplit
 
 import feedparser
 import requests
@@ -76,7 +76,10 @@ def sitemap():
         pages = set()
         products = set()
         for url, entries in zip(maps, pool.map(locations, maps)):
-            (products if maps[url] == "products" else pages).update(entries)
+            if maps[url] == "products":
+                products.update(entry for entry in entries if urlsplit(entry).path.startswith("/products/"))
+            else:
+                pages.update(entries)
     return products, pages | {BASE + "/"}
 
 
@@ -111,10 +114,10 @@ def catalog(expected_urls):
     else:
         raise ValueError("商品ページ上限に達しました")
     # Compare paths to allow percent-encoded Japanese handles in the sitemap.
-    from urllib.parse import unquote
-    normalize = lambda urls: {unquote(urlsplit(url).path) for url in urls}
-    missing = normalize(expected_urls) - normalize(handles)
-    if not products or missing:
+    expected_paths = {unquote(urlsplit(url).path) for url in expected_urls}
+    actual_paths = {unquote(urlsplit(url).path) for url in handles}
+    missing = expected_paths - actual_paths
+    if not products or not expected_paths or missing:
         raise ValueError(f"商品一覧が不完全です（サイトマップとの差 {len(missing)} 件）")
     return products
 
