@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-09T15:21:39.896126+00:00",
+  "catalog_checked_at": "2026-12-09T17:00:39.231107+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -47,7 +47,13 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜ミニオン ボブ+ティム ムームードール / ティム\nhttps://i-bloom.shop/products/minions-moumoudoll-bob-2?variant=54382031962387",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "3c25a3390735bf918eb04f8877640bb008313584b6cd595c1fa95663a679b9b1",
@@ -136,7 +142,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "d974352332665aa6df92b8edbd7b632460395282d3261722710fcd9e0c6a9dcf",
+      "text": "d35f32acde53ff910406ccb36b9fe6c058c7e388a4c57ae32936eb26dc961435",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -191,7 +197,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "faa12d59745f2a89bd7a718362c881df473920185073b04f3069174b7a7fcf75",
-      "text": "f8d9990e51bc300e2093a648d53addda888b9379523792b57fb567b9aab78dc9",
+      "text": "b7ab7ccb5d6f12d3a70d44018ab8026ba205277f41a174c623e7198afff9ac81",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -236,12 +242,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "44bb4ca310fae6c234452678fa55774d21a1f7d52e97c2e667348b6e1dbda340",
+      "text": "0ea0d793e39993334c42fbcbefedb775ef7dc098e4fd5105b866d9ad6b66aa30",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "5d6f236901169e4732747364f1984392a5685008f1bf71c377516778ff58840a",
+      "text": "9001bb26a328520cad4432302608c39c4815afd240f247dc83c9e94a5835378e",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -3313,7 +3319,7 @@
       "url": "https://i-bloom.shop/products/minions-moumoudoll-bob-2",
       "variants": {
         "54382031962387": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "ティム"
