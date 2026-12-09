@@ -1,0 +1,43 @@
+name: Register iBLOOM Discord commands
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Register commands for the iBLOOM Discord server
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import pathlib
+          import urllib.error
+          import urllib.request
+
+          token = os.environ.get('DISCORD_BOT_TOKEN')
+          if not token:
+              raise SystemExit('DISCORD_BOT_TOKEN is missing')
+          url = 'https://discord.com/api/v10/applications/1580153859601334364/guilds/1580133575548993679/commands'
+          commands = json.loads(pathlib.Path('commands.json').read_text(encoding='utf-8'))
+          for command in commands:
+              request = urllib.request.Request(url, method='POST', data=json.dumps(command).encode(), headers={
+                  'Authorization': 'Bot ' + token,
+                  'Content-Type': 'application/json',
+                  'User-Agent': 'DiscordBot (https://github.com/dragonwesty0-sys/ibloom-monitor, 1.0)',
+              })
+              try:
+                  with urllib.request.urlopen(request, timeout=15) as response:
+                      saved = json.load(response)
+              except urllib.error.HTTPError as exc:
+                  error = json.load(exc)
+                  raise SystemExit(f'Discord HTTP {exc.code}, API code {error.get("code")}: {error.get("message")}')
+              if saved.get('name') != command['name'] or not saved.get('id'):
+                  raise SystemExit('Discord did not confirm command registration')
+              print('Registered /' + saved['name'])
+          PY
