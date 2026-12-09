@@ -151,7 +151,7 @@ def page_snapshot(url):
     response = get(url)
     if response.url.rstrip("/") != url.rstrip("/"):
         raise ValueError("ページがリダイレクトされました")
-    soup = BeautifulSoup(response.content, "html.parser")
+    soup = BeautifulSoup(response.content.decode("utf-8-sig"), "html.parser")
     main = soup.select_one("main, #MainContent")
     if main is None:
         raise ValueError("ページ本文がありません")
