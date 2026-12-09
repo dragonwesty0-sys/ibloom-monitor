@@ -46,7 +46,9 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "タイトル・本文を更新｜こいぬのポム\nhttps://i-bloom.shop/collections/character-pp"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "847ae9f443955676ddbc0f07f6dccf18cb5933dff2e0c251fc866521ffb52dc9",
@@ -405,8 +407,8 @@
     },
     "https://i-bloom.shop/collections/character-pp": {
       "images": "3ca453a3952289442585ee34d5af2d4c8201f04738c7ba6203f4a34437f33c8c",
-      "text": "809ac1ace32d0a66b8c8464bb6c8ce4d04cdfd734565feefe66f144f32bc3290",
-      "title": "„Āď„ĀĄ„Ā¨„Āģ„ÉĚ„É†"
+      "text": "73e832290886e814ad99302a92e3e3166a6f4ed08265e4f8028cf030dd6ce030",
+      "title": "こいぬのポム"
     },
     "https://i-bloom.shop/collections/character-ss": {
       "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
@@ -432,6 +434,161 @@
       "images": "7ef14e91022545104076b804a2d314b1a55d46f4f75332478746a9bc4689b920",
       "text": "a01fe908a136b8e1792bde4d0e140b1081d1d267fcba8aab4a85878bee79a97d",
       "title": "クジラのミリー"
+    },
+    "https://i-bloom.shop/collections/character-wp": {
+      "images": "9659cb423f45d7eae13bcf2f708c56492f058873d862b5f3d7e22d8dae483955",
+      "text": "3f8939997424068fd22ffdac959d282195be6aaca67abe344a668e886b29dcee",
+      "title": "生クリームプチ"
+    },
+    "https://i-bloom.shop/collections/chocolate_mint_collectuion": {
+      "images": "b88d9e973a1ffd3b6a0b8b5b68ac65765bc9a352a335c538ad2f847521a5e917",
+      "text": "14bb60d787e6adb2feedbe7a39f9a6b5c1fa5138eee6fe9183f2b05934a0d3c6",
+      "title": "コレクション: チョコミントコレクション"
+    },
+    "https://i-bloom.shop/collections/chracter-lg": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "55e3a0cfb50b46e2d981bcc69b3964aa991f55554032a060d540b7052b74fc8c",
+      "title": "ロリポップガール"
+    },
+    "https://i-bloom.shop/collections/collab": {
+      "images": "4abb44ca27cf70787064f5cac1565854c7e371b54eea727488508f894d5c68b0",
+      "text": "8278eb1029ed3c88dbf352f7158ae98d815427d9c2b8f396667ec82d60c8298e",
+      "title": "コレクション: コラボ商品"
+    },
+    "https://i-bloom.shop/collections/diner_collections": {
+      "images": "00a5266a6def3de47032414ca027bb20434df31cb75b6d25e6d4dafcc13671c5",
+      "text": "4fee722f8e3c71bebbac60e2171fb87a7fa72636f5d9831eab480743ac233136",
+      "title": "コレクション: ダイナーコレクション"
+    },
+    "https://i-bloom.shop/collections/fruitscollection": {
+      "images": "251f9950eef4fdedc1d3daa2c85d8ff090f8d17e1f01c4479111e46c9359575e",
+      "text": "270239096bcfbeae561f3e2a4c49e5e6bac4587a36a5fda05356bfc4ab7f5917",
+      "title": "コレクション: フルーツコレクション"
+    },
+    "https://i-bloom.shop/collections/halloween_collection": {
+      "images": "c6f818d2ae188ee1c241c133f68b2ad4e58d70b535e75d6f8d74ee3b0f133909",
+      "text": "42b7a586d3042d40e564204bf3ecdee8327c8a3dcae3b1dec99515abcb3b3c53",
+      "title": "コレクション: ハロウィン特集"
+    },
+    "https://i-bloom.shop/collections/heartwarming-animals": {
+      "images": "71a5b6de19d3569423f910b081875f770f53194216d3900ad3f7643268cf9731",
+      "text": "8214366ab0ac9943e66fae35145304b35de4f90d973950165d94c270f31d371b",
+      "title": "コレクション: ほっこり動物特集"
+    },
+    "https://i-bloom.shop/collections/ice-cream_collection": {
+      "images": "36d99272e23dd123474eb1e01fe2ce62752c46cdb65502b610592dc95b37aaa2",
+      "text": "122e389f850ca859c28535db01d0da8195e74165a0c54e8388872c90c7b85f6d",
+      "title": "コレクション: アイスクリームコレクション"
+    },
+    "https://i-bloom.shop/collections/japanese_summer": {
+      "images": "3efca2c377a01d2785c1fff9e647b530d28b690031350e6f12ee3f4da45b9c3e",
+      "text": "db4b590507b65a0ca0a4a4ea1c1bcc0dca1441e4cd0ce73556d3154af69213b4",
+      "title": "コレクション: 日本の夏🍧コレクション"
+    },
+    "https://i-bloom.shop/collections/korea-favcolor-collection": {
+      "images": "3a825347731bc87243eef529ed575129d146a14bd0bb5035ffacfb3e6b4e1956",
+      "text": "405e89e38c50640fdfa7d6bc5528f804f83c3519dbc368ce43ba159d6c5900d1",
+      "title": "コレクション: 韓国&推しカラーコレクション"
+    },
+    "https://i-bloom.shop/collections/low-price": {
+      "images": "2ca692920a6140f088d0f48babfebd4d86497965b5e0b58ae9788879bb294061",
+      "text": "153bbc202be4e986309a059662e64dc0a1b0ec2a4165624230f7d4c21f475243",
+      "title": "コレクション: 990円以下の商品（カプセルトイを除く）"
+    },
+    "https://i-bloom.shop/collections/marmo_card_present_2025": {
+      "images": "16d543eb021c6764fe5bddb5066a4d0f2735103f77f633004513b2deb9037871",
+      "text": "eb740c278b66cc28f86332bd0aa03dcea69dec2280c8137f160a0cb7c9aa53d6",
+      "title": "コレクション: 【先着でコレクションカードプレゼント！】マーモ コレクション"
+    },
+    "https://i-bloom.shop/collections/miniature": {
+      "images": "ecf89fb3a12255ed870f386a4e58423010ea7d779f8f5c2f019abbdfd98e4369",
+      "text": "81637aa3b9ec8269e739192f8038cbce586fbf563dcdceb8af5731e02507b613",
+      "title": "コレクション: いっしょに飾ろう！ミニチュア特集"
+    },
+    "https://i-bloom.shop/collections/minion_collection": {
+      "images": "d8758a2df9f8b34eb8c3af55e209c8863f6ee160ea2acf290544a62f0117525f",
+      "text": "8085574051c16e231916cc94159fd9d6d50f17f368b93befa2453a3580c7bb5b",
+      "title": "コレクション: ミニオンコレクション"
+    },
+    "https://i-bloom.shop/collections/minions-_campaign": {
+      "images": "16241930e3feb1a32ab10d0b52b5e3970d061493b338db8b215cac6853f30239",
+      "text": "5aa4bc75f1d5e53ac1fb09b57915eef65d1f70eea2f8df0b7ce97014bed7dfe1",
+      "title": "コレクション: 「ミニオン・パーク」エリア拡張記念！"
+    },
+    "https://i-bloom.shop/collections/monster": {
+      "images": "3bf3f5e7c5f3de39f26f65fe7f8d7e2d4574c28e87895d745b2c43ff64e12703",
+      "text": "631bdc6efd01fb6576796be4e7ab06e15d78fe1b49f11bbd11cfaad30b54eebc",
+      "title": "コレクション: モンスター・恐竜特集"
+    },
+    "https://i-bloom.shop/collections/narikiri-collection": {
+      "images": "f6afd4ee0b8035885fa2ffb5e1ceb950a7f5cbed9278498a7c1f93da6a747105",
+      "text": "bff11f3bf5596cedef478acef18ad2d2c00d0947bf30fa7f3f62f9b4a67548ec",
+      "title": "コレクション: なりきり食べ物キャラ&動物コレクション"
+    },
+    "https://i-bloom.shop/collections/new-items": {
+      "images": "461f00905d0fea479a6682eb732971843bdbdddfa7c1af364c07bebf7b60a892",
+      "text": "6759fb1c035fc0ade221fd7c254dd17bcfa72dcbf1bd18f8533439c9f9c713f3",
+      "title": "コレクション: 新商品"
+    },
+    "https://i-bloom.shop/collections/other-goods": {
+      "images": "29b9330ca4ce72a2ad06c42e76662f3052c328322dd32118a6ac3da8cbf85134",
+      "text": "34d21e3752a524ffe6ef578d3e5fb46dcfb264746435f5114dda5b8eb579d9ca",
+      "title": "コレクション: その他の商品"
+    },
+    "https://i-bloom.shop/collections/pastel_aurora_collection": {
+      "images": "891fda8d088eb27d1aa824dcce401401c2eea2a9720ad427487311e9d4c9cebb",
+      "text": "1e39860b0e07fdb42ea867b71f45116b3113bf3f51943c52ea58783ec0d6d965",
+      "title": "コレクション: ゆめかわパステル・オーロラ特集"
+    },
+    "https://i-bloom.shop/collections/pre-order-qr": {
+      "images": "a72f079974ce575ec06897bc32aa2f89b213e537a8fd4d3fe0a2876b865b09aa",
+      "text": "fe95c65e15287ad0b6836ee0f89cb743a2981befe022f15403d78b5ff4cbf6d7",
+      "title": "コレクション: ★12月以降発送 のご予約商品"
+    },
+    "https://i-bloom.shop/collections/r-anking": {
+      "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
+      "text": "1dd7419c76d56e6bbd45ff592437825a7c83c40b035ab1e0d3b048d55d04652f",
+      "title": "コレクション: 先週の人気ランキング"
+    },
+    "https://i-bloom.shop/collections/real-food": {
+      "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
+      "text": "066b3ccb34ae0ec0d47c1e5c5248630fa1a321ecd21f6a2c9b9fd658c80b89a6",
+      "title": "コレクション: リアルフード"
+    },
+    "https://i-bloom.shop/collections/restocked": {
+      "images": "7925d1afdbf03033956e179aa669dc1a3cd9d96c390d0293660b154942bfb991",
+      "text": "8f096251370c302eca721cb139e1cb5df6af98a21ea51e1e62065179b1fad9f1",
+      "title": "コレクション: 再入荷"
+    },
+    "https://i-bloom.shop/collections/spring-color": {
+      "images": "bd95057d5f1efb2ab01c886bcada885429a5ae8c5e1c32db758a0823c2c9edb8",
+      "text": "4d7e7f9f07fc9ca1622496e3b6cbabfa9a0551ee029121f45ca14507c323ade1",
+      "title": "コレクション: 春満開！サクラコレクション"
+    },
+    "https://i-bloom.shop/collections/surprise-egg-collection": {
+      "images": "d670b833bd1e62784c53837e1e7ec1d96172207d100868861c697da3d9798791",
+      "text": "dd8ddae9dc87eb5bc37e15b9e39432222e43196dd7fab75070b2d5d60b6a1b8a",
+      "title": "コレクション: サプライズエッグ★コレクション"
+    },
+    "https://i-bloom.shop/collections/thankyou_collection": {
+      "images": "c8649c2240ae321ab2b76d4bba73d99a79e843488a022ceb0a6f7055f5765bfc",
+      "text": "e2a78e793b5b8fd5e3c60e600313dc50ce748ceeb40309aa4bc5506dc5d4a91a",
+      "title": "コレクション: iBLOOMキャラクターコレクション"
+    },
+    "https://i-bloom.shop/collections/valentine-collection": {
+      "images": "406f3a731506680abff1c7a8917c9c6cefb94af743cb0f892c4a76d87b241f97",
+      "text": "f300a76c6a6673dc8b9c7cad48a649ebcb40f2d9719913884804a4c007099894",
+      "title": "コレクション: バレンタインコレクション"
+    },
+    "https://i-bloom.shop/collections/whiteday-collection": {
+      "images": "ed0baf9b7cca9322b2f6f9f1c10698fe8c7f403b667c089f3457f9cf77db7a5e",
+      "text": "1828195e6fdd98c8a092975347e8503abd6d478e31137485e87edb8b875ddfbb",
+      "title": "コレクション: ホワイトデー コレクション"
+    },
+    "https://i-bloom.shop/collections/xmas": {
+      "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
+      "text": "20554059ae83fd76bc6286916028b350899546c7b5200f566d63fc8f458ccc9e",
+      "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
       "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
