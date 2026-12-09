@@ -1,0 +1,503 @@
+{
+  "initial_pages": [
+    "https://i-bloom.shop/collections/character-uu",
+    "https://i-bloom.shop/collections/character-wc",
+    "https://i-bloom.shop/collections/character-wm",
+    "https://i-bloom.shop/collections/character-wp",
+    "https://i-bloom.shop/collections/chocolate_mint_collectuion",
+    "https://i-bloom.shop/collections/chracter-lg",
+    "https://i-bloom.shop/collections/collab",
+    "https://i-bloom.shop/collections/diner_collections",
+    "https://i-bloom.shop/collections/fruitscollection",
+    "https://i-bloom.shop/collections/halloween_collection",
+    "https://i-bloom.shop/collections/heartwarming-animals",
+    "https://i-bloom.shop/collections/ice-cream_collection",
+    "https://i-bloom.shop/collections/japanese_summer",
+    "https://i-bloom.shop/collections/korea-favcolor-collection",
+    "https://i-bloom.shop/collections/low-price",
+    "https://i-bloom.shop/collections/marmo_card_present_2025",
+    "https://i-bloom.shop/collections/miniature",
+    "https://i-bloom.shop/collections/minion_collection",
+    "https://i-bloom.shop/collections/minions-_campaign",
+    "https://i-bloom.shop/collections/monster",
+    "https://i-bloom.shop/collections/narikiri-collection",
+    "https://i-bloom.shop/collections/new-items",
+    "https://i-bloom.shop/collections/other-goods",
+    "https://i-bloom.shop/collections/pastel_aurora_collection",
+    "https://i-bloom.shop/collections/pre-order-qr",
+    "https://i-bloom.shop/collections/r-anking",
+    "https://i-bloom.shop/collections/real-food",
+    "https://i-bloom.shop/collections/restocked",
+    "https://i-bloom.shop/collections/spring-color",
+    "https://i-bloom.shop/collections/surprise-egg-collection",
+    "https://i-bloom.shop/collections/thankyou_collection",
+    "https://i-bloom.shop/collections/valentine-collection",
+    "https://i-bloom.shop/collections/whiteday-collection",
+    "https://i-bloom.shop/collections/xmas"
+  ],
+  "instagram": {
+    "latest": 1796776243,
+    "seen": [
+      "DgtS6f5BMya",
+      "DgtRWfkhD52",
+      "Dgpi-nEByqf",
+      "Dglkla2hm-I",
+      "DgY-CMhtNoo",
+      "DgW52RitBn_"
+    ]
+  },
+  "outbox": [],
+  "pages": {
+    "https://i-bloom.shop/": {
+      "images": "847ae9f443955676ddbc0f07f6dccf18cb5933dff2e0c251fc866521ffb52dc9",
+      "text": "1714dbb62315e5ea9eed3e727299d278fd3982b065263063e0fec59e83b638f3",
+      "title": ""
+    },
+    "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "37f98568a3c00ee0a40a614dff20165b748572ec5c457eb4684a180227668ef3",
+      "title": "毎月変わる！ミニひたしパンプレゼント！"
+    },
+    "https://i-bloom.shop/blogs/news": {
+      "images": "b08707871d698940a763381464f187ad52b7a499e983e1b3dae9731cfe422a9b",
+      "text": "a6d17029d0e5fc30b0557b9cf8f012069187ce9149c59a612a618a042356d7f0",
+      "title": "NEWS"
+    },
+    "https://i-bloom.shop/blogs/news/%E5%95%86%E5%93%81%E5%93%81%E8%96%84%E3%81%AE%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8-%E4%B8%80%E9%83%A8%E5%95%86%E5%93%81%E3%81%AE%E8%B3%BC%E5%85%A5%E5%88%B6%E9%99%90%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "ad055765407af9d56100dac13a12ec4bbfb9a163294dc37de43fbc74b67eb6de",
+      "title": "商品品薄のお詫びと、一部商品の購入制限に関するお知らせ"
+    },
+    "https://i-bloom.shop/blogs/news/20250411": {
+      "images": "0532c617503c67d8eee63f647fd37722819f31a8ea1ae3c101fe2f41141af99a",
+      "text": "859258d54ad156a89e8462a605f1a1c1de50a934eb44b7ccb93c71e6ed972099",
+      "title": "アイブルームキャラクターズ✨ 総選挙 開催中！"
+    },
+    "https://i-bloom.shop/blogs/news/20250825": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "5fb2299737ebf7e16c51b16e2255458c66d7b77af0cbf209fa4b1b4a171db1cb",
+      "title": "アメリカ向け配送に関する重要なお知らせ"
+    },
+    "https://i-bloom.shop/blogs/news/20250916": {
+      "images": "a0ba316b9652f89243529c6a76ccea7fd73f21393be51c8efee8ac923cc1d4ea",
+      "text": "09397648861e04ba5e98f3368d0087072185f62c75f534b9389da9b83a67e95c",
+      "title": "モッシュが大阪 HEP FIVE B1Fで新店OPEN!"
+    },
+    "https://i-bloom.shop/blogs/news/20260101": {
+      "images": "5dda10f19f7616c5a4a8600a73a4156969da2c4b43cde32872ee41563640a8ce",
+      "text": "55b7a9566eb30bbd3cea3b4ed5b0dfda561afac4fd5d4ffe89ce6cb023b854e8",
+      "title": "毎月変わるミニひたしパン！2026年12月は『パオ店主』をプレゼント！"
+    },
+    "https://i-bloom.shop/blogs/news/20260818": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "87aa05fde5eee825684fc317b2524a564153bc3ad0afb341462e31786950e4f7",
+      "title": "ホテル等の一時滞在先への配送受付終了のお知らせ"
+    },
+    "https://i-bloom.shop/blogs/news/20261101": {
+      "images": "1e020193ba33c03e5a67a051d909b5f1fba9d2ca08905276098728838670d7f5",
+      "text": "04892dca16d52210dae5ec089700deb274bb06fdba5a7738568d7ac1b7efa46d",
+      "title": "公式ショップ『モッシュ』原宿2店舗のご案内"
+    },
+    "https://i-bloom.shop/blogs/news/20261130": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "1b512499be24676ed288d387beeb3fc0499c4e6e91131c8cacbe5117d7246442",
+      "title": "【重要】一定期間ご利用の無い方へ、アカウント削除のお知らせ"
+    },
+    "https://i-bloom.shop/blogs/news/251020": {
+      "images": "8ece9e98b5e2f60e7befb29f41ecf74dd6d8bd0679a0d6cee949817ce928d505",
+      "text": "a291e5e8c0143e2aa270ff49a2bbf7017c329785b276b5b0b7839b1385abb91f",
+      "title": "コレクションカード プレゼントキャンペーン第3弾！（終了）"
+    },
+    "https://i-bloom.shop/blogs/news/261030": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "01c95f02abacbd4bb7f6aa6a8ddbc5df70a006c6bbc0aa333da1aee5a911a6ee",
+      "title": "【重要】iCloudメール（@icloud.com等）をご利用のお客様へ メール受信に関するお願い"
+    },
+    "https://i-bloom.shop/blogs/news/ibloom-instagram-cp": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "e1a1760ebefb540ec63a3c7581c165df2df37e965c77a122b17edf7b0a0355f7",
+      "title": "iBloom Instagramプレゼントキャンペーン 応募事項"
+    },
+    "https://i-bloom.shop/blogs/news/ibloom-xtwitter-cp": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "18d41bca41a13d2b8ff203978e38f8b4c42384959f4275df49cca0d79183739d",
+      "title": "iBloom X(Twitter)プレゼントキャンペーン 応募事項"
+    },
+    "https://i-bloom.shop/blogs/news/translation-function": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "6842256c7b1f766fa21b8239082fd1aa608e56a660c38b7eddc7640859bb3c10",
+      "title": "Bugs with the translation function ／ 翻译功能的问题"
+    },
+    "https://i-bloom.shop/collections/%E4%BC%9A%E5%93%A1%E5%B0%82%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8": {
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "text": "7d01b66999884cff84d9ab4e2fc39fa28a526f5438926a7e5d24ea6f02d262fb",
+      "title": "このページは特定会員専用のページです"
+    },
+    "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
+      "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
+      "text": "891b0a68d54bc806ab83c0d4437f9d9b0a4b837597f28b76ab9aac3ceb26b681",
+      "title": "コレクション: 1,001円〜2,000円"
+    },
+    "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
+      "images": "576975b9e892841ac4559ec6cf724741b5bb25e0b9477db704f3df58903eda03",
+      "text": "66ece30796629f9a8063282e009538f30980de207f40378a9dbad5b94fbfed7f",
+      "title": "コレクション: 2,001円〜3,000円"
+    },
+    "https://i-bloom.shop/collections/2024_ranking": {
+      "images": "715c11885365596a1d00b1dfc1638deb9b7b178840fdfe007a33be1ff41b14b2",
+      "text": "292088ce7e7ac9566d68a56fd16a8b5e23f782b2ecd0c6c4e1571507629db2d4",
+      "title": "コレクション: 2024 年間人気ランキング"
+    },
+    "https://i-bloom.shop/collections/2025-%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E5%95%86%E5%93%81%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0": {
+      "images": "55860c3d4989806711d92bc3ea35647ebbc0a0447ea54d5444a6d0a3fd83700e",
+      "text": "a187f6066e443fdbb739320e0ba08d507ba98231f0607c9af606ada775708499",
+      "title": "コレクション: 2025 ブラインド商品ランキング"
+    },
+    "https://i-bloom.shop/collections/2025-%E5%B9%B4%E9%96%93%E4%BA%BA%E6%B0%97%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0": {
+      "images": "1387f0ee4175fa8575bd3e2a2d38dfcde93b60d4886361be19c17012d3c5c9c8",
+      "text": "68105f3772586e83fc266bc24130ac4acb74f7bb3448936981c0c604da7c0a54",
+      "title": "コレクション: 2025 年間人気ランキング"
+    },
+    "https://i-bloom.shop/collections/2025_character_election": {
+      "images": "0aef22e0998735ea80a5b0ba7b0a820476031a7552788c0efd32fa231ae16933",
+      "text": "a9094bdbf7ada758b1260eb28381105e8ede239e8c4c0dda9b1eee1b67445368",
+      "title": "コレクション: 第5回アイブルームキャラクターズ総選挙！"
+    },
+    "https://i-bloom.shop/collections/2026_newyear_collection": {
+      "images": "4070b3b0cd89fe9b5c477256def4fc3ec7d07079e49e2b413efa9aa3ad90b1a6",
+      "text": "ad1bfc8fc1baaa28bc1ff79ca90afee8d4d9f954ef62fd2335c68f35bb27fbb8",
+      "title": "コレクション: New Year Collection!!🎍"
+    },
+    "https://i-bloom.shop/collections/2026october-01": {
+      "images": "e1d4ca8c6da4ba8df5bba32cd496d38832b2f714f2a974f29ab61d242fa951a7",
+      "text": "b8d671011700635cf2f716167684587094265ff5eb352f74731dee111f3c65ec",
+      "title": "コレクション: 10月新商品&再入荷 第1弾こちら★"
+    },
+    "https://i-bloom.shop/collections/3-001%E5%86%86": {
+      "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
+      "text": "eb2799f0cbe971f76f394b72de99aaeddb703ac341326e9236bb8c2608edbef0",
+      "title": "コレクション: 3,001円〜"
+    },
+    "https://i-bloom.shop/collections/500%E5%86%86": {
+      "images": "02498366c9d56e112ab700a5b461356e37010909690d55d34f61c51fa0a91852",
+      "text": "5002bc14ffe71948c810c93c58a2bb6ef5a90572fe56ac9d0ba6ab7128a2cefe",
+      "title": "コレクション: 〜500円"
+    },
+    "https://i-bloom.shop/collections/501%E5%86%86-1-000%E5%86%86": {
+      "images": "18b0d0e5cafd13f716c26b820312f0e77afa178adb084cd0bda0457f5fd41f96",
+      "text": "1b1728867ca59471c5a33c82e9d1d2df3e8522f43bd49c675be3bbe3f0599f50",
+      "title": "コレクション: 501円〜1,000円"
+    },
+    "https://i-bloom.shop/collections/all-items": {
+      "images": "283b06fcb0c7229626f9467909b9ac4b911bf7fc54e88312fa3dfa5b56b49fdc",
+      "text": "087853d7675aa734740028234f6b7d44fbbeb37f0d01aecd53c0f1f151c4bd42",
+      "title": "コレクション: すべての商品"
+    },
+    "https://i-bloom.shop/collections/ball-chain_collection": {
+      "images": "904bfa5a57dfe9742cab81445a327f44ebed3f12a697b27e6a288b2bbec488eb",
+      "text": "e7c3910d1eeb67f58c88025f7dee393cc8ff4791a139524a34b3fe3eb59bd11d",
+      "title": "コレクション: 一緒におでかけ！ボールチェーンつき特集"
+    },
+    "https://i-bloom.shop/collections/big-squishy": {
+      "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
+      "text": "b083a60e4ea8a379fad7b0555d3d77dec44e91038635cad495c8a448e49cf67b",
+      "title": "コレクション: Big Squishy"
+    },
+    "https://i-bloom.shop/collections/bread_collection": {
+      "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
+      "text": "f109cc12a4c9ee63cd62a202f842ed89d057b8289730951b251f2d70bbcd95f6",
+      "title": "コレクション: パン マルシェ"
+    },
+    "https://i-bloom.shop/collections/bread_collection2": {
+      "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
+      "text": "630839b8393a0acbdb79edec697f4153cf3074a84bb882c647dd7b367c012432",
+      "title": "コレクション: パン マルシェ vol.2"
+    },
+    "https://i-bloom.shop/collections/capsuletoy": {
+      "images": "87bf8c9fca46e21866c36be8e410649c2eecc1bbe515a7ee18eadfb234932fff",
+      "text": "51cfb6075473cd7343a743b5eaf7d8b789aedc16fb2a160791705a9d8652ecb4",
+      "title": "コレクション: カプセルトイ"
+    },
+    "https://i-bloom.shop/collections/card-puchi": {
+      "images": "8c5f61ce1fd27d4c7af9d5329a0694f4ed1f9428230ebee31ecaca2e00710d29",
+      "text": "60d06b6425d288411399e7ed176e3564ff2af2b2324078f709183c719743913f",
+      "title": "コレクション: 【先着でコレクションカードプレゼント！】プチ コレクション"
+    },
+    "https://i-bloom.shop/collections/cat-collection": {
+      "images": "90faf3a50fc5e76ec91ded5458d0d724bac5fec47062dd9e461eb0caae970f2a",
+      "text": "da72d173df58572cff9953ae82d5f427ea1ddd2fad342ce724bb87c07598c822",
+      "title": "コレクション: ねこの日コレクション"
+    },
+    "https://i-bloom.shop/collections/cats_collection": {
+      "images": "bc98ba82de9e62a7ddd93bbc626acb25b2f8931c0c8273259b51fd8781e2c5b1",
+      "text": "1d7d996bd7dc7f628131727f4deed707d286ed253a9a9e5c42e6e8aa0fbe37e9",
+      "title": "コレクション: ねこコレクション"
+    },
+    "https://i-bloom.shop/collections/chara-animals": {
+      "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
+      "text": "a93be347c56f2a987922fcf7253bd979a61d56cfc53e62ed4a0050f7dee5d417",
+      "title": "コレクション: キャラクター＆動物"
+    },
+    "https://i-bloom.shop/collections/chara_sweets": {
+      "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
+      "text": "5d6f236901169e4732747364f1984392a5685008f1bf71c377516778ff58840a",
+      "title": "コレクション: キャラスイーツ特集"
+    },
+    "https://i-bloom.shop/collections/character-ab": {
+      "images": "c273b2ae2135d03e7a1c13e9130495aa5367218d7cb9ebb2fea8564e14b70018",
+      "text": "e90b93b1d2402700672ceb32cc612840610020f1f785affad11e7bfb38b54d0f",
+      "title": "エンジェルバニー"
+    },
+    "https://i-bloom.shop/collections/character-ac": {
+      "images": "a6c1d712ef5c99d6dedf2af3f54d2e68ef864e74761c71a4b7178510728c5dce",
+      "text": "aaef58549b5e2f91f30ef31b629501342b35b492fe0ef95586ae04e0ac263f7f",
+      "title": "エンジェルキャットのシャボン"
+    },
+    "https://i-bloom.shop/collections/character-ag": {
+      "images": "85441d5109cdcab0b3ddf52422c66758773485679a182715d1c72db23ba9fc9c",
+      "text": "a73e1b2a5a7f250a62175a79f0fd6ad537fe83d36279fe357434dee0ab72820e",
+      "title": "エンジェルゴースト"
+    },
+    "https://i-bloom.shop/collections/character-ap": {
+      "images": "acefed170dd6aebd98e14d638e5b531f8f8a64f2ff7a3c8fb9500e680401e550",
+      "text": "ef2c5b0e718295695e4174955f66503c676fc44bbbc453d56cc0d2743772074b",
+      "title": "エンジェルパピー"
+    },
+    "https://i-bloom.shop/collections/character-at": {
+      "images": "41e785927ffa4c624f9130b32bd63ed1b098af3dc58f6c9b8774cfc25b7405be",
+      "text": "bb0d16903d68ad8f4cdc6789d9c3ec8ea25b429c2cee375927dc2b955d50e401",
+      "title": "エンジェルテディ"
+    },
+    "https://i-bloom.shop/collections/character-au": {
+      "images": "e2695ccd7b922dda62f0adbb709120745627b430026e34b94c86740c426fc446",
+      "text": "c36cd2765c3464b3dc337a98d8f8491bcff9df740fc26c3b0f48e8b1521be6fc",
+      "title": "エンジェルユニコーン"
+    },
+    "https://i-bloom.shop/collections/character-cb": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "4020f8e8e216c997b8c79b6ce491ae2352c3f11b6125c04fb9546209405dfc7a",
+      "title": "クラウドベア"
+    },
+    "https://i-bloom.shop/collections/character-cp": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "7f6882794c9adcac81a9c8b423d84d176daca7d64fc1eaea66d0fdda1f9416c7",
+      "title": "コットンキャンディパンダ"
+    },
+    "https://i-bloom.shop/collections/character-dc": {
+      "images": "9ad9166ce12f233aa0469504c6a270029e407cbf21bc29aa422cdfa08ac8b073",
+      "text": "758b8f88e8ee15d95455393d72d5f7c1096819197041dc58ce3e6225b9c312fa",
+      "title": "デビルキャット"
+    },
+    "https://i-bloom.shop/collections/character-ed": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "0ab177313f10a8112f8b4d217b98d5bbe0da23bc64b364c5c6240824edf2a61e",
+      "title": "エレクトリックドラゴン"
+    },
+    "https://i-bloom.shop/collections/character-ff": {
+      "images": "6136b5d925d1b6f0e9e0e1cbb6d96730938728f29cb855cf26528d321a2c84f0",
+      "text": "4bc0dab759b51887c9f44aa230b1fbac8f28f494404c111de0f6f809c631dd92",
+      "title": "フォクシーフォックス"
+    },
+    "https://i-bloom.shop/collections/character-fm": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "c4f4a153d9b1a986dd1f893fae707ffd1ae1fbd6ef33e4c851cdb55a7aaeabf1",
+      "title": "ふくもちまねきねこ"
+    },
+    "https://i-bloom.shop/collections/character-hb": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "e93bdb0130702e7cee11d952da8c5ea7aca540dc76b1613fca6bc26dfa8b60ba",
+      "title": "原宿ベア"
+    },
+    "https://i-bloom.shop/collections/character-hd": {
+      "images": "07734d33c00a3a40e57d64b4dd825b7d2a028f601535096342c26be2185fb647",
+      "text": "130d1daed8b8ebf945d686c884ba6dfdb77e896baa4e4614bc9aa59d1453df54",
+      "title": "原宿モンスターデゴラ"
+    },
+    "https://i-bloom.shop/collections/character-hl": {
+      "images": "c63efd0decedb58b681c01e5f5ea1b6a49c2c2f33337b5ca9d4361cf005b7457",
+      "text": "ffe5abaabcc58274347c5045e69c12f1a238b791b95f20e8b7ec41f38bfe88fb",
+      "title": "ハートのこじか ルー"
+    },
+    "https://i-bloom.shop/collections/character-ib": {
+      "images": "20f454733577e5a175158f182e84b18b3b7ebf1b62e96162b2d7cab1e8b74697",
+      "text": "7d5902731c959c76126b87d4c6581cdebb94d9539ab8f642ecedce6a1f3d31c1",
+      "title": "いっきんベーカリー"
+    },
+    "https://i-bloom.shop/collections/character-im": {
+      "images": "1aaef975c8a3a7c231d8a0404cce5d0811fba71e0a8072ea7f1729940ec88b06",
+      "text": "2c001746ca6dc84f7a9266a3cec1c35198331f42d0149390e37763cd263fdbf6",
+      "title": "アイスうさぎのメロウ"
+    },
+    "https://i-bloom.shop/collections/character-jk": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "095b4f3c45d9bb79e32c332fa9ac51b1f1cbad9ccc92dc1ded326c3b0f4d64f5",
+      "title": "宝石きつねのコン"
+    },
+    "https://i-bloom.shop/collections/character-ld": {
+      "images": "50d64f870bcb8ef84c92ffea6df8b16ee4fa601cbaefe6a214243dcafcb55d77",
+      "text": "82d78cc4ef20adb8e8e8bacbda94ef6089e1411228ac5ef8c3606f1b47de2559",
+      "title": "リトルドラゴンズ"
+    },
+    "https://i-bloom.shop/collections/character-lm": {
+      "images": "c48f332270c696b73d28ca34c99f952d35bdb6b87ecee8985a2a149d651e3245",
+      "text": "6b9669319146126ea57f9c5a69a79047070a557ee142f03c3e71a77cbb7f1905",
+      "title": "たれみみうさぎのマシュ"
+    },
+    "https://i-bloom.shop/collections/character-mb": {
+      "images": "02b72db600edb4fef76b7127a659c979ba5e1c8b2787f4583958f05141e853e1",
+      "text": "701177b528952bff67c2418ce040cb7b8eb7415061b7140f6e900f5466759eb7",
+      "title": "マシュマロベアのマーモ"
+    },
+    "https://i-bloom.shop/collections/character-mc": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "d77e8388ee4f77a0bc6319e6d5379e92ee6513ea090b897785e449551cf6d1d2",
+      "title": "マシュマロねこ"
+    },
+    "https://i-bloom.shop/collections/character-md": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "d89cb9e588f7b50326b91355120becbafba7f421869f5910ff71218272c81701",
+      "title": "マシュマロいぬ"
+    },
+    "https://i-bloom.shop/collections/character-mh": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "1c4ec5a8f25540405f18bb9d94553b40ddaa5e2fb11b7acd4ae56cc104a4582e",
+      "title": "マジカルヘッジホッグ"
+    },
+    "https://i-bloom.shop/collections/character-mm": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "0d62fb14dbd2a1c8f18681906dbc50ed2eda17babc062724c8bad9f652a74d9b",
+      "title": "ムームードール"
+    },
+    "https://i-bloom.shop/collections/character-mo": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "a124f99fe02e75c2f78e4aa0ef9fedd7a5b743795dac0d43b8669bb802207ffd",
+      "title": "マシュマロおばけ"
+    },
+    "https://i-bloom.shop/collections/character-mp": {
+      "images": "82cc392633c9d0fbde5763861bedacd934ab391a5e1116ccf4be948e877fa516",
+      "text": "a4029a39d76eb28fc5a852b6fe5f004ccbfab8d96c4fdd7a84a543495628000d",
+      "title": "ミケパン"
+    },
+    "https://i-bloom.shop/collections/character-mr": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "ec73bef2f2f75998cb77c1a914524f541f8e1e10924b947bc3b241ba2ea0c56b",
+      "title": "マシュマロうさぎ"
+    },
+    "https://i-bloom.shop/collections/character-nc": {
+      "images": "aa5552a7d352873a2067d74bfa928dee55eb498c386c06ecbd8bfa1224abf8d4",
+      "text": "4c791aad6c4fb07a4c457312329cb24b0beb855a38a08c1c55bb9a1f8d347145",
+      "title": "ニャンパンケーキ"
+    },
+    "https://i-bloom.shop/collections/character-om": {
+      "images": "f434dc9f9e2cb4d43c71e9df4bd2feabe20066acc4fcbe56608c3d3853e33c81",
+      "text": "44caf2b75fa10b508b161622f31918192b97c685dfc86862655d467e9c5a299f",
+      "title": "カワウソのもきゅ"
+    },
+    "https://i-bloom.shop/collections/character-ph": {
+      "images": "e931b1fb1945516c8a4d8c4bf9b042a2faf25b85389e1d9855d9b7c1adf3e503",
+      "text": "8486f699e0ce9d1cbc3470b37e6cec2e4ffaa19880049cb2384d306b4bf35a58",
+      "title": "パオパオ飯店"
+    },
+    "https://i-bloom.shop/collections/character-po": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "c9c4103930fec99c8999195a4fec94d31cc62162b6509aefff8f9c4976336a9e",
+      "title": "あっちこっちうんち"
+    },
+    "https://i-bloom.shop/collections/character-pp": {
+      "images": "3ca453a3952289442585ee34d5af2d4c8201f04738c7ba6203f4a34437f33c8c",
+      "text": "809ac1ace32d0a66b8c8464bb6c8ce4d04cdfd734565feefe66f144f32bc3290",
+      "title": "„Āď„ĀĄ„Ā¨„Āģ„ÉĚ„É†"
+    },
+    "https://i-bloom.shop/collections/character-ss": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "f369728431ed050777eb71fa13f1d8bc050f092efae96be97b5e7d3dc0ad75a5",
+      "title": "ひつじのシェラタン"
+    },
+    "https://i-bloom.shop/collections/character-tm": {
+      "images": "d198ed96d94a66f9c9e3c57bb744c52423c57d5f7832e84d2b05a1d0a76a18a3",
+      "text": "8d76e06549c2888cbf69dd8bd5cc619f2143913d1773891bf88cfbafffbc244d",
+      "title": "ティラノサウルスのモティ"
+    },
+    "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "9d273178faead4cd37f0a0737b9ed56473c3eb9186e6e21e86174a52c9d13481",
+      "title": "人気のキーワード"
+    },
+    "https://i-bloom.shop/pages/2025ranking": {
+      "images": "f791eec6a699e58021cc9cd2aa6727f59a5dbb966010676c8a24c0ee1b426bd9",
+      "text": "76da25d2f7c3303ea13d72650825a7f302f1a1009b5655c0174e9898413f2d7b",
+      "title": "2025 年間ランキング"
+    },
+    "https://i-bloom.shop/pages/about-points": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "25e8aa1c966a71223a27aefd556755ecc669bc7f875af75277630aeeed749ae0",
+      "title": "ポイントについて"
+    },
+    "https://i-bloom.shop/pages/about-us": {
+      "images": "ee1b7cceae94a6cfcde9e19562c80db117c643dd8394c84c884a7b73b764c55f",
+      "text": "c923ec401e8337fb3bada1a2bbfc9e82b677edc044175e3e57a344ed903a4fe3",
+      "title": "iBLOOM アイブルームについて"
+    },
+    "https://i-bloom.shop/pages/collab": {
+      "images": "e8fde0ed9da46daf4a8f205ca623e42415dd969454021883dcd5955c6fae1c61",
+      "text": "080879993eda9b2bc7c2462ffb66db299b512ec7dc99942d7b91ba6ffc826433",
+      "title": "Join the i-BLOOM SQUISHY OFFICIAL SHOP community"
+    },
+    "https://i-bloom.shop/pages/collection": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "d1599986e7d84e85f13e4c94be4d36b4cbeff9b152d27fb20ca8f8b607f389a8",
+      "title": "特集コレクション"
+    },
+    "https://i-bloom.shop/pages/contact": {
+      "images": "99eb3e368f49194e231f0381c9166f2680ac3779bef401906a0dd8e4568e8aca",
+      "text": "ff35cbe6de471aeeef4cc07579de96926f23f2ffa9f9e6e8f9b3c33a00d1ade8",
+      "title": "お問い合わせ"
+    },
+    "https://i-bloom.shop/pages/data-sharing-opt-out": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "32ffd05ed7280846abf433b4b2ad985deec678d6908f49ee4a1af020e213bba9",
+      "title": "プライバシーの選択"
+    },
+    "https://i-bloom.shop/pages/guideline": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "62baadf38ce7224dab8c14da55d83c877bf24090b5de8ab8bdce9a2de473a14d",
+      "title": "ガイドライン"
+    },
+    "https://i-bloom.shop/pages/legal-notice": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "4c54e2f79fdda96f46566903a2a8dadd188289ac390bcd327ba870e9b40837df",
+      "title": "特定商取引法に基づく表記"
+    },
+    "https://i-bloom.shop/pages/our-shop": {
+      "images": "ef718e98d0266cb441d478a0b691722628e4bf836f3e18ecd56defe5588fa225",
+      "text": "25be44d9da02c5d2dfb0b76296f83288a0a1e2d549c5ec9959ddc2a36229471a",
+      "title": "店舗"
+    },
+    "https://i-bloom.shop/pages/privacy-policy": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "56d5a6d488b0fc7c3221902149b97fa3b1494604c2f0734bd88ac55486e14e57",
+      "title": "プライバシーポリシー"
+    },
+    "https://i-bloom.shop/pages/q-a": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "b310ef2e359520b814ee4bc5b6544ffa455bababf4d5fe1483eef15467efc1b2",
+      "title": "Q&A"
+    },
+    "https://i-bloom.shop/pages/refund-policy": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "f9883e98a92ae0421af1b5ae122a3d9d35c4c3d00836882cd043bd784ac804d8",
+      "title": "返金ポリシー"
+    },
+    "https://i-bloom.shop/pages/shipping-charges": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "cdafd2fc1be1fbc7a7a983cf318e4a4db8b128936ce8cf8e46db63231d374a10",
+      "title": "送料・配送方法について"
+    },
+    "https://i-bloom.shop/pages/terms-of-service": {
+      "images": "8cfb808f75efd885edee1ce1c11a98b48ba14c8bea207218ef8571e80b0236d6",
+      "text": "797fade2e992f0912a26be94329f735de8b876c38872f1b6ab46d23bdfa8d7d0",
+      "title": "利用規約"
+    }
+  },
+  "pages_initialized": true
+}
