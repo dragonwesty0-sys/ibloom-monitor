@@ -47,13 +47,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜パン・ドゥ・マタン ミニ / バター\nhttps://i-bloom.shop/products/pain-du-matin-mini?variant=47413856534803",
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
-    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "76ec01221c9b3fc0888be1a525944960945fb41a5c8547b6ea16028bf0f459b4",
