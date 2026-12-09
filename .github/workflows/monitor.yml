@@ -4,6 +4,10 @@ on:
     - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
   workflow_dispatch:
     inputs:
+      report_result:
+        description: '変更がなくても結果をDiscordに送信する'
+        type: boolean
+        default: false
       test_notification:
         description: 'Discordに接続テストを送信する'
         type: boolean
@@ -35,3 +39,4 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           INSTAGRAM_RSS_URL: ${{ secrets.INSTAGRAM_RSS_URL }}
           TEST_NOTIFICATION: ${{ inputs.test_notification }}
+          REPORT_RESULT: ${{ inputs.report_result }}
