@@ -9,6 +9,7 @@ import threading
 import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, unquote, urlencode, urljoin, urlsplit, urlunsplit
 
@@ -295,6 +296,7 @@ def scan(state):
             if "products" in state:
                 messages.extend(product_changes(state["products"], products))
             state["products"] = products
+            state["catalog_checked_at"] = datetime.now(timezone.utc).isoformat()
             print(f"ショップ: {len(products)} 商品、{sum(len(p['variants']) for p in products.values())} バリエーション")
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             print(f"::warning::商品取得失敗 ({type(exc).__name__}): "
@@ -366,8 +368,22 @@ def run():
             deliver(state)
         elif not os.environ.get("DISCORD_WEBHOOK_URL"):
             print("::warning::Discord未接続。検知した変更は送信待ちとして保存します")
+    if not dry_run and os.environ.get("REPORT_RESULT") == "true":
+        summary = f"更新 {len(messages)} 件" if messages else "更新なし"
+        if errors:
+            fields = ["ショップページ" if item.startswith(BASE) else item for item in errors]
+            summary = f"確認できた範囲の{summary}\n取得できなかった項目: {', '.join(dict.fromkeys(fields))}"
+        notify("✅ iBLOOM 手動チェック完了\n" + summary)
     return bool(errors)
 
 
 if __name__ == "__main__":
-    sys.exit(run())
+    try:
+        sys.exit(run())
+    except Exception:
+        if os.environ.get("REPORT_RESULT") == "true":
+            try:
+                notify("⚠️ iBLOOM 手動チェックが失敗しました。GitHub Actionsの履歴を確認してください。")
+            except Exception:
+                print("::warning::失敗のDiscord通知を送信できませんでした", file=sys.stderr)
+        raise

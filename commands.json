@@ -1,0 +1,22 @@
+[
+  {
+    "name": "更新",
+    "description": "iBLOOMの更新を確認する",
+    "type": 1
+  },
+  {
+    "name": "商品",
+    "description": "iBLOOMの商品名、価格、在庫、公式リンクを検索する",
+    "type": 1,
+    "options": [
+      {
+        "name": "商品名",
+        "description": "商品名や種類の一部",
+        "type": 3,
+        "required": true,
+        "min_length": 1,
+        "max_length": 60
+      }
+    ]
+  }
+]
