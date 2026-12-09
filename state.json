@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-09T10:08:06.226528+00:00",
+  "catalog_checked_at": "2026-12-09T10:18:18.299365+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -47,11 +47,17 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜パン・ドゥ・マタン ミニ / バター\nhttps://i-bloom.shop/products/pain-du-matin-mini?variant=47413856534803",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "76ec01221c9b3fc0888be1a525944960945fb41a5c8547b6ea16028bf0f459b4",
-      "text": "29f9e787598cd198be0387ec36cbae981b8fdf09472227e7129a01cc095132ea",
+      "text": "0c9a5f263680259f1a43cf8b4f584f8dce2a6a5611c2aeeb8f12747a2a3eb078",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -191,7 +197,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "a299d2470da470317412af1f209e1fe4ff96d6abb98d3916187ae13f7caf96d7",
-      "text": "78655dd4864ca8af8d87555e3898ef96eca1be144a1b0164da11da9bcc5b4f14",
+      "text": "8e81084b15511d728118e6639c324d9a4cb5d7f3a60be6414462b53eb98114e4",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -206,12 +212,12 @@
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "cd4a5a7ad535dd62089af3f71a452486a883048feb379715915eed37faa77d2d",
+      "text": "b2d7cf93269bd4ef4ea690fcf429eef48e0d0e14e79702dc3a105e3decadfe29",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "92289e2098aeb4f7cfc5493c6f9e44039edb83fe36845b568f767481441db735",
+      "text": "1ca01892f3517a917e9a47cdf58b14660c5ada5deb781da0d1adbb91ebf1bcb8",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -4703,7 +4709,7 @@
       "url": "https://i-bloom.shop/products/pain-du-matin-mini",
       "variants": {
         "47413856534803": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "バター"
