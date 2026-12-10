@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-10T17:03:15.066065+00:00",
+  "catalog_checked_at": "2026-12-10T18:29:00.583038+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,7 +48,16 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜メロンパン　クイーン / Default Title\nhttps://i-bloom.shop/products/melon-bread-queen?variant=53846464954643",
+    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c1ef6460ed3815addd9f25ec52265d32b74f366f1c47bedf00b1174c2682d178",
@@ -172,12 +181,12 @@
     },
     "https://i-bloom.shop/collections/2026october-01": {
       "images": "e1d4ca8c6da4ba8df5bba32cd496d38832b2f714f2a974f29ab61d242fa951a7",
-      "text": "815b08a3d728fe49107bb94c33af8387f56158eacc69f36e035e086eb13a7be7",
+      "text": "bacb255e696282e236fb80d6c44626c6680cfab471f312d073ab72ce5aeccf8a",
       "title": "コレクション: 10月新商品&再入荷 第1弾こちら★"
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "9fac6836a777107aaab76d3722c0746609512e10fe2c289865b3da93dbe56057",
+      "text": "ac0b14ba6f0cfece2704ad7c623ac3e80326aafcd880188add39b1c908779403",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -192,7 +201,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "333795c70169068a58674945af81f5cb23c3864a2dda801d9c8719ee4c227bf9",
-      "text": "c381d8fb3d7301f8582d1b0c7ac2adbe54b777e41c95a9966359087d23de3b36",
+      "text": "d2302d922cbb39b4f10a45c49ba012f41e652af66312a3f7948ed866a0874c4e",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -202,17 +211,17 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "ab718a716ac8404219f931c44b3c1231d6c2659cd14e075944cd8ed036648f5d",
+      "text": "6fd17319e9754ed01ed3739060125b160c49da7f57087ad7714a8396b624f276",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "16e817300cfa92bc7a810c0cba3cbeaec783ee8174f8a8a91568c0f8505642eb",
+      "text": "9ef675236043df079bacdf610c0f768f9d73045f0a782c44ea3e32cef49deb0c",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "6e231c9d3d088b020fa8d469e62f11196290a516b84d405744545f7e476306f6",
+      "text": "d331b7fe77eabb7e4fd3a92852ad95d9980218e1ba753449c851b6b4f5665554",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -552,7 +561,7 @@
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "258f194efd7275e4029ae1e9ab853c05ed5a19bde4410ca81a3bedfde6f10697",
+      "text": "410a0e0640362b9219a4942eec571e7365780af5eaa12cf6eb4ea8371e2189b1",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
@@ -2326,7 +2335,7 @@
       "url": "https://i-bloom.shop/products/melon-bread-queen",
       "variants": {
         "53846464954643": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "Default Title"
