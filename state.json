@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-10T10:26:07.990790+00:00",
+  "catalog_checked_at": "2026-12-10T12:03:03.249770+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,24 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜もっちりだるま / マーモ（苺）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822857478419",
+    "売り切れ｜メロンパン　クイーン / Default Title\nhttps://i-bloom.shop/products/melon-bread-queen?variant=53846464954643",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "69889e8de4c39f6b96c69ad4fc17d5419bd1edd0aec6e71901f10e3c5aafe24f",
-      "text": "b06281b2c4eb20185ec9001c9ada26e02b7763fb9f90b32ce2d52dcb77248206",
+      "text": "dc8c1a5757581f579fd885e621e14ec5b830988d4d40b14fe68ed6c8e891aae0",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -172,12 +185,12 @@
     },
     "https://i-bloom.shop/collections/2026october-01": {
       "images": "e1d4ca8c6da4ba8df5bba32cd496d38832b2f714f2a974f29ab61d242fa951a7",
-      "text": "815b08a3d728fe49107bb94c33af8387f56158eacc69f36e035e086eb13a7be7",
+      "text": "bacb255e696282e236fb80d6c44626c6680cfab471f312d073ab72ce5aeccf8a",
       "title": "コレクション: 10月新商品&再入荷 第1弾こちら★"
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "2383dccc5ecd868379e6914604a2a34bef2c854e09dc2a17b2d7a88a08d3bb7b",
+      "text": "c9524b81bf500581e389f2ac6af132041c9ac10b429a9acee799ae9f9d2d5d4e",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -192,7 +205,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "333795c70169068a58674945af81f5cb23c3864a2dda801d9c8719ee4c227bf9",
-      "text": "29dcf820ddab7fb2febdf132c647212da38cb4319802f3508c0c43806b3b0bef",
+      "text": "158bc047cf438c88d851251a961ee0d6093c73f399a3428f02fafca5e77f8391",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -202,17 +215,17 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "55a0be790c56a774902fe85c3ada9efe3f18b292880cdc3945d0430402a1ba68",
+      "text": "df44d501cb061fc769e230d5ccd7662d2b053a4dd667e7f8075325ebf0cb268c",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "16e817300cfa92bc7a810c0cba3cbeaec783ee8174f8a8a91568c0f8505642eb",
+      "text": "9ef675236043df079bacdf610c0f768f9d73045f0a782c44ea3e32cef49deb0c",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "6e231c9d3d088b020fa8d469e62f11196290a516b84d405744545f7e476306f6",
+      "text": "d331b7fe77eabb7e4fd3a92852ad95d9980218e1ba753449c851b6b4f5665554",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -547,17 +560,17 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "999dde7005737536fca12952378bbb689728eb1999b59f00b7d319b0346dd582",
+      "text": "ddf05d2cccbc5df2d806fb077d95a6d055c6ecd4874d6ad349227dac98c999b6",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "a55675eeab9905b6ded93b05aa2e4c9716bded10b8df76a029a19a574ce59247",
+      "text": "fdbecba38fbd68fec0a52e9700416616da1e3a9ec82040063a10b4d7bba98f59",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "ee047f043a4bee5c0f09056858e77d25d5b007aa01f31cd014694dbc20d1349b",
-      "text": "09afa8549349288b9e1c54fea3148ed301904df3c37769b71bf32e08f4c2975c",
+      "text": "66760f92d13ac819023232a5292e816e4ad9b8b8478f912d645221751f33880c",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2294,7 +2307,7 @@
       "url": "https://i-bloom.shop/products/mocchiri-daruma-2",
       "variants": {
         "53822857478419": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "マーモ（苺）"
@@ -2326,7 +2339,7 @@
       "url": "https://i-bloom.shop/products/melon-bread-queen",
       "variants": {
         "53846464954643": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "Default Title"
