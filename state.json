@@ -47,21 +47,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜もっちりだるま / マーモ（福）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822857511187",
-    "本文・画像を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文・画像を更新｜コレクション: 2024 年間人気ランキング\nhttps://i-bloom.shop/collections/2024_ranking",
-    "本文を更新｜コレクション: 2025 年間人気ランキング\nhttps://i-bloom.shop/collections/2025-%E5%B9%B4%E9%96%93%E4%BA%BA%E6%B0%97%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
-    "本文を更新｜コレクション: 第5回アイブルームキャラクターズ総選挙！\nhttps://i-bloom.shop/collections/2025_character_election",
-    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文・画像を更新｜コレクション: ねこの日コレクション\nhttps://i-bloom.shop/collections/cat-collection",
-    "本文を更新｜コレクション: ねこコレクション\nhttps://i-bloom.shop/collections/cats_collection",
-    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
-    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
-    "本文を更新｜コレクション: iBLOOMキャラクターコレクション\nhttps://i-bloom.shop/collections/thankyou_collection",
-    "本文を更新｜2025 年間ランキング\nhttps://i-bloom.shop/pages/2025ranking"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "bde95e7ecfd821c9ec53ae28eda23c5aa234b7a5742282fa5a73d32cbbdcc325",
