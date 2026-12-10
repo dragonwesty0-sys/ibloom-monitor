@@ -48,14 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜もっちりだるま / マーモ（苺）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822857478419",
-    "本文・画像を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
-    "本文を更新｜iBLOOM アイブルームについて\nhttps://i-bloom.shop/pages/about-us"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c1ef6460ed3815addd9f25ec52265d32b74f366f1c47bedf00b1174c2682d178",
