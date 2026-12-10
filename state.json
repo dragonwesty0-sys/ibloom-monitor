@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-10T21:09:17.069107+00:00",
+  "catalog_checked_at": "2026-12-10T22:23:55.259002+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜マーモのくつした / ピンクくつした\nhttps://i-bloom.shop/products/marmo-sox?variant=67999533695251",
+    "売り切れ｜パオパオ飯店 / ギョウザさん\nhttps://i-bloom.shop/products/paopao-restaurant?variant=50758486032659",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "新規掲載｜品質・安全性への取り組み\nhttps://i-bloom.shop/blogs/news/qualitysafety",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c1ef6460ed3815addd9f25ec52265d32b74f366f1c47bedf00b1174c2682d178",
-      "text": "5e843fd727be77782152fc7afec6eb04cf5ef9936b41b744b08f00ea22f0142b",
+      "text": "e9d47f6a786c1906391b3fe73a81ed0759b6b71479b0f42c778ae2c9e30179d6",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -125,6 +134,11 @@
       "text": "18d41bca41a13d2b8ff203978e38f8b4c42384959f4275df49cca0d79183739d",
       "title": "iBloom X(Twitter)プレゼントキャンペーン 応募事項"
     },
+    "https://i-bloom.shop/blogs/news/qualitysafety": {
+      "images": "51ffea44672f18873af21b71193a5c74ec665249936690b68b21c0494e849ab6",
+      "text": "d36ea2ab903c5b2723167b4bab44da07b2f7d5c976f2b4079283d045b245dc13",
+      "title": "品質・安全性への取り組み"
+    },
     "https://i-bloom.shop/blogs/news/translation-function": {
       "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "text": "6842256c7b1f766fa21b8239082fd1aa608e56a660c38b7eddc7640859bb3c10",
@@ -137,7 +151,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "745eea419f833afec7ecf89f941e4ed54d7f34f3a64490b68fcff3d275a93612",
+      "text": "93d56cde2890a13720dc076d63847b8255a32455cdfad6ce79b350104081ad4d",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -192,7 +206,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "333795c70169068a58674945af81f5cb23c3864a2dda801d9c8719ee4c227bf9",
-      "text": "d2302d922cbb39b4f10a45c49ba012f41e652af66312a3f7948ed866a0874c4e",
+      "text": "f673d24719090ffb5847ac04f620600e96edbaac8f396de0e3d574acde02130e",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -547,7 +561,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "a23284f2b92dd99be50a0893cb99f4f56afd98aa3dbe865111ebe70c424bb025",
+      "text": "1c269abc0cf5cb8f560c0efc0dc285f54384132caea8af358e25a06c5546205c",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -587,7 +601,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "40cbc80b63662b7c3a24b2942f87ce1310650483a2e5f42e6b8013fcf9a7a490",
+      "text": "20554059ae83fd76bc6286916028b350899546c7b5200f566d63fc8f458ccc9e",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -1724,7 +1738,7 @@
       "url": "https://i-bloom.shop/products/marmo-sox",
       "variants": {
         "67999533695251": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "ピンクくつした"
@@ -8570,7 +8584,7 @@
           "title": "パオ店主"
         },
         "50758486032659": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1518",
           "title": "ギョウザさん"
