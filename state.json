@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-10T04:28:15.116793+00:00",
+  "catalog_checked_at": "2026-12-10T06:17:07.444341+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -47,11 +47,16 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜もっちりだるま / マーモ（福）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822857511187",
+    "売り切れ｜ミニオン ボブ+ティム ムームードール / ティム\nhttps://i-bloom.shop/products/minions-moumoudoll-bob-2?variant=54382031962387",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "294292931a3dda70a7ed2bbfc52f0b9abfb9e9be5ff756bfee79d81df8e954e0",
-      "text": "25da67577c10d5bf6330b8c875cdee43dc1498439d352f26f1d92524612cf650",
+      "images": "7f47583183c2d927383f58995618731811edd6fb1300811ea9e376193862b0a1",
+      "text": "65f5f95d52cd7378f700b3920729dfabfa67d1380f80102562d8558277e201fe",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -190,8 +195,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "5f3944cc692a2b305cefb7922e348f9d25501135bf821170877405ea8502e63d",
-      "text": "d63a04e31788f348eb534e8b74061fb20d6bd1e24d0aa6a967186b1db00036f8",
+      "images": "f4dcaf53d10598f24f183323c563dc9a06b4be901bf14aa4a68e3928c54508a0",
+      "text": "4d68b46c7eedadd01b0d480004f824b1342905cb48978061dfa04af45cbdaf76",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -2299,7 +2304,7 @@
           "title": "マーモ（苺）"
         },
         "53822857511187": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1298",
           "title": "マーモ（福）"
@@ -3313,7 +3318,7 @@
       "url": "https://i-bloom.shop/products/minions-moumoudoll-bob-2",
       "variants": {
         "54382031962387": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "ティム"
