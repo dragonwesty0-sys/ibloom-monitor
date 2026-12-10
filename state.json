@@ -47,12 +47,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "再入荷｜もっちりだるま / マーモ（福）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822857511187",
-    "売り切れ｜ミニオン ボブ+ティム ムームードール / ティム\nhttps://i-bloom.shop/products/minions-moumoudoll-bob-2?variant=54382031962387",
-    "本文・画像を更新｜\nhttps://i-bloom.shop/",
-    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "7f47583183c2d927383f58995618731811edd6fb1300811ea9e376193862b0a1",
