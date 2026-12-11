@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-11T00:48:29.097637+00:00",
+  "catalog_checked_at": "2026-12-11T02:33:12.085080+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,7 +48,9 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜プチもなか / プチもなか（白）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248360723"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c1ef6460ed3815addd9f25ec52265d32b74f366f1c47bedf00b1174c2682d178",
@@ -2861,7 +2863,7 @@
       "url": "https://i-bloom.shop/products/puchi-monaka",
       "variants": {
         "54069248360723": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1298",
           "title": "プチもなか（白）"
