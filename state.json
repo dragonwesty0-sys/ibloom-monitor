@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-11T10:58:35.211305+00:00",
+  "catalog_checked_at": "2026-12-11T12:20:50.182889+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,7 +48,9 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜パオパオ飯店 / パオ店主\nhttps://i-bloom.shop/products/paopao-restaurant?variant=50758485999891"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "b47764aaf1ee6a3b4bad573e00604693f258022757d59fbca6091f8f439768d4",
@@ -8569,7 +8571,7 @@
       "url": "https://i-bloom.shop/products/paopao-restaurant",
       "variants": {
         "50758485999891": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1628",
           "title": "パオ店主"
