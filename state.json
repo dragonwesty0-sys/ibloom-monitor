@@ -48,10 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "画像を更新｜\nhttps://i-bloom.shop/",
-    "本文・画像を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "b47764aaf1ee6a3b4bad573e00604693f258022757d59fbca6091f8f439768d4",
