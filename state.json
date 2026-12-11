@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-11T22:01:35.319714+00:00",
+  "catalog_checked_at": "2026-12-11T23:07:12.771563+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,7 +48,13 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜プチもなか / いちごプチもなか（ピンク）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248393491",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "b47764aaf1ee6a3b4bad573e00604693f258022757d59fbca6091f8f439768d4",
@@ -142,7 +148,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "6473cd97897ea4b28a40636a4c68c7050b8a1839c7cc91f4cf2b2d43f707ad1c",
+      "text": "1de391bed85f379c489266ec7ae53eb52c2dbab452a914b2c29422fa9d641cfc",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -197,7 +203,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "f102cdb40d14689bdfc41e1eb4ed39038780df97984ee2b6e84d80bc2110e70f",
-      "text": "de6490328bee18582504292e57de284834c1da8b6e426cf62a0fa9d19f767416",
+      "text": "1086f27ce619bc71b41bdc8c6eefbfc0308d91cd4ace65cf50cf4b6eb72fe21f",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -242,12 +248,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "762707108bedf236d39544251e716fbd4f0de32faa2e98a0cc3226415808722c",
+      "text": "e90cb4a9ac772bcb3969cbb00cf4940a6d49a1135d55412a1a81351844a10853",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "9001bb26a328520cad4432302608c39c4815afd240f247dc83c9e94a5835378e",
+      "text": "02396194af67c4f1141a569bb334d1a3604ed0f009d098349b50d8dda310e24d",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -2867,7 +2873,7 @@
           "title": "プチもなか（白）"
         },
         "54069248393491": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "いちごプチもなか（ピンク）"
