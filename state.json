@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-11T14:05:44.887725+00:00",
+  "catalog_checked_at": "2026-12-11T15:40:44.923785+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,23 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜［サプライズエッグ］はむたま / 単品（1個）\nhttps://i-bloom.shop/products/baby-hamster-surprise-egg-2?variant=68015453077779",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: 501円〜1,000円\nhttps://i-bloom.shop/collections/501%E5%86%86-1-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: ほっこり動物特集\nhttps://i-bloom.shop/collections/heartwarming-animals",
+    "本文を更新｜コレクション: 990円以下の商品（カプセルトイを除く）\nhttps://i-bloom.shop/collections/low-price",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: サプライズエッグ★コレクション\nhttps://i-bloom.shop/collections/surprise-egg-collection"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "b47764aaf1ee6a3b4bad573e00604693f258022757d59fbca6091f8f439768d4",
-      "text": "a2ea5a8c04772321ad01ef43bdfff1c9ed7570f0d4d9d670cdb39fa0e9d1387b",
+      "text": "06ef3c5941fe203a902eab77278ff4c66f195d808ab3caa6f1d8d34d148b8feb",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -182,7 +194,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "482ed85bd9fe6d21b9470826af7213c579f4a15aa671d1f05e14920a8ac38cee",
+      "text": "25dfdf3bff864200ed310371919621acea31fb4f90b600906a10c2f148ac6881",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -192,12 +204,12 @@
     },
     "https://i-bloom.shop/collections/501%E5%86%86-1-000%E5%86%86": {
       "images": "18b0d0e5cafd13f716c26b820312f0e77afa178adb084cd0bda0457f5fd41f96",
-      "text": "1f59276e96401342ea00d36082640c5734a1e7b125399a77fdd459d7d8a98916",
+      "text": "19719f2c9aecea369470ba4f70aa0f3c5c9e3897bd0f141a9ce0c353f38aa4cd",
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "f102cdb40d14689bdfc41e1eb4ed39038780df97984ee2b6e84d80bc2110e70f",
-      "text": "227709f8b5c5740bffdc8ac516720d44abdbc1c188dd7c2ab026818a30451350",
+      "text": "df314cec2aea8e46f80caed2b47f75da40d295872b4068df55ff3130202c1d1c",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -242,7 +254,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "8045ecdf3dde1ab991e3105258903edb56b13a43972d25e6a8cbe1499d33d9dd",
+      "text": "7fdb38d01e13f3adb75676e159a05c05ecdde7a3f8dc9d21fab5a490d8ba1631",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -477,7 +489,7 @@
     },
     "https://i-bloom.shop/collections/heartwarming-animals": {
       "images": "71a5b6de19d3569423f910b081875f770f53194216d3900ad3f7643268cf9731",
-      "text": "aaf28ee4c26a02961c5020ebaa517911269317ea8489bb8df025bb2138db2568",
+      "text": "fac3b18cc8da0c7c8d3506f952880f8b4a5f65038c8b54d918a7b2a26a22ba4c",
       "title": "コレクション: ほっこり動物特集"
     },
     "https://i-bloom.shop/collections/ice-cream_collection": {
@@ -497,7 +509,7 @@
     },
     "https://i-bloom.shop/collections/low-price": {
       "images": "2ca692920a6140f088d0f48babfebd4d86497965b5e0b58ae9788879bb294061",
-      "text": "28d9365cd5c6fb5e4872593bdc060751e8622ddaa9f796659fa574cc742d109a",
+      "text": "821fa18caad7ff1e464a7382d971e6e554b5b6200cf09799d7cd6b2832c76d86",
       "title": "コレクション: 990円以下の商品（カプセルトイを除く）"
     },
     "https://i-bloom.shop/collections/marmo_card_present_2025": {
@@ -552,7 +564,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "9e3270ab934049cfbf7835a527e4d741582a1b2ccd690651b7113ac030d4de06",
+      "text": "99d3531208fbc07ca20945661efa4e92f90b7d0d57439414106c2424b2af2362",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -562,7 +574,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "a43c2ac67809abfd2457646729d6a7c0b86934bfbc21f5bbc34b003e8797ecc8",
-      "text": "b10678b428c615e928b11261ccbc3267d5ccdb73b5c5b52f1664d7e3d91f3772",
+      "text": "b54ddb7dcc1f3c76c04ec0fe81c45d59ff1591891bbd950544910be44acae979",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -572,7 +584,7 @@
     },
     "https://i-bloom.shop/collections/surprise-egg-collection": {
       "images": "d670b833bd1e62784c53837e1e7ec1d96172207d100868861c697da3d9798791",
-      "text": "7fec19c37555236690f4ba0d2b9ebdc409252f0803052fb7f1d767d0afd4991a",
+      "text": "e550a0ed9aae8d1f1088119ca8a23ddc23f98a0bd3817c1b10a6d0096f4f8087",
       "title": "コレクション: サプライズエッグ★コレクション"
     },
     "https://i-bloom.shop/collections/thankyou_collection": {
@@ -7467,7 +7479,7 @@
       "url": "https://i-bloom.shop/products/baby-hamster-surprise-egg-2",
       "variants": {
         "68015453077779": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "770",
           "title": "単品（1個）"
