@@ -48,13 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "再入荷｜あっちこっちうんち クイーン / Default Title\nhttps://i-bloom.shop/products/poo-caca-boo-queen?variant=51958100853011",
-    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
-    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
-    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c1ef6460ed3815addd9f25ec52265d32b74f366f1c47bedf00b1174c2682d178",
