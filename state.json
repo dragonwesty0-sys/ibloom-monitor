@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-11T09:17:34.352468+00:00",
+  "catalog_checked_at": "2026-12-11T10:58:35.211305+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,10 +48,13 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "画像を更新｜\nhttps://i-bloom.shop/",
+    "本文・画像を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "3d571de8afeede956d02eb45be167788bff1da5249a57f7fe5cbe861fd17ca02",
+      "images": "b47764aaf1ee6a3b4bad573e00604693f258022757d59fbca6091f8f439768d4",
       "text": "71c44085fab52e0fca589960921406da68f1808ccf1bfe37322bc9902c319f1f",
       "title": ""
     },
@@ -456,8 +459,8 @@
       "title": "ロリポップガール"
     },
     "https://i-bloom.shop/collections/collab": {
-      "images": "4abb44ca27cf70787064f5cac1565854c7e371b54eea727488508f894d5c68b0",
-      "text": "4c51cb65c18b71571be1b7a0a33f303ddfde0c9497ae1fa8c5ec98a8453b9cfd",
+      "images": "3b6d834390a56a60c2fa06ee1516c6a82b2a338bf41d5d85940c1b4614146128",
+      "text": "e8b693f552120efffa0fa63b3639188d04e10c474a057c50a2c76432c13e8ca0",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
