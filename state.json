@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-11T02:33:12.085080+00:00",
+  "catalog_checked_at": "2026-12-11T04:10:06.121301+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,7 +48,13 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜あっちこっちうんち クイーン / Default Title\nhttps://i-bloom.shop/products/poo-caca-boo-queen?variant=51958100853011",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c1ef6460ed3815addd9f25ec52265d32b74f366f1c47bedf00b1174c2682d178",
@@ -182,7 +188,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "ac0b14ba6f0cfece2704ad7c623ac3e80326aafcd880188add39b1c908779403",
+      "text": "701de37f94be1c726ce6af2f82509b07d54399f60dbba5125f01a5cf6511a819",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -196,8 +202,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "333795c70169068a58674945af81f5cb23c3864a2dda801d9c8719ee4c227bf9",
-      "text": "d2302d922cbb39b4f10a45c49ba012f41e652af66312a3f7948ed866a0874c4e",
+      "images": "2a4a9cc1d87464c30132bc522c877bd4b759c2741190e97f5cdfc3b4d9dd207e",
+      "text": "aae5d8c94fef9825fc85bbf361e77d87ca11f9c0271a169c38c4e31365eec98c",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -207,7 +213,7 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "6fd17319e9754ed01ed3739060125b160c49da7f57087ad7714a8396b624f276",
+      "text": "c22d238a62ebdefbd48a5c0d4bb4f642f869be852bf788c0f9d67fa5e338e5e0",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
@@ -242,7 +248,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "e98b44f499cf2c06e024a1e91f5eb6098fcfa10e6ad857fbc7998a624122b4d9",
+      "text": "fdb79c0e774464c888aa9a84a0e2f9ec9775cd759823d4566eef9ede1204c2ff",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -845,7 +851,7 @@
       "url": "https://i-bloom.shop/products/poo-caca-boo-queen",
       "variants": {
         "51958100853011": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "6600",
           "title": "Default Title"
