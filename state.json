@@ -48,16 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
-    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
-    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "b47764aaf1ee6a3b4bad573e00604693f258022757d59fbca6091f8f439768d4",
