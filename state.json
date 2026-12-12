@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-12T14:56:20.616937+00:00",
+  "catalog_checked_at": "2026-12-12T15:52:55.803417+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜ちぎりパン〈こいぬのポム〉 / ナッツ（ホワイト）\nhttps://i-bloom.shop/products/chigiripan-pom?variant=67617251557651",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文・画像を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "66f673cad426f5e487fb5693235427db43352cf4302b070ab4f220b8689fb9fd",
-      "text": "4d64ce5016af154e7fed93405c777b0ad649a683feafcfbc0d5c6388452d2e42",
+      "images": "e4b4f0368ee0d15fbf80bde41ddd7875fae12eadbe43579704f75150b71fe7e0",
+      "text": "57e1590b07a960e5b9a3f5de54b3dff541a734b463c33f33919f14866711b87c",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +151,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "0f2043a4eb0b1a5617f1a26cec3c11d6f27607fa3b78bea2f8cbd2f60562cb7a",
+      "text": "2121b41b14898c2a25a79c1756549b9894440e89c63e9080762d07f55168ca41",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -196,8 +205,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "3e3e0a62905118ec42d815c1f748d4287808e219bda34e921d9813620f34f14b",
-      "text": "3f5386e6862de2fc5694aaffdfe728aec6e2b75a25f0c9fba62a39b89f6d0503",
+      "images": "5e404d3e3f038422554fd8b78ff8fa3b63d4f81df59b0d681913b4e6c4ce5912",
+      "text": "19987a4450ba17252462b0ea1c0de6e51f72e7640af4c81efae43b9b94f3fff5",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -242,12 +251,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "dd86a4ec572a403ee69f1aeadc97fd858e51fc5210e1766ecabfc9f15270713c",
+      "text": "ab8ec4669d7055ef2522b8c193635935206e1af854a5949c0bf67461a8e8d4f1",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "5d6f236901169e4732747364f1984392a5685008f1bf71c377516778ff58840a",
+      "text": "9076df16fc7c88105dfa4add7a45bc9c13d473fe3e837f3c27ab6423ea3d8b4a",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -531,8 +540,8 @@
       "title": "コレクション: なりきり食べ物キャラ&動物コレクション"
     },
     "https://i-bloom.shop/collections/new-items": {
-      "images": "3287c2b9c9cd33a9e787104086f62b36ccc58265565b8d326c3f56f1f54c1315",
-      "text": "7abde710263fcff77b88e743a4bb11219cf04fa32b02aa9c19e59bfc710bbc4e",
+      "images": "4b08e5dff684c23df3309bded553efa62f8d858679489566b2c9cc5e20becf9a",
+      "text": "701396ef26473625b29587894aea4bd6fc834faa1d86a6e1cda21cb5cb9d6192",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
@@ -552,7 +561,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "94a797b59889c28b13131569f23c372b6238e9769b8ec565e33d4423b6173bc5",
+      "text": "52c08dcde0ff30f1ce7354ef3ad680d7da7646ec29e3e07a1bf1aefc27ecef3a",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -3779,7 +3788,7 @@
           "title": "ポム（イエロー）"
         },
         "67617251557651": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1408",
           "title": "ナッツ（ホワイト）"
