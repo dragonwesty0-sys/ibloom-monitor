@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-12T20:59:35.491763+00:00",
+  "catalog_checked_at": "2026-12-12T22:04:56.236118+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,30 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜おすし屋にぎり / いくらちゃん\nhttps://i-bloom.shop/products/sushi-restaurant-nigiri?variant=52116132004115",
+    "売り切れ｜カニパンケーキ / バター\nhttps://i-bloom.shop/products/pancake-crab?variant=53846465085715",
+    "売り切れ｜マシュロドーナツ〈プチ〉 / プチコーヒー\nhttps://i-bloom.shop/products/mashlo-donut-puchi-2?variant=53938444075283",
+    "売り切れ｜ツイストドーナツ / ドリーミー\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616876888339",
+    "売り切れ｜ツイストドーナツ / イチゴ\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616859586835",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: 日本の夏🍧コレクション\nhttps://i-bloom.shop/collections/japanese_summer",
+    "本文を更新｜コレクション: なりきり食べ物キャラ&動物コレクション\nhttps://i-bloom.shop/collections/narikiri-collection",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: iBLOOMキャラクターコレクション\nhttps://i-bloom.shop/collections/thankyou_collection"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "05df2941a8d8c09ee73b76dd6503c2781c29d33773fa2c5bcebef03b8386510e",
-      "text": "e6693ebbaaa4d6e1625915ca8613e4493821d63bb3d1e1c64fe3967b962e3c10",
+      "text": "225d2903019bf301599a8621507fea4946d73549c40704beb803b758f893c1dd",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +161,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "8def3ac823dddb06f338e0d569631f7a7a974d09a5fdf43d44418bb004a7316a",
+      "text": "0f2043a4eb0b1a5617f1a26cec3c11d6f27607fa3b78bea2f8cbd2f60562cb7a",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -197,7 +216,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "57816ccc022340fd8d80dbff0b2341f367c62840a11fa89dfc0e17c793147525",
-      "text": "4629195975777d9d9b3645a803b303327b98f99fa89cad0d5c2ac8cc11e61e3c",
+      "text": "279eb3698b1bedec40dd11de0afa3193c689fb8674266379f91938c960880590",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -212,12 +231,12 @@
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "f109cc12a4c9ee63cd62a202f842ed89d057b8289730951b251f2d70bbcd95f6",
+      "text": "c795c969819305fbf9f37018a7489bbd73b20f11d0cf169db03cd0f80c1fe246",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "630839b8393a0acbdb79edec697f4153cf3074a84bb882c647dd7b367c012432",
+      "text": "f3eac0d1822209e12a8090c5c3b818e2a935c67f7bb63ff6539fd3bca091628a",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -242,12 +261,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "925980d1500d7ea062841aa5859405ffd181e51e78f71e44874a98a0626078dd",
+      "text": "dd86a4ec572a403ee69f1aeadc97fd858e51fc5210e1766ecabfc9f15270713c",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "54a563944ee930fbbd174a06b5a9a0c7aa029fb90a9a9f20bf37e281aa1be965",
+      "text": "5d6f236901169e4732747364f1984392a5685008f1bf71c377516778ff58840a",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -487,7 +506,7 @@
     },
     "https://i-bloom.shop/collections/japanese_summer": {
       "images": "3efca2c377a01d2785c1fff9e647b530d28b690031350e6f12ee3f4da45b9c3e",
-      "text": "b4c19560841ae03774d5a26500193d5a97e3128f60c98d97ac65edb688eb6f96",
+      "text": "db4b590507b65a0ca0a4a4ea1c1bcc0dca1441e4cd0ce73556d3154af69213b4",
       "title": "コレクション: 日本の夏🍧コレクション"
     },
     "https://i-bloom.shop/collections/korea-favcolor-collection": {
@@ -527,7 +546,7 @@
     },
     "https://i-bloom.shop/collections/narikiri-collection": {
       "images": "f6afd4ee0b8035885fa2ffb5e1ceb950a7f5cbed9278498a7c1f93da6a747105",
-      "text": "c6def209da30b4bbd610612e23c7b3bf2e2d913b442d5b205ec5d440bd590f88",
+      "text": "bff11f3bf5596cedef478acef18ad2d2c00d0947bf30fa7f3f62f9b4a67548ec",
       "title": "コレクション: なりきり食べ物キャラ&動物コレクション"
     },
     "https://i-bloom.shop/collections/new-items": {
@@ -552,17 +571,17 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "77a6cacb16612b217f30a71bf1bec7c0a37be052cfae9fc7d747888cd6c2f4c0",
+      "text": "94a797b59889c28b13131569f23c372b6238e9769b8ec565e33d4423b6173bc5",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "9c2826cb4263eb030074eadcde58155d3d06fd8f49c3cdc3ea3e5b3455ee1c33",
+      "text": "132760f6bd81617d4f532693e20f5985b1246e9f48449a32d35b79c6b95a9965",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "a43c3aff5cbe9ce5c940ccae116183cfae56dea4cd0b0a1ca3d9f608658b15ce",
-      "text": "68cc468828ddf2647fd57de09c272037f3c7ce445a1ab762c7809fcb262d8046",
+      "text": "3a1183624044251e1265257d4c3989663a4494d24740cdcd6998aa6870fb5ef6",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -577,7 +596,7 @@
     },
     "https://i-bloom.shop/collections/thankyou_collection": {
       "images": "c8649c2240ae321ab2b76d4bba73d99a79e843488a022ceb0a6f7055f5765bfc",
-      "text": "5ab76d8a3dd14f2d81211ff00fe9a113cae1fd7f967cee68dde6bd2b5900e133",
+      "text": "e2a78e793b5b8fd5e3c60e600313dc50ce748ceeb40309aa4bc5506dc5d4a91a",
       "title": "コレクション: iBLOOMキャラクターコレクション"
     },
     "https://i-bloom.shop/collections/valentine-collection": {
@@ -1373,7 +1392,7 @@
           "title": "えびくん"
         },
         "52116132004115": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1518",
           "title": "いくらちゃん"
@@ -2371,7 +2390,7 @@
       "url": "https://i-bloom.shop/products/pancake-crab",
       "variants": {
         "53846465085715": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1738",
           "title": "バター"
@@ -2695,7 +2714,7 @@
           "title": "プチいちご"
         },
         "53938444075283": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "プチコーヒー"
@@ -3753,13 +3772,13 @@
           "title": "チョコ"
         },
         "67616859586835": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1870",
           "title": "イチゴ"
         },
         "67616876888339": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1870",
           "title": "ドリーミー"
