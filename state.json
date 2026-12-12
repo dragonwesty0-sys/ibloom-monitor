@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-12T11:34:09.708125+00:00",
+  "catalog_checked_at": "2026-12-12T12:33:10.441384+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,26 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜おおきな雪見だいふく マシュロスクイーズ / Default Title\nhttps://i-bloom.shop/products/yukimi-daifuku-big?variant=68098892235027",
+    "売り切れ｜カニパンケーキ / ストロベリー\nhttps://i-bloom.shop/products/pancake-crab?variant=53846465118483",
+    "売り切れ｜ミケパン / レティ（こげ茶×水色）\nhttps://i-bloom.shop/products/mikepan?variant=67617251623187",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: 2,001円〜3,000円\nhttps://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86",
+    "本文を更新｜コレクション: 第5回アイブルームキャラクターズ総選挙！\nhttps://i-bloom.shop/collections/2025_character_election",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: ねこの日コレクション\nhttps://i-bloom.shop/collections/cat-collection",
+    "本文を更新｜コレクション: ねこコレクション\nhttps://i-bloom.shop/collections/cats_collection",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: なりきり食べ物キャラ&動物コレクション\nhttps://i-bloom.shop/collections/narikiri-collection",
+    "本文・画像を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "bbc62da500f86a058329260a0124eaebe349f688df0c984be78c4a1ab74c2e4f",
-      "text": "1bc296971dc5288af734676bb0a72d2a255b7dfd10cda30e6fe0c06e12fd7e12",
+      "images": "44bd9d24008317655cb456187d1d08913b38fcba85644f0cef99a0bfb4d7beeb",
+      "text": "51e5cb5ad417d3299a8a94078cdca7238e48b76a1cb54f42de46a51a49f140ca",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,12 +157,12 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "1be68dd92d459be4303724a00f53db28c7f298247d849975a69d34d47f8141af",
+      "text": "b58b37d6db7021fd54158d23446dca261496a30951974be23a5fbbff13999aba",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
       "images": "576975b9e892841ac4559ec6cf724741b5bb25e0b9477db704f3df58903eda03",
-      "text": "ec3cb9f7f5e45b45d672c4d60cea4323eac336a19647dff393cd25434ad217e7",
+      "text": "66ece30796629f9a8063282e009538f30980de207f40378a9dbad5b94fbfed7f",
       "title": "コレクション: 2,001円〜3,000円"
     },
     "https://i-bloom.shop/collections/2024_ranking": {
@@ -167,7 +182,7 @@
     },
     "https://i-bloom.shop/collections/2025_character_election": {
       "images": "0aef22e0998735ea80a5b0ba7b0a820476031a7552788c0efd32fa231ae16933",
-      "text": "8d1e675bb61a86fa688fee110b006cfeca23f341d08c1de530fe795dad578adf",
+      "text": "a9094bdbf7ada758b1260eb28381105e8ede239e8c4c0dda9b1eee1b67445368",
       "title": "コレクション: 第5回アイブルームキャラクターズ総選挙！"
     },
     "https://i-bloom.shop/collections/2026_newyear_collection": {
@@ -196,8 +211,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "10539e4b53cd07e221eb500da5296e1a7ace6460d1f9ef805cdd679c7e94aa9f",
-      "text": "94d9588b72b25bdb74a8bd8eb05301222d03932aeef5f718998d219ebb089de2",
+      "images": "42217c0b732e39f722229fdbbb916df7edfaea321366b6db27508095c7bff558",
+      "text": "fae8689400ee276c131abc46ea6e45cf75c5281692dbd1fe81b892b9950429b1",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -232,17 +247,17 @@
     },
     "https://i-bloom.shop/collections/cat-collection": {
       "images": "90faf3a50fc5e76ec91ded5458d0d724bac5fec47062dd9e461eb0caae970f2a",
-      "text": "f245956a77f7d46000ae4539b020a6cb6e42b3db0d5bbe314b0ac2ef850ba714",
+      "text": "da72d173df58572cff9953ae82d5f427ea1ddd2fad342ce724bb87c07598c822",
       "title": "コレクション: ねこの日コレクション"
     },
     "https://i-bloom.shop/collections/cats_collection": {
       "images": "bc98ba82de9e62a7ddd93bbc626acb25b2f8931c0c8273259b51fd8781e2c5b1",
-      "text": "cc9b00b4233a3a09a880bf9b8bba3317546868e8de88a239fba4e2eae880611b",
+      "text": "1d7d996bd7dc7f628131727f4deed707d286ed253a9a9e5c42e6e8aa0fbe37e9",
       "title": "コレクション: ねこコレクション"
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "15c46cb21d4b8a5fead15891dd28b5b1293f0460997074749becbc9538cbaa80",
+      "text": "c3cc706626a00d698371b0c88c4c8c6c5cdbcfdc9bbd1891895a173470b77c93",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -527,12 +542,12 @@
     },
     "https://i-bloom.shop/collections/narikiri-collection": {
       "images": "f6afd4ee0b8035885fa2ffb5e1ceb950a7f5cbed9278498a7c1f93da6a747105",
-      "text": "c6def209da30b4bbd610612e23c7b3bf2e2d913b442d5b205ec5d440bd590f88",
+      "text": "bff11f3bf5596cedef478acef18ad2d2c00d0947bf30fa7f3f62f9b4a67548ec",
       "title": "コレクション: なりきり食べ物キャラ&動物コレクション"
     },
     "https://i-bloom.shop/collections/new-items": {
-      "images": "40f80eda72bd8c200ea2817ddacf3d825e1c71cb6b95128a1492311507553cc0",
-      "text": "d923ae62729c1c3df7a72280a8b8af4ce5b39222363346e9ebe9e92e33465da2",
+      "images": "b8bf29f4cfaacfe765bc885be98ced2c1b26f56a8505877f132fb3f5d7d83d9f",
+      "text": "d77827046353ce400c7a4d1e9cb1c21bb3cc86828e879b18faf80db8f0bada99",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
@@ -561,8 +576,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "aa825e7fdc77c955cc3e0c448145d3106915c8a498c3e92d16460b1ba93bad64",
-      "text": "d5e47835fb5d560786799b13741ec1ee109ac0edbb756d066e3569e9a6943640",
+      "images": "9417fe4ba277e5014d99a94bc583882e94dc46e05167b3add0d7452484eb87ca",
+      "text": "23df1ce30dc4eabffe274916ac5f41153c5aba627da393ce3058a8e2f5708655",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2377,7 +2392,7 @@
           "title": "バター"
         },
         "53846465118483": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1738",
           "title": "ストロベリー"
@@ -3799,7 +3814,7 @@
           "title": "エイミー（うす茶×オレンジ）"
         },
         "67617251623187": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "2728",
           "title": "レティ（こげ茶×水色）"
@@ -3899,7 +3914,7 @@
       "url": "https://i-bloom.shop/products/yukimi-daifuku-big",
       "variants": {
         "68098892235027": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1870",
           "title": "Default Title"
