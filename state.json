@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-12T12:33:10.441384+00:00",
+  "catalog_checked_at": "2026-12-12T13:55:48.277125+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,30 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜ミニオン ボブ＋ティム ドーナツ / ボブ（黄色）\nhttps://i-bloom.shop/products/minions-bobtim-donut?variant=50508270895379",
+    "再入荷｜おおきな雪見だいふく マシュロスクイーズ / Default Title\nhttps://i-bloom.shop/products/yukimi-daifuku-big?variant=68098892235027",
+    "売り切れ｜マシュロドーナツ〈プチ〉 / プチコーヒー\nhttps://i-bloom.shop/products/mashlo-donut-puchi-2?variant=53938444075283",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: 2025 年間人気ランキング\nhttps://i-bloom.shop/collections/2025-%E5%B9%B4%E9%96%93%E4%BA%BA%E6%B0%97%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文を更新｜コレクション: ミニオンコレクション\nhttps://i-bloom.shop/collections/minion_collection",
+    "本文を更新｜コレクション: 「ミニオン・パーク」エリア拡張記念！\nhttps://i-bloom.shop/collections/minions-_campaign",
+    "本文・画像を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas",
+    "本文を更新｜2025 年間ランキング\nhttps://i-bloom.shop/pages/2025ranking"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "44bd9d24008317655cb456187d1d08913b38fcba85644f0cef99a0bfb4d7beeb",
-      "text": "51e5cb5ad417d3299a8a94078cdca7238e48b76a1cb54f42de46a51a49f140ca",
+      "images": "66f673cad426f5e487fb5693235427db43352cf4302b070ab4f220b8689fb9fd",
+      "text": "85da3370cc30b49645ba71fb6bf4d716d06893425b179c21ed4c1e7366969d1a",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +161,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "b58b37d6db7021fd54158d23446dca261496a30951974be23a5fbbff13999aba",
+      "text": "5b473601120a96bdcf636c9d65df44a9a0b20c29b4fd0c7ed9f758e537fbb1cc",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -162,7 +181,7 @@
     },
     "https://i-bloom.shop/collections/2025-%E5%B9%B4%E9%96%93%E4%BA%BA%E6%B0%97%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0": {
       "images": "1387f0ee4175fa8575bd3e2a2d38dfcde93b60d4886361be19c17012d3c5c9c8",
-      "text": "7e126b2158498a46bf8b3d6c9eec58eab56b8f5fcca35a66e71f3ea7eb8df052",
+      "text": "642de22b6bb48350f26b04876e3a80e9cffe5fca946fdee034008048cb145d1f",
       "title": "コレクション: 2025 年間人気ランキング"
     },
     "https://i-bloom.shop/collections/2025_character_election": {
@@ -196,8 +215,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "42217c0b732e39f722229fdbbb916df7edfaea321366b6db27508095c7bff558",
-      "text": "fae8689400ee276c131abc46ea6e45cf75c5281692dbd1fe81b892b9950429b1",
+      "images": "3e3e0a62905118ec42d815c1f748d4287808e219bda34e921d9813620f34f14b",
+      "text": "d3e3b0ef09be3c003373bcbfd4a8d018e596e5ffc666e6520ef7337b2f745fb8",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -242,12 +261,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "c3cc706626a00d698371b0c88c4c8c6c5cdbcfdc9bbd1891895a173470b77c93",
+      "text": "f0cfa767b6bf161e52c95578deb8f389c50af10984e22060a0ce4cea506dcae1",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "54a563944ee930fbbd174a06b5a9a0c7aa029fb90a9a9f20bf37e281aa1be965",
+      "text": "90c53680625ac17b012aeedc0d03aede045e46d16bcc607b32888cc06a4e1cff",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -457,7 +476,7 @@
     },
     "https://i-bloom.shop/collections/collab": {
       "images": "3b6d834390a56a60c2fa06ee1516c6a82b2a338bf41d5d85940c1b4614146128",
-      "text": "639f5477d138abeda9429b1f854acac9ac918c9fd6df27738ce617e5bf9dcfaf",
+      "text": "130d2fb8f7f27b9442895c0bcb59e4d5ac2d417a303990301beea3b094862a68",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -512,12 +531,12 @@
     },
     "https://i-bloom.shop/collections/minion_collection": {
       "images": "d8758a2df9f8b34eb8c3af55e209c8863f6ee160ea2acf290544a62f0117525f",
-      "text": "8085574051c16e231916cc94159fd9d6d50f17f368b93befa2453a3580c7bb5b",
+      "text": "e70c0adfcc12b92e330654c1307066bf946089eefad4fa6b8ff4a88ba4939c5c",
       "title": "コレクション: ミニオンコレクション"
     },
     "https://i-bloom.shop/collections/minions-_campaign": {
       "images": "16241930e3feb1a32ab10d0b52b5e3970d061493b338db8b215cac6853f30239",
-      "text": "5aa4bc75f1d5e53ac1fb09b57915eef65d1f70eea2f8df0b7ce97014bed7dfe1",
+      "text": "5565038bcc2411544f28f79384b2fd291bd2889520f9a233d6aa32e2a5daf126",
       "title": "コレクション: 「ミニオン・パーク」エリア拡張記念！"
     },
     "https://i-bloom.shop/collections/monster": {
@@ -531,8 +550,8 @@
       "title": "コレクション: なりきり食べ物キャラ&動物コレクション"
     },
     "https://i-bloom.shop/collections/new-items": {
-      "images": "b8bf29f4cfaacfe765bc885be98ced2c1b26f56a8505877f132fb3f5d7d83d9f",
-      "text": "d77827046353ce400c7a4d1e9cb1c21bb3cc86828e879b18faf80db8f0bada99",
+      "images": "3287c2b9c9cd33a9e787104086f62b36ccc58265565b8d326c3f56f1f54c1315",
+      "text": "c560f378ed59fd9b74730fa32c08eaf885311c32cca20d8bd3a72fa34d19be3b",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
@@ -552,17 +571,17 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "94a797b59889c28b13131569f23c372b6238e9769b8ec565e33d4423b6173bc5",
+      "text": "a5764937835e9885f82337f360b7198347827a9ceabd2e65c2bed374482f8c0f",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "132760f6bd81617d4f532693e20f5985b1246e9f48449a32d35b79c6b95a9965",
+      "text": "edaba4a1ae3712e493db6425e397586090b5235bb9b607f14b3ad197368b516d",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "9417fe4ba277e5014d99a94bc583882e94dc46e05167b3add0d7452484eb87ca",
-      "text": "23df1ce30dc4eabffe274916ac5f41153c5aba627da393ce3058a8e2f5708655",
+      "text": "65c7e6391c4a52d7b42113f877f6d24f6697de8e7b044fb3464941f23925269b",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -592,7 +611,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "bd847ffea984c7025899fe3368ce6a9ca6f9da153e680664764ba872af11fc30",
+      "text": "07def1954e2f702332c12470d6d7749f8f8bd0dae528cc996d005181095fc147",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -602,7 +621,7 @@
     },
     "https://i-bloom.shop/pages/2025ranking": {
       "images": "f791eec6a699e58021cc9cd2aa6727f59a5dbb966010676c8a24c0ee1b426bd9",
-      "text": "b297025944ad7ae2e516b1ecac1094bf54edbbe80668a12c64471664eda4dd16",
+      "text": "8cd41779ee07a836287d238dd0e6e021a8114a088eb88bf1afcf83352cf30637",
       "title": "2025 年間ランキング"
     },
     "https://i-bloom.shop/pages/about-points": {
@@ -2695,7 +2714,7 @@
           "title": "プチいちご"
         },
         "53938444075283": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "プチコーヒー"
@@ -3899,7 +3918,7 @@
       "url": "https://i-bloom.shop/products/yukimi-daifuku-big",
       "variants": {
         "68098892235027": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1870",
           "title": "Default Title"
@@ -8203,7 +8222,7 @@
       "url": "https://i-bloom.shop/products/minions-bobtim-donut",
       "variants": {
         "50508270895379": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1529",
           "title": "ボブ（黄色）"
