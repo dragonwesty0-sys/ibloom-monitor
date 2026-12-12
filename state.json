@@ -48,26 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜おすし屋にぎり / いくらちゃん\nhttps://i-bloom.shop/products/sushi-restaurant-nigiri?variant=52116132004115",
-    "売り切れ｜カニパンケーキ / バター\nhttps://i-bloom.shop/products/pancake-crab?variant=53846465085715",
-    "売り切れ｜マシュロドーナツ〈プチ〉 / プチコーヒー\nhttps://i-bloom.shop/products/mashlo-donut-puchi-2?variant=53938444075283",
-    "売り切れ｜ツイストドーナツ / ドリーミー\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616876888339",
-    "売り切れ｜ツイストドーナツ / イチゴ\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616859586835",
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
-    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
-    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
-    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
-    "本文を更新｜コレクション: 日本の夏🍧コレクション\nhttps://i-bloom.shop/collections/japanese_summer",
-    "本文を更新｜コレクション: なりきり食べ物キャラ&動物コレクション\nhttps://i-bloom.shop/collections/narikiri-collection",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
-    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
-    "本文を更新｜コレクション: iBLOOMキャラクターコレクション\nhttps://i-bloom.shop/collections/thankyou_collection"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "05df2941a8d8c09ee73b76dd6503c2781c29d33773fa2c5bcebef03b8386510e",
