@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-12T06:11:50.679523+00:00",
+  "catalog_checked_at": "2026-12-12T07:47:17.910980+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,21 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜ベーグル / ミルクティベーグル\nhttps://i-bloom.shop/products/soft-bagel-2?variant=54181936759059",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "b47764aaf1ee6a3b4bad573e00604693f258022757d59fbca6091f8f439768d4",
-      "text": "f81f0603e6b164411807537686d292da42c3758310c5d1b603883ac837e68d9c",
+      "text": "a071dfba7be0a218c2ed531d06c9682e12bc70e0ea806c83100054d9030c40f0",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -177,7 +187,7 @@
     },
     "https://i-bloom.shop/collections/2026october-01": {
       "images": "e1d4ca8c6da4ba8df5bba32cd496d38832b2f714f2a974f29ab61d242fa951a7",
-      "text": "f2048364ffc7cd266eca7219190c2ad31e8283f70aa7cb1c17c1848cd13cb091",
+      "text": "1b1b1fd07acf0583ad5df068e89c028e3cd975260e6791b36686fe73cb79ef7f",
       "title": "コレクション: 10月新商品&再入荷 第1弾こちら★"
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
@@ -197,7 +207,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "f102cdb40d14689bdfc41e1eb4ed39038780df97984ee2b6e84d80bc2110e70f",
-      "text": "97f89b200d925a670ed453d61b6dbe6d700bdf93d3ba9d1f41f61732ccf4a112",
+      "text": "0c9f24454fb95a9bdc057add4f2627ecebc911303c3bc1009687137aab5c8313",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -212,12 +222,12 @@
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "354caa9f5c7575cd98b5fff7d9c6c38a56b628763dcaa4986421a88d3f5e2899",
+      "text": "31efd5bb198ef7e282e2b0e6e01fb26e5d0f713be3f5e12affddbcd57d45b928",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "cbb116a935678d294c3db006db98958f9447348849877ed64d61a9d66f2e5d0e",
+      "text": "dcc8a4ddae7de3b4b074413dd9ea0c4997a191219101ed58f08f8042dcfcc436",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -552,17 +562,17 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "b752c167a992d611b8bd828976afa98f64d2f3ce0b8a40f08519cbbe2a7f66bf",
+      "text": "ece0954f44692db9f5c1abee817e1645aa283da2b4d74fa2629eafe01975631f",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "160ceaf8f102705c41b171d11d76bf1cd7a2ee30f599b5f298d765a0fc66df90",
+      "text": "6b24cba57d482eb6948d7c0c8bcc1b8f3e855b4e8aa4e5ca5a3435a0ced41425",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "a43c2ac67809abfd2457646729d6a7c0b86934bfbc21f5bbc34b003e8797ecc8",
-      "text": "b6e1c25509cc48a75c6c1eb92f1b9d4c8fa26a00f1bf9c73c208822a6ca92b97",
+      "text": "126dd26eda6fe9b36c233e34221ac878c0724ff83403a21aebfa9d8b6dec3935",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -3205,7 +3215,7 @@
       "url": "https://i-bloom.shop/products/soft-bagel-2",
       "variants": {
         "54181936759059": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1518",
           "title": "ミルクティベーグル"
