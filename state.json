@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-12T18:44:55.145297+00:00",
+  "catalog_checked_at": "2026-12-12T20:00:43.959590+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,25 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜プレミアムショートケーキ / ドリーミー（オーロラ）\nhttps://i-bloom.shop/products/premium-shortcake-2?variant=52420014604563",
+    "売り切れ｜ふわふわの犬 / しろ\nhttps://i-bloom.shop/products/fluffy-dog?variant=53846465216787",
+    "売り切れ｜マシュロドーナツ〈プチ〉 / プチ（ホワイト）\nhttps://i-bloom.shop/products/mashlo-donut-puchi-2?variant=53938444009747",
+    "再入荷｜マシュロドーナツ〈プチ〉 / プチコーヒー\nhttps://i-bloom.shop/products/mashlo-donut-puchi-2?variant=53938444075283",
+    "再入荷｜ツイストドーナツ / イチゴ\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616859586835",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: ほっこり動物特集\nhttps://i-bloom.shop/collections/heartwarming-animals",
+    "本文を更新｜コレクション: ゆめかわパステル・オーロラ特集\nhttps://i-bloom.shop/collections/pastel_aurora_collection",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "f34efbecbc8c7bec7984aecc17441d4df0d1b541d04e36bb4c1fbb979ff8bb3b",
-      "text": "f4feb27440a9055d633266c0771bc2609fa88226ab7fc698a4daa38896d238ae",
+      "images": "05df2941a8d8c09ee73b76dd6503c2781c29d33773fa2c5bcebef03b8386510e",
+      "text": "e6693ebbaaa4d6e1625915ca8613e4493821d63bb3d1e1c64fe3967b962e3c10",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +156,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "f01167e16bd0caec4056dc374d0177fb1ab7ec67982c9af87df56e0c79cd0d5f",
+      "text": "8def3ac823dddb06f338e0d569631f7a7a974d09a5fdf43d44418bb004a7316a",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -196,8 +210,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "e70437573a002273fb316f8dda3c21648c6de6c3d59b15dca0dba94f637e027c",
-      "text": "c7e95a3020ab999fb22903bc90f090d31b2edfb9924aee01ed65681607d4d927",
+      "images": "57816ccc022340fd8d80dbff0b2341f367c62840a11fa89dfc0e17c793147525",
+      "text": "4629195975777d9d9b3645a803b303327b98f99fa89cad0d5c2ac8cc11e61e3c",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -477,7 +491,7 @@
     },
     "https://i-bloom.shop/collections/heartwarming-animals": {
       "images": "71a5b6de19d3569423f910b081875f770f53194216d3900ad3f7643268cf9731",
-      "text": "4b139803632b3fec6703ab87134f57400e0c2cf3c6c4689a5ce231c88226e217",
+      "text": "fac3b18cc8da0c7c8d3506f952880f8b4a5f65038c8b54d918a7b2a26a22ba4c",
       "title": "コレクション: ほっこり動物特集"
     },
     "https://i-bloom.shop/collections/ice-cream_collection": {
@@ -542,7 +556,7 @@
     },
     "https://i-bloom.shop/collections/pastel_aurora_collection": {
       "images": "891fda8d088eb27d1aa824dcce401401c2eea2a9720ad427487311e9d4c9cebb",
-      "text": "3ead7485c7c29219e5c29eccd75cd3a9ff84052dd598bfed04e97afe7c95610c",
+      "text": "1e39860b0e07fdb42ea867b71f45116b3113bf3f51943c52ea58783ec0d6d965",
       "title": "コレクション: ゆめかわパステル・オーロラ特集"
     },
     "https://i-bloom.shop/collections/pre-order-qr": {
@@ -552,7 +566,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "9bcdbe5409711242f0365ff4e91b1dcf9821e09f73059f61e1350eaf6b250261",
+      "text": "77a6cacb16612b217f30a71bf1bec7c0a37be052cfae9fc7d747888cd6c2f4c0",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -561,8 +575,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "a0a8936f4dd85fc842d1a564187def61b889756cb95a9787a166f44ec5c3a941",
-      "text": "c8c16bc3961c6d08e9588b1e4c3d8caeb111d732069875be951337e6f9be39a2",
+      "images": "a43c3aff5cbe9ce5c940ccae116183cfae56dea4cd0b0a1ca3d9f608658b15ce",
+      "text": "68cc468828ddf2647fd57de09c272037f3c7ce445a1ab762c7809fcb262d8046",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -592,7 +606,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "58786d6262f5298acdb63b01eb65026da44d808af2ce0c92dc7ea4d6d7f931e3",
+      "text": "bd847ffea984c7025899fe3368ce6a9ca6f9da153e680664764ba872af11fc30",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -1675,7 +1689,7 @@
           "title": "ショートケーキ（白）"
         },
         "52420014604563": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "ドリーミー（オーロラ）"
@@ -2411,7 +2425,7 @@
       "url": "https://i-bloom.shop/products/fluffy-dog",
       "variants": {
         "53846465216787": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1738",
           "title": "しろ"
@@ -2683,7 +2697,7 @@
       "url": "https://i-bloom.shop/products/mashlo-donut-puchi-2",
       "variants": {
         "53938444009747": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "プチ（ホワイト）"
@@ -2695,7 +2709,7 @@
           "title": "プチいちご"
         },
         "53938444075283": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1408",
           "title": "プチコーヒー"
@@ -3753,7 +3767,7 @@
           "title": "チョコ"
         },
         "67616859586835": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1870",
           "title": "イチゴ"
