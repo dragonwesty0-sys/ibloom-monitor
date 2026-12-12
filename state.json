@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-12T16:52:13.163617+00:00",
+  "catalog_checked_at": "2026-12-12T17:50:20.566996+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,23 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜プレミアムショートケーキ / ドリーミー（オーロラ）\nhttps://i-bloom.shop/products/premium-shortcake-2?variant=52420014604563",
+    "再入荷｜おすし屋にぎり / いくらちゃん\nhttps://i-bloom.shop/products/sushi-restaurant-nigiri?variant=52116132004115",
+    "再入荷｜カニパンケーキ / バター\nhttps://i-bloom.shop/products/pancake-crab?variant=53846465085715",
+    "再入荷｜ふわふわの犬 / しろ\nhttps://i-bloom.shop/products/fluffy-dog?variant=53846465216787",
+    "再入荷｜ツイストドーナツ / ドリーミー\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616876888339",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: ほっこり動物特集\nhttps://i-bloom.shop/collections/heartwarming-animals",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "e52a0c0df71868eb2697eaa47cab990534f75d50fdc9d07568066ca5d0c390c5",
-      "text": "6272b604594615aa18f9eb82d4c4d83ed0f23dae4db68c0dab992fa6fdb0d45c",
+      "images": "f34efbecbc8c7bec7984aecc17441d4df0d1b541d04e36bb4c1fbb979ff8bb3b",
+      "text": "f4feb27440a9055d633266c0771bc2609fa88226ab7fc698a4daa38896d238ae",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +154,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "ce7db3836b90212930a878563ed6cf95d443a952c393125b6740b36fd5224f38",
+      "text": "f01167e16bd0caec4056dc374d0177fb1ab7ec67982c9af87df56e0c79cd0d5f",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -212,12 +224,12 @@
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "c795c969819305fbf9f37018a7489bbd73b20f11d0cf169db03cd0f80c1fe246",
+      "text": "f109cc12a4c9ee63cd62a202f842ed89d057b8289730951b251f2d70bbcd95f6",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "f3eac0d1822209e12a8090c5c3b818e2a935c67f7bb63ff6539fd3bca091628a",
+      "text": "630839b8393a0acbdb79edec697f4153cf3074a84bb882c647dd7b367c012432",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -477,7 +489,7 @@
     },
     "https://i-bloom.shop/collections/heartwarming-animals": {
       "images": "71a5b6de19d3569423f910b081875f770f53194216d3900ad3f7643268cf9731",
-      "text": "fac3b18cc8da0c7c8d3506f952880f8b4a5f65038c8b54d918a7b2a26a22ba4c",
+      "text": "4b139803632b3fec6703ab87134f57400e0c2cf3c6c4689a5ce231c88226e217",
       "title": "コレクション: ほっこり動物特集"
     },
     "https://i-bloom.shop/collections/ice-cream_collection": {
@@ -557,7 +569,7 @@
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "132760f6bd81617d4f532693e20f5985b1246e9f48449a32d35b79c6b95a9965",
+      "text": "9c2826cb4263eb030074eadcde58155d3d06fd8f49c3cdc3ea3e5b3455ee1c33",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
@@ -1373,7 +1385,7 @@
           "title": "えびくん"
         },
         "52116132004115": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1518",
           "title": "いくらちゃん"
@@ -1675,7 +1687,7 @@
           "title": "ショートケーキ（白）"
         },
         "52420014604563": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1408",
           "title": "ドリーミー（オーロラ）"
@@ -2371,7 +2383,7 @@
       "url": "https://i-bloom.shop/products/pancake-crab",
       "variants": {
         "53846465085715": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1738",
           "title": "バター"
@@ -2411,7 +2423,7 @@
       "url": "https://i-bloom.shop/products/fluffy-dog",
       "variants": {
         "53846465216787": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1738",
           "title": "しろ"
@@ -3759,7 +3771,7 @@
           "title": "イチゴ"
         },
         "67616876888339": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1870",
           "title": "ドリーミー"
