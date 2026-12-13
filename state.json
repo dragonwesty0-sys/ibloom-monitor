@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-13T01:46:43.813920+00:00",
+  "catalog_checked_at": "2026-12-13T03:27:22.071077+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜ツイストドーナツ / ドリーミー\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616876888339",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "05df2941a8d8c09ee73b76dd6503c2781c29d33773fa2c5bcebef03b8386510e",
-      "text": "225d2903019bf301599a8621507fea4946d73549c40704beb803b758f893c1dd",
+      "images": "9ad14eef2be3b7c45bf207b1725f72f42a711c97ba8f8d89fe0790353df03fbf",
+      "text": "028e29db94f09dfdb4776d78cd0be4146e9ff9144365ea46b371334e0cff7be5",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +151,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "0f2043a4eb0b1a5617f1a26cec3c11d6f27607fa3b78bea2f8cbd2f60562cb7a",
+      "text": "77db0be071e56f5076e84223a09ca8b76ddacc5a15515fa2d9969a02f20bcc2e",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -196,8 +205,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "ffa364698b80a352fedf4bbbbc21c0f60f96e91e500d3bb7acab5167396d5ce0",
-      "text": "2f377ef333401737aff19fb48a792644c19395f09e821f97de6d36eb2a9eff0d",
+      "images": "3ebda076eb2a884571f8f67cba6164c1e4e7278e1cedb98d5b17b7b4daa32a84",
+      "text": "99e553c91f37a07fa87dac49974e0f806e0f5d39b2c3b7cdbee7fdcdcbd11e73",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -212,12 +221,12 @@
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "c795c969819305fbf9f37018a7489bbd73b20f11d0cf169db03cd0f80c1fe246",
+      "text": "f109cc12a4c9ee63cd62a202f842ed89d057b8289730951b251f2d70bbcd95f6",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "f3eac0d1822209e12a8090c5c3b818e2a935c67f7bb63ff6539fd3bca091628a",
+      "text": "630839b8393a0acbdb79edec697f4153cf3074a84bb882c647dd7b367c012432",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -557,12 +566,12 @@
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "132760f6bd81617d4f532693e20f5985b1246e9f48449a32d35b79c6b95a9965",
+      "text": "9c2826cb4263eb030074eadcde58155d3d06fd8f49c3cdc3ea3e5b3455ee1c33",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "a43c3aff5cbe9ce5c940ccae116183cfae56dea4cd0b0a1ca3d9f608658b15ce",
-      "text": "3a1183624044251e1265257d4c3989663a4494d24740cdcd6998aa6870fb5ef6",
+      "images": "fc76b700ef8440476ae6a7ad91c6db8bafb7b90a95efc10469446f3b138dda4b",
+      "text": "0d935540411e4178d848c8f357381196d31c7a91ed9e69c148ee6ef73f1c49a6",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -3759,7 +3768,7 @@
           "title": "イチゴ"
         },
         "67616876888339": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1870",
           "title": "ドリーミー"
