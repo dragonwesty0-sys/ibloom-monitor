@@ -48,21 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜ちぎりパン〈こいぬのポム〉 / ポム（イエロー）\nhttps://i-bloom.shop/products/chigiripan-pom?variant=67617251524883",
-    "本文・画像を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
-    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
-    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
-    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
-    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
-    "本文・画像を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
-    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "a6c11b9ceec610ef6c4da3c3035cf02e23d9170fc241300ddb7dde1dc7cc9d4a",
