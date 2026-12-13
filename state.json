@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-13T00:05:54.070923+00:00",
+  "catalog_checked_at": "2026-12-13T01:46:43.813920+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,7 +48,9 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "05df2941a8d8c09ee73b76dd6503c2781c29d33773fa2c5bcebef03b8386510e",
@@ -196,8 +198,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "57816ccc022340fd8d80dbff0b2341f367c62840a11fa89dfc0e17c793147525",
-      "text": "279eb3698b1bedec40dd11de0afa3193c689fb8674266379f91938c960880590",
+      "images": "ffa364698b80a352fedf4bbbbc21c0f60f96e91e500d3bb7acab5167396d5ce0",
+      "text": "2f377ef333401737aff19fb48a792644c19395f09e821f97de6d36eb2a9eff0d",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
