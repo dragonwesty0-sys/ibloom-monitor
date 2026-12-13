@@ -48,14 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜ツイストドーナツ / ドリーミー\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616876888339",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
-    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
-    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "9ad14eef2be3b7c45bf207b1725f72f42a711c97ba8f8d89fe0790353df03fbf",
