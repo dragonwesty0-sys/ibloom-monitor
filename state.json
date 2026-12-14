@@ -48,14 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "再入荷｜マーモのくつした / ピンクくつした\nhttps://i-bloom.shop/products/marmo-sox?variant=67999533695251",
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "01895a4aaecf317926f28fee600717191fda593488047fdf6e96e0e2b843b3a8",
