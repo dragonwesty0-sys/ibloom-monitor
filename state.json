@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-14T02:40:01.636603+00:00",
+  "catalog_checked_at": "2026-12-14T04:25:51.656892+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,18 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "4bd3318765542bda461dc1d0133f667b4d898eb3f14cf2f6afefeb8776bddcdf",
-      "text": "fe9c764f5695555678c7bc7d48a85f9c1e5ae62792808c6c897cef4d8942dcee",
+      "images": "ca2d2074464b1330d96726487e435a9bd29224cc78c5ef0ca88e98e099b23294",
+      "text": "af9129ff93ae302e65bf7188191581ccf44d1219e4bfb28a08e1db100ff3b977",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +149,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "0f2043a4eb0b1a5617f1a26cec3c11d6f27607fa3b78bea2f8cbd2f60562cb7a",
+      "text": "d974352332665aa6df92b8edbd7b632460395282d3261722710fcd9e0c6a9dcf",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -196,8 +203,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "76f24254396f4328f1cf6200d33ef6b441a50fafb165ba9f8d0455dbbf1d4ce6",
-      "text": "d1f76f341e5ffb343130b4442c8134c6d070a7f33e7d46e6eaf8209ae6af85a1",
+      "images": "d5974972c5b398b259d7caff01ed7473fa72c48df064fe081d7118c915923040",
+      "text": "17194b75de47c79c31442482bbf8ba69af9bcd0e8f2f774ef3c4d7eafd7335f5",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -552,7 +559,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "67a01be47cd6621dcc35c88915990b3a13d88c7643d99914f499484707575c39",
+      "text": "2f89059c77430f4f39f4b57784a801b4fb7fff25b945481805e8d143d482859d",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -561,8 +568,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "68c30f91d89df89aa406b6d0cebbc97048b3f83fb67a231f4e608af82a2b8104",
-      "text": "213a479321fa9c1c1eafa85144efc65ffde9c8810545c644e35b7967345a2f45",
+      "images": "9596e4fac000f5ad85d48b3933c72b67c358a0694d5b3293a1531740643f6a63",
+      "text": "c4f9603273848d68dc08ba4880acb04d3ba0a62e585ca43d214cf251deb9e251",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -592,7 +599,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "bd847ffea984c7025899fe3368ce6a9ca6f9da153e680664764ba872af11fc30",
+      "text": "e078505351be45cb0f7cddbeb581c573f774f691f6dd1c35d755a8f1053d3cb6",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
