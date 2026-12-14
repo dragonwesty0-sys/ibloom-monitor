@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-13T23:41:06.135291+00:00",
+  "catalog_checked_at": "2026-12-14T00:44:05.765379+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,19 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜コロコロふんわりペンギン / エンペラーペンギンの赤ちゃん\nhttps://i-bloom.shop/products/chubby-fluffy-penguin?variant=67827724648723",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "a1c47237c92472ab391453d0b5d5e0a3b461a4e066741b1a270cf1d477fd4ab1",
-      "text": "6eacf5b5a0aab7adc972b8efec69d3dd7bbb22f8cde97ba23edcff61342b2ddc",
+      "images": "0ae063ee2f87f7f064a009495a5dea2d66b8093a63d9c243eafc10daec26be11",
+      "text": "72b2b9c84e3202497c9d6d8a47185db374ba887532ccdd7f02ef3c7ff48bd7a8",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +150,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "0f2043a4eb0b1a5617f1a26cec3c11d6f27607fa3b78bea2f8cbd2f60562cb7a",
+      "text": "7e42c20ef50493ff6485a576cc9cc5eda8356e0178deb07af437f5d5125b25a8",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -196,8 +204,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "e34e2df84a6847b6837a553ea05fe544acd5445fcae017f97753b7726a935793",
-      "text": "ced7552fd8600ce661ebd51a933d0ff1505b83e651dfa38e68dca47ca8b2a3de",
+      "images": "b77f555f3b5b7aa940ef192e4ea388a9b7a3d36a553a0baadb192f3acffecddc",
+      "text": "953a96b334a23281e78b3e8fd734ee1e9acad5e056a3e2059a46971ffe11f16d",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -242,7 +250,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "dd86a4ec572a403ee69f1aeadc97fd858e51fc5210e1766ecabfc9f15270713c",
+      "text": "c6f1bee34ad3c5bffaea42f2916dd29dfbe583f747eb5b06d6ff02f379fe8877",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -532,7 +540,7 @@
     },
     "https://i-bloom.shop/collections/new-items": {
       "images": "7a20aad8bac824c0ac94c458c2d52343e9b74f80fb1a240c0fb9bc6296c35ce5",
-      "text": "a3557254cfeda1857c91c4d9814f6dc11f39e922b82e32b98ac0fde21bb4dd33",
+      "text": "fe964a73aa6b66668654f3e97dd984056efcdf6b8dc041f8d0cc815ba8b4d547",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
@@ -552,7 +560,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "cae215bfeb4da1219f4215df3a281e9e1f452b370c16c21c2693168c7ab3ef37",
-      "text": "41a500db1b66ddb92f5b4d2d7e2b0198a951538e72016cad5de584cd58b85b86",
+      "text": "144443ee1b8f840abc9ea9e932d71d80693b5dc2ea1c12f3d95c71d4903429b1",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -3819,7 +3827,7 @@
       "url": "https://i-bloom.shop/products/chubby-fluffy-penguin",
       "variants": {
         "67827724648723": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1408",
           "title": "エンペラーペンギンの赤ちゃん"
