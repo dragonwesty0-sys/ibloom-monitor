@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-14T10:57:30.565051+00:00",
+  "catalog_checked_at": "2026-12-14T12:33:13.881788+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,17 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜もっちりだるま / プチ（ハート）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822861934867",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "23c994d7ac6f3604b4d3cf8a3368580eeea64c3c85fc63676e7815647bd09a24",
-      "text": "503b3840177789ec6cd51988d157e5184772cc9f700dc969fb50eb8c9bf9f68c",
+      "text": "f65904c69ca98e370a9584ba30fb89bfbdf40b9785dd9fbeeabb4ead6254b9e6",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -197,7 +203,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "466479bcf0b7b588c1e7f77b31dc99853edf9ecd6c0ff3849b2bb32232f458dc",
-      "text": "aa80678f1d516ee6dc41000389aa481b351460ce12e621b63e27802da9a7aee5",
+      "text": "522fd70a31a051f48aed3771f095192a8289102318799eb5ac44a42c58a622c8",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -552,7 +558,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "ca453085d7c952e440a6bc48729ae37d350f8113ded4b9d8ab6365c5a139dda8",
+      "text": "9dc672f86486ff9c453d53e31f8eb846de45a5cb4655e1e66a44045a9f0f8965",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -562,7 +568,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "e24123ac337923bb57390c863e6a01f24ddb7d468fc6729d77cf887d35e9eb54",
-      "text": "c505817433592b9ab493442b50527478ab9b984921406156f803f123ee6628c0",
+      "text": "64087b69030293daffc601838a152a9a89e6192d0dee1f56d51157d4a1c0f0d5",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2311,7 +2317,7 @@
           "title": "マーモ（福）"
         },
         "53822861934867": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "プチ（ハート）"
