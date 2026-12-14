@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-14T09:06:47.631721+00:00",
+  "catalog_checked_at": "2026-12-14T10:57:30.565051+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,25 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜パンケーキタワー / バター\nhttps://i-bloom.shop/products/pancake-tower?variant=49967487189267",
+    "売り切れ｜ツイストドーナツ / イチゴ\nhttps://i-bloom.shop/products/twisted-doughnut-2?variant=67616859586835",
+    "売り切れ｜ミニオン ボブ+ティム ムームードール / ティム\nhttps://i-bloom.shop/products/minions-moumoudoll-bob-2?variant=54382031962387",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "8ee82fc132610ca20cf0aeb9031b1ea70c6f3fdfc3ccb86c0f12aae0a743a389",
-      "text": "f3b0d3961672f8151d17fd74d599e4d3bb9e2a3f490482ad704ce96b64ccf377",
+      "images": "23c994d7ac6f3604b4d3cf8a3368580eeea64c3c85fc63676e7815647bd09a24",
+      "text": "503b3840177789ec6cd51988d157e5184772cc9f700dc969fb50eb8c9bf9f68c",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -142,7 +156,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "0f0e859fad02d5f9216055d665899a151c7e89c1a25da659b97bf2eac23788da",
+      "text": "d974352332665aa6df92b8edbd7b632460395282d3261722710fcd9e0c6a9dcf",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -182,7 +196,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "4c814554e4a565abe22ed945cbf060ad35b7670edba845ca2176aa0f98c59136",
+      "text": "b7a3bbcafe82a7e90c80e969c524209a7674d04a90edae3a61a81f0281105bd1",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -196,8 +210,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "64da3d53905f56cf5ccbf05027227883a075f5046031fa28949d82e95740d414",
-      "text": "a44308aad93b3d17a70359f4dcf2b11216bc73c1780b7893b9786386891f065e",
+      "images": "466479bcf0b7b588c1e7f77b31dc99853edf9ecd6c0ff3849b2bb32232f458dc",
+      "text": "aa80678f1d516ee6dc41000389aa481b351460ce12e621b63e27802da9a7aee5",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -207,17 +221,17 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "08facd392720d851bd2f70c971b0947d51bbc88a033d2875b9127426198039cf",
+      "text": "2ca3bdcaabf3bee3459d3d6881dcd83e222f7faed6c066b6b2b638ec632d9a8d",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "6b39ee32fecec30bb513bc7d542101b790ce2958baa4e3ff7eb5712478b2d520",
+      "text": "83d8d220c741c38f131b7b0c6e3771e7cb843a2ea72e6d2446d57967615e2205",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "e13dfd9ba5ac50626b5d0d6105bd3637dbf4acf91c6fb587a836bcda165974bc",
+      "text": "eec8980a9e70268f3609c72fc46e25b0467595f98597c0e35bbe5a8276e545b2",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -552,17 +566,17 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "2f89059c77430f4f39f4b57784a801b4fb7fff25b945481805e8d143d482859d",
+      "text": "ca453085d7c952e440a6bc48729ae37d350f8113ded4b9d8ab6365c5a139dda8",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "003eb9ab53aefb888014d3eff380cfd5bbf7e317c6f1b0b688ab52d41ef3ebdc",
+      "text": "b8719bb6967dd8035850c63196600eee7c39b3baaeb5811ee7f515310be8df24",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "6a7c10cb62a55db8b548b1d7e28a493b2007d0687e41a039f7ef86ab6af3351a",
-      "text": "850df8e91874cd8ae576386fd267c1610db5c68638a48ce2937a593b06a38683",
+      "images": "e24123ac337923bb57390c863e6a01f24ddb7d468fc6729d77cf887d35e9eb54",
+      "text": "c505817433592b9ab493442b50527478ab9b984921406156f803f123ee6628c0",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -3319,7 +3333,7 @@
       "url": "https://i-bloom.shop/products/minions-moumoudoll-bob-2",
       "variants": {
         "54382031962387": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1408",
           "title": "ティム"
@@ -3753,7 +3767,7 @@
           "title": "チョコ"
         },
         "67616859586835": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1870",
           "title": "イチゴ"
@@ -7527,7 +7541,7 @@
       "url": "https://i-bloom.shop/products/pancake-tower",
       "variants": {
         "49967487189267": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "3520",
           "title": "バター"
