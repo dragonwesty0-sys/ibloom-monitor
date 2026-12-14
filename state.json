@@ -48,14 +48,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "本文・画像を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
-    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "ca2d2074464b1330d96726487e435a9bd29224cc78c5ef0ca88e98e099b23294",
