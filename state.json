@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-14T23:55:49.154268+00:00",
+  "catalog_checked_at": "2026-12-15T01:10:55.704496+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -48,11 +48,21 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: フルーツコレクション\nhttps://i-bloom.shop/collections/fruitscollection",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: 春満開！サクラコレクション\nhttps://i-bloom.shop/collections/spring-color"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "01895a4aaecf317926f28fee600717191fda593488047fdf6e96e0e2b843b3a8",
-      "text": "3a179789b9bb69e785311b3164ac234ab0e35301fa0a88011d02269e1099d1c6",
+      "text": "4de3ffbc7ff21c673d73f9831ec2913bab7270820aad534e0d799d0c7e5e0c39",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -182,7 +192,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "b7a3bbcafe82a7e90c80e969c524209a7674d04a90edae3a61a81f0281105bd1",
+      "text": "43c4b53323ed9e243de2112412ea98cea10a66fa03cbfd6a5e9f3d7766e3a4c5",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -197,7 +207,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "97e20bdb45e64679267788d03dbbbfdd8080056ed9f7d7bf05f7f35e38fa5643",
-      "text": "7c84ac7b675d6ca7e086e0558b868dad3c17dc930eae76e29031dd074353fe8d",
+      "text": "8ff5e5102e6b13cc8a9ae15c8d94393b39b77e498ee16eef9e6be91c38bfaf62",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -207,7 +217,7 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "2ca3bdcaabf3bee3459d3d6881dcd83e222f7faed6c066b6b2b638ec632d9a8d",
+      "text": "2afa7497fbba3272420f82f22dcfe4dc9a89a0f6abf2349d6bd8442ef28210b3",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
@@ -467,7 +477,7 @@
     },
     "https://i-bloom.shop/collections/fruitscollection": {
       "images": "251f9950eef4fdedc1d3daa2c85d8ff090f8d17e1f01c4479111e46c9359575e",
-      "text": "a642484bb518e461a6465f25713963e4e02150829960d5166d794232b4cbde7f",
+      "text": "37b6730db4e16f50548e84a965a730dfeee37faf5ec820016608176c75fe96a9",
       "title": "コレクション: フルーツコレクション"
     },
     "https://i-bloom.shop/collections/halloween_collection": {
@@ -552,22 +562,22 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "e5d6c1ecff004c458a87b9e42817d87940d84dc6359dd15d7b4e07c08e7f29aa",
+      "text": "cd822199e845cd5b64dcdd0bef7b662d96158e367ae395fd12559e1d21953203",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "b8719bb6967dd8035850c63196600eee7c39b3baaeb5811ee7f515310be8df24",
+      "text": "d5a8d2c0505c430f46a5efedc7a4afff13eda9222713056e563f1de09660dbb9",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "a4513670cb08244de4f3f89c3820bc5e1adc996d89f309f74a2285eb605bea49",
-      "text": "cb0e2977ffa3383969b55b51846416dc37bc868aa8315e72afa0f381e4ec96bf",
+      "text": "7945c87ec25af7384b2bda631d456f0f295d4562bce3a8d79c955f89fae12dc0",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
       "images": "bd95057d5f1efb2ab01c886bcada885429a5ae8c5e1c32db758a0823c2c9edb8",
-      "text": "d8aaf98c455b57f0218955982f681bba4015dfa418294dbcb243cac3379bd56f",
+      "text": "7ea1a1f2e9d80722753f121a30e97ca63b527e35b5c7bf2dc30aedfb15cca219",
       "title": "コレクション: 春満開！サクラコレクション"
     },
     "https://i-bloom.shop/collections/surprise-egg-collection": {
