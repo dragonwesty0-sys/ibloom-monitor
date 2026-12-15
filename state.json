@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-15T22:45:01.411188+00:00",
+  "catalog_checked_at": "2026-12-15T23:56:42.242206+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,11 +50,19 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜ちみたん マシュロスクイーズ / Default Title\nhttps://i-bloom.shop/products/chimitan?variant=67827725107475",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "01895a4aaecf317926f28fee600717191fda593488047fdf6e96e0e2b843b3a8",
-      "text": "9c76a7fe2d3e54af560618abff80d592ba855a4079a6dc016c1042d2812d0a33",
+      "text": "bbc4ebcf0c5b7e5f807aa0986227d11f5eb796f0da66ab16fd65080f3ac2fafb",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -199,7 +207,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "97e20bdb45e64679267788d03dbbbfdd8080056ed9f7d7bf05f7f35e38fa5643",
-      "text": "b77edb319369eaf4d0c3f6f2170ba675dc8fc0b3132350a352bc5d470b56e153",
+      "text": "8ef47533d3462143d444c9afee544d64e1a507e8168233d70d9efc3924522dd8",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -244,7 +252,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "0db58fc5991d381a850de39fef78b194a686c94097535d79ccca5b9ef676ec5f",
+      "text": "03261bcba7f142e6a098616c795d6b2b20d5ab6a55b1df9553319d1828849592",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -459,7 +467,7 @@
     },
     "https://i-bloom.shop/collections/collab": {
       "images": "3b6d834390a56a60c2fa06ee1516c6a82b2a338bf41d5d85940c1b4614146128",
-      "text": "e8b693f552120efffa0fa63b3639188d04e10c474a057c50a2c76432c13e8ca0",
+      "text": "e8bfefc2b53bf28cfdb0d55f4750b48ef3af196cc0984408ec481012470f429b",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -534,7 +542,7 @@
     },
     "https://i-bloom.shop/collections/new-items": {
       "images": "b0c73c7d4a95cf07675a2af838aee61290e0c81cdb530bce77b78f9e7821de80",
-      "text": "30f74b5c882cf05853c3e8cacd824b5e503ab94a23d61598131861e2ca2422a4",
+      "text": "a342f37bf582f017bbd8b5230178640fe7ddf0eb904a9335c19e77be8eae0616",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
@@ -554,7 +562,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "9c01cafbd1ac2835c96460433210f07b69ee456f097767bf0ee3e5af427f42cc",
+      "text": "4ee7d454509455af6bee55db30322707fa108fe72876a81b136a250a876c1ab9",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -3873,7 +3881,7 @@
       "url": "https://i-bloom.shop/products/chimitan",
       "variants": {
         "67827725107475": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1463",
           "title": "Default Title"
