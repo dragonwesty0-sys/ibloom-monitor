@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-16T15:13:49.161817+00:00",
+  "catalog_checked_at": "2026-12-16T15:52:35.148411+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,11 +50,16 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "df16f490f994586547269397e7edb5ad8b80b270ba41362e0edebd768e93bcd5",
-      "text": "bba34500ef60183f90545da66bd878eb5da0f126c7311b49c66afae76b50b9fe",
+      "text": "cc5d059f9a8d0204c64e87d0fed927f039ae17bacc191ba0e08512dc332c8672",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -199,7 +204,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "97e20bdb45e64679267788d03dbbbfdd8080056ed9f7d7bf05f7f35e38fa5643",
-      "text": "ce61e8873cfdacca82282fa9c259f4b53b989adfed1fb5f38e39923c3d61fc8d",
+      "text": "664a26f9fde31c78b957a1ccd07c57f58c9e69a1b0b72d17a348716c05588130",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -554,7 +559,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "05d2e7724d07f5649c075edddda77cb8b491596f7882becc70f84a11eacbcc24",
+      "text": "21f70264f2b455685dd0bc7ee969e925fe3286f5feee0c44e6a5f04afbf81e32",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -564,7 +569,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "9201528c77987cb8bb64d698544baf07f84a0271fce6dc175368695dce465ecf",
-      "text": "ab188ad4ffda40d379692e45d2fe6d82b4d0d4428982611e5492d0d91230394f",
+      "text": "4f559256138ef52d3d24156123a5c4a764fc0c63ab75e7ed560270b9bf001fac",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
