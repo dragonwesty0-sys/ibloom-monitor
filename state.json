@@ -50,11 +50,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "本文・画像を更新｜\nhttps://i-bloom.shop/",
-    "本文・画像を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
-    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c10f958c4589a0b9e97b5f4677590363c686c788f66447739f64e1da16c36e02",
