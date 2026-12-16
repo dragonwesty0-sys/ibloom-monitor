@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-16T03:17:37.444258+00:00",
+  "catalog_checked_at": "2026-12-16T03:59:56.589821+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,7 +50,10 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文・画像を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文・画像を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c10f958c4589a0b9e97b5f4677590363c686c788f66447739f64e1da16c36e02",
@@ -458,8 +461,8 @@
       "title": "ロリポップガール"
     },
     "https://i-bloom.shop/collections/collab": {
-      "images": "3b6d834390a56a60c2fa06ee1516c6a82b2a338bf41d5d85940c1b4614146128",
-      "text": "e8b693f552120efffa0fa63b3639188d04e10c474a057c50a2c76432c13e8ca0",
+      "images": "866627cf91f00ebc8d92f0965ce1e4c0c47b6a0906e394fd09523c90f5e5e72b",
+      "text": "925e26a4c0360639dfeda6195d0da90e3482ff0d986fea634b126db891580539",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -558,8 +561,8 @@
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
-      "images": "c3615539c0cbda6aef3c45e2a9e12ceb70c82433220454d7dff431b2c04700ad",
-      "text": "36a5414b1c02fe80fe64164e08263002674573f3cb82315612a792870bbcefd9",
+      "images": "959baf4927327e5c4c9fff03c85de6fe0e4177ebd2fb346da5aa56b621684201",
+      "text": "7e01bdc17319585ea097d4e99f6556807a89e788bfc99a2e2b6de340110b930f",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
