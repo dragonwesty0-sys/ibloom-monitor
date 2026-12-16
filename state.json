@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-16T01:55:09.914012+00:00",
+  "catalog_checked_at": "2026-12-16T02:34:11.783737+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,11 +50,17 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜プチもなか / プチもなか（白）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248360723",
+    "再入荷｜アイラブピーチ クイーン / ピンク\nhttps://i-bloom.shop/products/i-love-peach-queen-2?variant=68099932389651",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "01895a4aaecf317926f28fee600717191fda593488047fdf6e96e0e2b843b3a8",
-      "text": "91582bd806455184df09d90b10d58fcd619f9f323679be98082b4743ebee39dd",
+      "text": "e2eca3d1f6e462387a8475fe44d14a2d2a7fb34d23cea5c86d34c0a0caa415cd",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -184,7 +190,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "ac894cd2e8ac00d405e0b7a6b8269528e1942b427546ed3eeb7dceaf9623f8c8",
+      "text": "ac0fe7ed8898b3e2a2e96f9a6d8e180f1dc3b95e7fda9de0dd92af18114ae02c",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -209,7 +215,7 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "e4252413484b143c1079e313b448fe94ffb5bbf6fdb54d6b96e5d5bb3e7860ba",
+      "text": "b33fc3b4d1603e6c0d75a0df000619c761bf48bbc4d28180f9847d811d26c2fa",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
@@ -2783,7 +2789,7 @@
       "url": "https://i-bloom.shop/products/puchi-monaka",
       "variants": {
         "54069248360723": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1298",
           "title": "プチもなか（白）"
@@ -6665,7 +6671,7 @@
       "url": "https://i-bloom.shop/products/i-love-peach-queen-2",
       "variants": {
         "68099932389651": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "6600",
           "title": "ピンク"
