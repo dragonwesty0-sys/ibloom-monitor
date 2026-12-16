@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-16T07:45:06.469335+00:00",
+  "catalog_checked_at": "2026-12-16T08:38:10.278738+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,11 +50,22 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜アイラブピーチ クイーン / ピンク\nhttps://i-bloom.shop/products/i-love-peach-queen-2?variant=68099932389651",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: フルーツコレクション\nhttps://i-bloom.shop/collections/fruitscollection",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: 春満開！サクラコレクション\nhttps://i-bloom.shop/collections/spring-color"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c10f958c4589a0b9e97b5f4677590363c686c788f66447739f64e1da16c36e02",
-      "text": "b24dda3c6727ca02549aca94984515ae4a6222a9f5f8114b3570259e14fd693d",
+      "text": "bba34500ef60183f90545da66bd878eb5da0f126c7311b49c66afae76b50b9fe",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -184,7 +195,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "ac0fe7ed8898b3e2a2e96f9a6d8e180f1dc3b95e7fda9de0dd92af18114ae02c",
+      "text": "ac894cd2e8ac00d405e0b7a6b8269528e1942b427546ed3eeb7dceaf9623f8c8",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -199,7 +210,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "97e20bdb45e64679267788d03dbbbfdd8080056ed9f7d7bf05f7f35e38fa5643",
-      "text": "35b96e5b3c4091f6669063f9ab32179927621e579a1483932121aa64208bd323",
+      "text": "2c8adc88d74b09a0fc7a039f9604d30a5f378c5b9637e2dd23d6318542869cd5",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -209,7 +220,7 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "b33fc3b4d1603e6c0d75a0df000619c761bf48bbc4d28180f9847d811d26c2fa",
+      "text": "e4252413484b143c1079e313b448fe94ffb5bbf6fdb54d6b96e5d5bb3e7860ba",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
@@ -469,7 +480,7 @@
     },
     "https://i-bloom.shop/collections/fruitscollection": {
       "images": "251f9950eef4fdedc1d3daa2c85d8ff090f8d17e1f01c4479111e46c9359575e",
-      "text": "37b6730db4e16f50548e84a965a730dfeee37faf5ec820016608176c75fe96a9",
+      "text": "7f2a08f9548299c03f559c284108d20473c5d650edc1da443bfd430f49e752dc",
       "title": "コレクション: フルーツコレクション"
     },
     "https://i-bloom.shop/collections/halloween_collection": {
@@ -554,22 +565,22 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "2d5407c400173d1948713f001b6f1460779047c6d663951ee7088ad6f0c0d69c",
+      "text": "26fd5ebec794ded1b288bfed7db57a445ac8a24b26ffa83af3d96fa49ae2d489",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "959baf4927327e5c4c9fff03c85de6fe0e4177ebd2fb346da5aa56b621684201",
-      "text": "7e01bdc17319585ea097d4e99f6556807a89e788bfc99a2e2b6de340110b930f",
+      "text": "b7990ea8290bd8dae3a520401eb42890ebcf6cb2abaf73161d5deb0cfbd484a7",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "9201528c77987cb8bb64d698544baf07f84a0271fce6dc175368695dce465ecf",
-      "text": "db4d20723701f0291160c8c9cb74a8ecf2ccb1385bc14fbadce5efbb6a1873f1",
+      "text": "ab188ad4ffda40d379692e45d2fe6d82b4d0d4428982611e5492d0d91230394f",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
       "images": "bd95057d5f1efb2ab01c886bcada885429a5ae8c5e1c32db758a0823c2c9edb8",
-      "text": "7ea1a1f2e9d80722753f121a30e97ca63b527e35b5c7bf2dc30aedfb15cca219",
+      "text": "f9ba1ee9d80f7ccf8c44b8dad025d3f554c472bac471209f2897be224c9ef542",
       "title": "コレクション: 春満開！サクラコレクション"
     },
     "https://i-bloom.shop/collections/surprise-egg-collection": {
@@ -6665,7 +6676,7 @@
       "url": "https://i-bloom.shop/products/i-love-peach-queen-2",
       "variants": {
         "68099932389651": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "ピンク"
