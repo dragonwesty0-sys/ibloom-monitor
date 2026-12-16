@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-16T13:35:54.065425+00:00",
+  "catalog_checked_at": "2026-12-16T14:26:25.533452+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,11 +50,21 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜プチもなか / いちごプチもなか（ピンク）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248393491",
+    "売り切れ｜マーモのくつした / ピンクくつした\nhttps://i-bloom.shop/products/marmo-sox?variant=67999533695251",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "df16f490f994586547269397e7edb5ad8b80b270ba41362e0edebd768e93bcd5",
-      "text": "181efffe2413491ce1910c5935499b92e7288871a39dbd1cabc053a0a6fb1ece",
+      "text": "bba34500ef60183f90545da66bd878eb5da0f126c7311b49c66afae76b50b9fe",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -144,7 +154,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "bb30af0ee5918a94b1a19b8c6ffa03f48a010e175fffb1a7f4827ed1daf3c7ea",
+      "text": "dac6da48861306fa0f63a6aa9cc12ddbe3660355fd07fefdd1c3547cd6d27916",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -199,7 +209,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "97e20bdb45e64679267788d03dbbbfdd8080056ed9f7d7bf05f7f35e38fa5643",
-      "text": "23efbd0c61e05924436893eb22139b8ba9dabef882fc8889c372d18579b4164c",
+      "text": "ce61e8873cfdacca82282fa9c259f4b53b989adfed1fb5f38e39923c3d61fc8d",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -244,12 +254,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "4db2b02a20a71c18bdaa9d83e773afec9b563285766d5e10b07c631049d5465c",
-      "text": "d115d9d982239321e224c691a9d946ee475e4ca39cb5b5781ffa90b66fbdccb0",
+      "text": "5d0249184d60c41589b37f4c975f277869f03d0766e52eefcf478f9f48b59ab7",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "2b08025c2c783f4f447070ab38b1368c1577366648a674ba47502ceef724132f",
-      "text": "74d598f78b5652aaec5396772515cea06dee8abb5537420fec74aa9ffd4f8376",
+      "text": "439e4e7400c061cc3f3d18044983f3f4f55d03bbfe5a32e6447a37136ecd0bd8",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -554,7 +564,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "2ccd18c4d94f3e1f4726d6d37fc4e22f9bd80de7ed876063279636022bb31542",
+      "text": "05d2e7724d07f5649c075edddda77cb8b491596f7882becc70f84a11eacbcc24",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -594,7 +604,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "e078505351be45cb0f7cddbeb581c573f774f691f6dd1c35d755a8f1053d3cb6",
+      "text": "bd847ffea984c7025899fe3368ce6a9ca6f9da153e680664764ba872af11fc30",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -1705,7 +1715,7 @@
       "url": "https://i-bloom.shop/products/marmo-sox",
       "variants": {
         "67999533695251": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "ピンクくつした"
@@ -2789,7 +2799,7 @@
           "title": "プチもなか（白）"
         },
         "54069248393491": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "いちごプチもなか（ピンク）"
