@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T22:59:14.322604+00:00",
+  "catalog_checked_at": "2026-12-17T23:28:43.112336+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,11 +56,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜もっちりだるま / プチベビーベア（福）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822861967635",
+    "売り切れ｜マーモのくつした / ピンクくつした\nhttps://i-bloom.shop/products/marmo-sox?variant=67999533695251",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "a6595f37d7437628a4f6104d0c9587781deb4b011c133f170521d7002c727d24",
-      "text": "adc06ccf50ff86dcbfd9c3bbe48ba8389b2b484155f9b0cc914725ccc8800b69",
+      "text": "b9fb552d39dccff884b7f63963279787fd5a4f9e6a1ec2f74992b66aec440456",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -150,7 +159,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "4a572eedb4e4b657ad04164619e760caa5cd26a5317b42200161deec96ea643c",
+      "text": "957f87f9f76868e97d667caaf39737c033aa6eea468a33090399749872da49e0",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -205,7 +214,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "81eaf0277eda87c2b77afd0919dcb3f40ff299adf0ec1b467e46c21ae1ef345d",
-      "text": "94824d1631b635220280b07e4409165afeb19ef535e45f10b4980ab1e0fd49a7",
+      "text": "0247ba87a62291c8ef26bbb9d8f15abf04cdbaeba208c32ba55fa109c598c03d",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -560,7 +569,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "f86bfa338ea9645f363cd7547b93f01797b96ad35b920a7c161812905e77b91e",
+      "text": "b80d43a58cf4e3b7f47528c3d777f1bb9b2f8054b751c389b840a2b12a7ab5bc",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -570,7 +579,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "9c55714586dd9b588e27df4ce308cf78bbaacf4f71cd7eba134db14858bae9d2",
-      "text": "20753299e0540620dcc7d10e029c650776c822d50744246d666fe9e8a36d4753",
+      "text": "d6e7477f93d5551c669548325287c2a23bd5bf42b541f1fcbd6711adb0894a07",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -600,7 +609,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "e078505351be45cb0f7cddbeb581c573f774f691f6dd1c35d755a8f1053d3cb6",
+      "text": "bd847ffea984c7025899fe3368ce6a9ca6f9da153e680664764ba872af11fc30",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -1737,7 +1746,7 @@
       "url": "https://i-bloom.shop/products/marmo-sox",
       "variants": {
         "67999533695251": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "ピンクくつした"
@@ -2325,7 +2334,7 @@
           "title": "プチ（ハート）"
         },
         "53822861967635": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "プチベビーベア（福）"
