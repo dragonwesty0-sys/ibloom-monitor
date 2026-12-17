@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T23:28:43.112336+00:00",
+  "catalog_checked_at": "2026-12-17T23:56:28.317553+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,7 +56,9 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜パオパオ飯店 / ギョウザさん\nhttps://i-bloom.shop/products/paopao-restaurant?variant=50758486032659"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "a6595f37d7437628a4f6104d0c9587781deb4b011c133f170521d7002c727d24",
@@ -8609,7 +8611,7 @@
           "title": "パオ店主"
         },
         "50758486032659": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1518",
           "title": "ギョウザさん"
