@@ -50,9 +50,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "画像を更新｜\nhttps://i-bloom.shop/"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "fc9c32b54143316c318e452fd097cdce115759fa1fef8072eb11cff9d6840109",
