@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T00:40:42.844242+00:00",
+  "catalog_checked_at": "2026-12-17T01:39:26.031395+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,10 +50,12 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "画像を更新｜\nhttps://i-bloom.shop/"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "df16f490f994586547269397e7edb5ad8b80b270ba41362e0edebd768e93bcd5",
+      "images": "fc9c32b54143316c318e452fd097cdce115759fa1fef8072eb11cff9d6840109",
       "text": "d613e0130abfedaa5ddd534afdfd8583e0ea25dd6b551d43d8051009a64d15b4",
       "title": ""
     },
