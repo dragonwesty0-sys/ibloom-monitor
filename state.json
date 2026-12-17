@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T09:18:03.046612+00:00",
+  "catalog_checked_at": "2026-12-17T10:05:06.537397+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,11 +56,17 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "9d2c849e1f7a38a058af947b0e42364963715c3fa41ebdeeb0475c1f54c9fbb1",
-      "text": "441000f84bc424194af3a45bf247e04cf27d8eb645790fab88700426f15bd48f",
+      "text": "260cd556f99c3e5e0d792940ecbd276542e1255edc7aff63bd01a3f239fcf5dc",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -205,7 +211,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "7b6aae5ea1e70179151f8fb1210437b32b2268850081a2ebe63ca69d8786f78d",
-      "text": "f166694e05d7db478f48cfe5df56c62af09e9be1994c01eff4f8331cc3830c5f",
+      "text": "62c72b048b6e1abb4087d317d5ac6c9f076836c082f09154d9ff9c91941094c0",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -250,7 +256,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "c8009da4d2ddcf9e4a497ef37590c33a0bdc07e551547a31cad0e1687db97844",
+      "text": "bcc3fa03265e87de620ca92a9ea101abe609d4855c7a1f0ba2009e97ef5b63a7",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -465,7 +471,7 @@
     },
     "https://i-bloom.shop/collections/collab": {
       "images": "35237f0bd1632f7f9bfe140220793d93d69d7a5c95ea4216872271e9e90c9f7b",
-      "text": "ed573d3ecb1f542a5058ae2799a9eb43c84b3e8e09760ddbc9f7a77b7a3d1b86",
+      "text": "6c4dbf630ea411796f9b0503fa9a83c45caeec94d3469b4cf144bfeb5e11019e",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -540,7 +546,7 @@
     },
     "https://i-bloom.shop/collections/new-items": {
       "images": "2ecb78d4ebce9a0aafe77707241f525c6b07bd46904512cb88d462f5a6aca636",
-      "text": "2afa1ddb0e6ac75ba4750a12cb17010c3f0694860756f3e2a53d4a6c11e99977",
+      "text": "147cf5c768d450c202f173f631bd7f0c34a5ddd901fe4eba33d36ba44777c54d",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
