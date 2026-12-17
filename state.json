@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T21:24:41.092033+00:00",
+  "catalog_checked_at": "2026-12-17T21:58:30.682134+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,7 +56,17 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜メロンパン　クイーン / Default Title\nhttps://i-bloom.shop/products/melon-bread-queen?variant=53846464954643",
+    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "a6595f37d7437628a4f6104d0c9587781deb4b011c133f170521d7002c727d24",
@@ -185,12 +195,12 @@
     },
     "https://i-bloom.shop/collections/2026october-01": {
       "images": "e1d4ca8c6da4ba8df5bba32cd496d38832b2f714f2a974f29ab61d242fa951a7",
-      "text": "cbb1db2aa2c15f4dbbe93e8a62edf57a6411f6048c2bdea745a9b565785d26ec",
+      "text": "1b1b1fd07acf0583ad5df068e89c028e3cd975260e6791b36686fe73cb79ef7f",
       "title": "コレクション: 10月新商品&再入荷 第1弾こちら★"
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "a9dda4d817b5c2c8e64f4454791e662ecd0fe84f024a927e2abc78885f52f4e0",
+      "text": "6858580326e021a0fb39ce29064caa3c742c651f5ce27073e3080e9b6796fb26",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -205,7 +215,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "81eaf0277eda87c2b77afd0919dcb3f40ff299adf0ec1b467e46c21ae1ef345d",
-      "text": "91a7874cb51a81ccf2a06b1e0f870e8a38a79a695e84015080d7928d5c7bd5ce",
+      "text": "083785e04673f9c911f1b9fd79e137709645e80997165121dcbdd95e83a1a6df",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -215,17 +225,17 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "e4252413484b143c1079e313b448fe94ffb5bbf6fdb54d6b96e5d5bb3e7860ba",
+      "text": "05155875fc4a3b8445f8d4347ea370b13e1acd99198376e0d9d48df38655eb4e",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "ba7b258cd7e490c58263f2b7d6affc99e3513777d70646f7bf7904f531389ef9",
+      "text": "28bcaa2ad632471a1f574a6b70f5cc2d0bd01f4abc27f2b50bfe81a4eaf8338b",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "49acfeb7e0fabc6ec7febb5f03bcaaf47a2c7e0fece0ad851d76026f1d4c7f8a",
+      "text": "774caf9e58cabffba71e7ec5e7780e259ed7052035e43b0bdd68ef658dcfc2db",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -560,12 +570,12 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "bfb086d85f0f65950661cf714a76157e00dff4dcb763668092ead851801768e6",
+      "text": "67738a0e3c8733657dccd336f404e3b27c07ccfbaff6f162691fe3873a95c185",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "6bc44067e4568677ad515eab96299c6930d7a6bfa51d6e8152eca38a87d8c972",
-      "text": "7bde95e17db2f6b262e8f01843ad5baeb65e0cbe86dd1132302f3ba77899ef19",
+      "text": "9b986ad70ce3715f31919372224576a7082ccc7570bbae1acc0edae6a7ee5ac0",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
@@ -2339,7 +2349,7 @@
       "url": "https://i-bloom.shop/products/melon-bread-queen",
       "variants": {
         "53846464954643": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "Default Title"
