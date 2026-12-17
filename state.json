@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T08:27:40.917805+00:00",
+  "catalog_checked_at": "2026-12-17T09:18:03.046612+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,11 +56,25 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜テーブルロールドッグ / バター\nhttps://i-bloom.shop/products/table-roll-dog?variant=53816316854547",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: 2025 年間人気ランキング\nhttps://i-bloom.shop/collections/2025-%E5%B9%B4%E9%96%93%E4%BA%BA%E6%B0%97%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
+    "本文を更新｜コレクション: 第5回アイブルームキャラクターズ総選挙！\nhttps://i-bloom.shop/collections/2025_character_election",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: なりきり食べ物キャラ&動物コレクション\nhttps://i-bloom.shop/collections/narikiri-collection",
+    "本文を更新｜コレクション: ★12月以降発送 のご予約商品\nhttps://i-bloom.shop/collections/pre-order-qr",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: iBLOOMキャラクターコレクション\nhttps://i-bloom.shop/collections/thankyou_collection",
+    "本文を更新｜2025 年間ランキング\nhttps://i-bloom.shop/pages/2025ranking"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "9d2c849e1f7a38a058af947b0e42364963715c3fa41ebdeeb0475c1f54c9fbb1",
-      "text": "5ae78878d03d582b0ea87161e82a11efcd5508984055e52e0897d29cb284fd0d",
+      "text": "441000f84bc424194af3a45bf247e04cf27d8eb645790fab88700426f15bd48f",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -150,7 +164,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "977b96a7c8f620c1d6cb1197b1922a3b0dc3b76a37eed79ef67cc7e88d3c6a98",
+      "text": "2a7853faec91b644a692fcdfc6db29e67dd46439a656407990fd0a1f8f930820",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -170,12 +184,12 @@
     },
     "https://i-bloom.shop/collections/2025-%E5%B9%B4%E9%96%93%E4%BA%BA%E6%B0%97%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0": {
       "images": "1387f0ee4175fa8575bd3e2a2d38dfcde93b60d4886361be19c17012d3c5c9c8",
-      "text": "7e126b2158498a46bf8b3d6c9eec58eab56b8f5fcca35a66e71f3ea7eb8df052",
+      "text": "7657701ef623dbc7ceb2e5b20d9dcf2097a2ad923d96e7bfc342d08bfdf1fbae",
       "title": "コレクション: 2025 年間人気ランキング"
     },
     "https://i-bloom.shop/collections/2025_character_election": {
       "images": "0aef22e0998735ea80a5b0ba7b0a820476031a7552788c0efd32fa231ae16933",
-      "text": "a9094bdbf7ada758b1260eb28381105e8ede239e8c4c0dda9b1eee1b67445368",
+      "text": "1d0baa839a2739b1034ba8284ea0cdf9122cfd0ec9f014b4428c295310a680b6",
       "title": "コレクション: 第5回アイブルームキャラクターズ総選挙！"
     },
     "https://i-bloom.shop/collections/2026_newyear_collection": {
@@ -205,7 +219,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "7b6aae5ea1e70179151f8fb1210437b32b2268850081a2ebe63ca69d8786f78d",
-      "text": "7937fd2adefcf52f27f8bd845d222156ca041c62c3f2700469feb72e1d825f71",
+      "text": "f166694e05d7db478f48cfe5df56c62af09e9be1994c01eff4f8331cc3830c5f",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -250,7 +264,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "0e508ea067d0b479f7653aa0f6630d4928fd54f7bc14868e17789c84fe48fafc",
+      "text": "c8009da4d2ddcf9e4a497ef37590c33a0bdc07e551547a31cad0e1687db97844",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -535,7 +549,7 @@
     },
     "https://i-bloom.shop/collections/narikiri-collection": {
       "images": "f6afd4ee0b8035885fa2ffb5e1ceb950a7f5cbed9278498a7c1f93da6a747105",
-      "text": "a347bece71ef50da079df82cd8ec84d57fb176794155431f37182b56063d0b22",
+      "text": "f02730b1e93c0e62069b4b65845bd08902914eb88e04eaf9418608392a5e197d",
       "title": "コレクション: なりきり食べ物キャラ&動物コレクション"
     },
     "https://i-bloom.shop/collections/new-items": {
@@ -555,12 +569,12 @@
     },
     "https://i-bloom.shop/collections/pre-order-qr": {
       "images": "a72f079974ce575ec06897bc32aa2f89b213e537a8fd4d3fe0a2876b865b09aa",
-      "text": "9c89e3368dadbedf71f541f444090fa85472e87a53ec632abef5edd85c90ed64",
+      "text": "817c52f49ca48cb16f55986ae555cd3e6eb1bbef6ea0f857067e150b061e4b4e",
       "title": "コレクション: ★12月以降発送 のご予約商品"
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "fc1c005561a40013de4b252d69c3df36c5cede8c43f8c77485b813e676072ad6",
+      "text": "fd97833df00680c6f95fa714930b04a57c810c932e008be650c4420efb5c9cb0",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -570,7 +584,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "fec0c22f181c452fbf74d8e9e340d8ae58816aefce99566da9c6556e140cc1ef",
-      "text": "6026551db64aef98a763c64624b1a7b10f9064defeaffb39a42e79e16993b181",
+      "text": "0c05a469a7bd40744993a74c00e3d9f0a4d922d97fbbb0aa9c7007162a1ed1f5",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -585,7 +599,7 @@
     },
     "https://i-bloom.shop/collections/thankyou_collection": {
       "images": "c8649c2240ae321ab2b76d4bba73d99a79e843488a022ceb0a6f7055f5765bfc",
-      "text": "e2a78e793b5b8fd5e3c60e600313dc50ce748ceeb40309aa4bc5506dc5d4a91a",
+      "text": "0bec5c718561c764c77bc018ba28e753845af892321ecb085a70e3f3f558c59f",
       "title": "コレクション: iBLOOMキャラクターコレクション"
     },
     "https://i-bloom.shop/collections/valentine-collection": {
@@ -610,7 +624,7 @@
     },
     "https://i-bloom.shop/pages/2025ranking": {
       "images": "f791eec6a699e58021cc9cd2aa6727f59a5dbb966010676c8a24c0ee1b426bd9",
-      "text": "b297025944ad7ae2e516b1ecac1094bf54edbbe80668a12c64471664eda4dd16",
+      "text": "9a16e2fa00ea5fb3c044d09356bc4d321d90e1974643347f201872ab446d4f1f",
       "title": "2025 年間ランキング"
     },
     "https://i-bloom.shop/pages/about-points": {
@@ -2239,7 +2253,7 @@
       "url": "https://i-bloom.shop/products/table-roll-dog",
       "variants": {
         "53816316854547": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1210",
           "title": "バター"
