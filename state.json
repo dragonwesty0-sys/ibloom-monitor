@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T19:41:07.400770+00:00",
+  "catalog_checked_at": "2026-12-17T20:14:54.197701+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,11 +56,18 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: なりきり食べ物キャラ&動物コレクション\nhttps://i-bloom.shop/collections/narikiri-collection",
+    "本文を更新｜コレクション: ★12月以降発送 のご予約商品\nhttps://i-bloom.shop/collections/pre-order-qr",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "db3dd64796af018e79da9068c61b7f36a65920c7d5ef3ae1906ae3524de4ab44",
-      "text": "1fecdf576a2dd3f4a6797ee89c97c5cc18f73cc00f74f0ad5a740ef4c62c88bd",
+      "text": "a4ddcd159adc8f072bdd97aed75d6adde9d2b474984a46a53265e6cc495714c9",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -205,7 +212,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "334dc6483e940989144e4f11c332e745aee999cbdcf0bf3ae0b4715a76e9f53c",
-      "text": "620e75344ee6845b6c034c6a41bc20c996c273392d4382302315ce14ccd0c9dc",
+      "text": "4f659dae8b311929765c750325d40e2bbb5790202277e183b2561e3229fa947e",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -250,7 +257,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "b1c72d1c3dc4ce46ef4be101b184a8be678afc9e1c27ddb1dbe01d1870b24d61",
+      "text": "7e4c1ff1dfe5e974721c7869d87ffa2fd252f34f506796207452b0daa6067d0a",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -535,7 +542,7 @@
     },
     "https://i-bloom.shop/collections/narikiri-collection": {
       "images": "f6afd4ee0b8035885fa2ffb5e1ceb950a7f5cbed9278498a7c1f93da6a747105",
-      "text": "f02730b1e93c0e62069b4b65845bd08902914eb88e04eaf9418608392a5e197d",
+      "text": "a347bece71ef50da079df82cd8ec84d57fb176794155431f37182b56063d0b22",
       "title": "コレクション: なりきり食べ物キャラ&動物コレクション"
     },
     "https://i-bloom.shop/collections/new-items": {
@@ -555,7 +562,7 @@
     },
     "https://i-bloom.shop/collections/pre-order-qr": {
       "images": "a72f079974ce575ec06897bc32aa2f89b213e537a8fd4d3fe0a2876b865b09aa",
-      "text": "817c52f49ca48cb16f55986ae555cd3e6eb1bbef6ea0f857067e150b061e4b4e",
+      "text": "9c89e3368dadbedf71f541f444090fa85472e87a53ec632abef5edd85c90ed64",
       "title": "コレクション: ★12月以降発送 のご予約商品"
     },
     "https://i-bloom.shop/collections/r-anking": {
@@ -570,7 +577,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "9c55714586dd9b588e27df4ce308cf78bbaacf4f71cd7eba134db14858bae9d2",
-      "text": "1c3739dd6a2bfbbc7310ffb57ccfd67cf2b4036e2ae85fc11a9d9ff0ad10885e",
+      "text": "94db3f6bf71096ae358c28820de57488118ba151701a71862d3d4c1f7be00920",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
