@@ -56,17 +56,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "再入荷｜ちみたん マシュロスクイーズ / Default Title\nhttps://i-bloom.shop/products/chimitan?variant=67827725107475",
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
-    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
-    "本文を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "6ed1e4ca1ed17b95f574e018d9ffd808df75d2cbd2bd0366fcde2b48678030ba",
