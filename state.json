@@ -50,10 +50,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜プチもなか / プチもなか（白）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248360723",
-    "本文を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "fc9c32b54143316c318e452fd097cdce115759fa1fef8072eb11cff9d6840109",
