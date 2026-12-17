@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T06:31:05.182642+00:00",
+  "catalog_checked_at": "2026-12-17T07:37:59.687306+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -50,11 +50,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜もっちりだるま / プチ（ハート）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822861934867",
+    "再入荷｜マーモのくつした / ピンクくつした\nhttps://i-bloom.shop/products/marmo-sox?variant=67999533695251",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "fc9c32b54143316c318e452fd097cdce115759fa1fef8072eb11cff9d6840109",
-      "text": "d613e0130abfedaa5ddd534afdfd8583e0ea25dd6b551d43d8051009a64d15b4",
+      "images": "69f74eb78555c09a0a238357122eb4c38f302b9ea574268b019bba33d1b3d8c2",
+      "text": "0f6aed953ba6beec2a7170265829954e845d8404ee25cbee88c46e410a6893b3",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -144,7 +153,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "f25908e16e78a4dab6cd6729d3cd9cb1879ca05878a3312ded9f4e9a66c7406f",
+      "text": "bb30af0ee5918a94b1a19b8c6ffa03f48a010e175fffb1a7f4827ed1daf3c7ea",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -199,7 +208,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "97e20bdb45e64679267788d03dbbbfdd8080056ed9f7d7bf05f7f35e38fa5643",
-      "text": "f1f833e5c2827a439bba4675adb9d0e3de7ec78de7864575e2ba98e46e666a31",
+      "text": "44a796e72fed38c28bde1891b88ccef2071728308a534e1a932b34b41c90a944",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -554,7 +563,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "aed4933363494a5c7e990403eff62dfc23db8a7e8aad7898e9925aa7fecf68c7",
+      "text": "1dade26a6e4f4dc2347e5660caeec9e9dd890bf084e64b3dbe33f6c7f09fcca5",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -563,8 +572,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "9201528c77987cb8bb64d698544baf07f84a0271fce6dc175368695dce465ecf",
-      "text": "4f559256138ef52d3d24156123a5c4a764fc0c63ab75e7ed560270b9bf001fac",
+      "images": "e27d4950593429221efba31ca88250b8a1eec9088ef4eec877cdea3e1206120a",
+      "text": "61c5c68cd2370e523dc61fe255079d95c037d4a383c6793c12dbd3a24a2ce4ce",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -594,7 +603,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "bd847ffea984c7025899fe3368ce6a9ca6f9da153e680664764ba872af11fc30",
+      "text": "e078505351be45cb0f7cddbeb581c573f774f691f6dd1c35d755a8f1053d3cb6",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -1705,7 +1714,7 @@
       "url": "https://i-bloom.shop/products/marmo-sox",
       "variants": {
         "67999533695251": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1298",
           "title": "ピンクくつした"
@@ -2267,7 +2276,7 @@
           "title": "マーモ（福）"
         },
         "53822861934867": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1298",
           "title": "プチ（ハート）"
