@@ -56,10 +56,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "本文を更新｜コレクション: 春満開！サクラコレクション\nhttps://i-bloom.shop/collections/spring-color",
-    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "6ed1e4ca1ed17b95f574e018d9ffd808df75d2cbd2bd0366fcde2b48678030ba",
