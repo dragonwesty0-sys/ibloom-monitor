@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-17T10:45:17.096372+00:00",
+  "catalog_checked_at": "2026-12-17T11:20:44.059993+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,11 +56,33 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜マーモのくつした / ピンクくつした\nhttps://i-bloom.shop/products/marmo-sox?variant=67999533695251",
+    "売り切れ｜ちみたん マシュロスクイーズ / Default Title\nhttps://i-bloom.shop/products/chimitan?variant=67827725107475",
+    "売り切れ｜メロンパン　クイーン / Default Title\nhttps://i-bloom.shop/products/melon-bread-queen?variant=53846464954643",
+    "売り切れ｜アイラブピーチ クイーン / ピンク\nhttps://i-bloom.shop/products/i-love-peach-queen-2?variant=68099932389651",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文を更新｜コレクション: フルーツコレクション\nhttps://i-bloom.shop/collections/fruitscollection",
+    "本文を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: 春満開！サクラコレクション\nhttps://i-bloom.shop/collections/spring-color",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "6ed1e4ca1ed17b95f574e018d9ffd808df75d2cbd2bd0366fcde2b48678030ba",
-      "text": "642a006b5c5cd7235ed761b7f723ed22c1bb1f5443f238982416b0ad29351246",
+      "text": "c742919a2639add8e77eaac8b87f78fe0a03c318e104eca12f0f72de583ab6c2",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -150,7 +172,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "9488f4d9e9a22ddf8cc67f37854daf7e1a634ce012af14a441a5a04f6b4720ca",
+      "text": "9c0eaa744444e5a9b0bd0f479e67041a86a7a872e62429c9e1e27aad6c15abd7",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -185,12 +207,12 @@
     },
     "https://i-bloom.shop/collections/2026october-01": {
       "images": "e1d4ca8c6da4ba8df5bba32cd496d38832b2f714f2a974f29ab61d242fa951a7",
-      "text": "cbb1db2aa2c15f4dbbe93e8a62edf57a6411f6048c2bdea745a9b565785d26ec",
+      "text": "1b1b1fd07acf0583ad5df068e89c028e3cd975260e6791b36686fe73cb79ef7f",
       "title": "コレクション: 10月新商品&再入荷 第1弾こちら★"
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "fdba8b2d41d8c89df3074a7b39c2897b7e43018cb0cce461f9da0a3f3a6a8473",
+      "text": "6858580326e021a0fb39ce29064caa3c742c651f5ce27073e3080e9b6796fb26",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -205,7 +227,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "334dc6483e940989144e4f11c332e745aee999cbdcf0bf3ae0b4715a76e9f53c",
-      "text": "55bb827ec91a14f8a0160b65714d653cb195e81a981260082a1382b6e117d2ee",
+      "text": "f81ac0d44bcdb6325453aa457cce4e93b0f58f1872b3a94dae1da30416dc4ca8",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -215,17 +237,17 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "b33fc3b4d1603e6c0d75a0df000619c761bf48bbc4d28180f9847d811d26c2fa",
+      "text": "05155875fc4a3b8445f8d4347ea370b13e1acd99198376e0d9d48df38655eb4e",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "ba7b258cd7e490c58263f2b7d6affc99e3513777d70646f7bf7904f531389ef9",
+      "text": "28bcaa2ad632471a1f574a6b70f5cc2d0bd01f4abc27f2b50bfe81a4eaf8338b",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "49acfeb7e0fabc6ec7febb5f03bcaaf47a2c7e0fece0ad851d76026f1d4c7f8a",
+      "text": "774caf9e58cabffba71e7ec5e7780e259ed7052035e43b0bdd68ef658dcfc2db",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -250,7 +272,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "c8009da4d2ddcf9e4a497ef37590c33a0bdc07e551547a31cad0e1687db97844",
+      "text": "bcc3fa03265e87de620ca92a9ea101abe609d4855c7a1f0ba2009e97ef5b63a7",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -465,7 +487,7 @@
     },
     "https://i-bloom.shop/collections/collab": {
       "images": "35237f0bd1632f7f9bfe140220793d93d69d7a5c95ea4216872271e9e90c9f7b",
-      "text": "fd8dea01e5dc66518f93083076a0122cb612d5457f52eb6dcabe599b96b5630a",
+      "text": "6c4dbf630ea411796f9b0503fa9a83c45caeec94d3469b4cf144bfeb5e11019e",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -475,7 +497,7 @@
     },
     "https://i-bloom.shop/collections/fruitscollection": {
       "images": "251f9950eef4fdedc1d3daa2c85d8ff090f8d17e1f01c4479111e46c9359575e",
-      "text": "37b6730db4e16f50548e84a965a730dfeee37faf5ec820016608176c75fe96a9",
+      "text": "7f2a08f9548299c03f559c284108d20473c5d650edc1da443bfd430f49e752dc",
       "title": "コレクション: フルーツコレクション"
     },
     "https://i-bloom.shop/collections/halloween_collection": {
@@ -540,7 +562,7 @@
     },
     "https://i-bloom.shop/collections/new-items": {
       "images": "3471d644e17d3c4a88d783b92c59510cab226d9b114bdf8c88db1187fb927632",
-      "text": "8ec179089ca8f78adc8a523c5de05de7d5c354277d099b2cec8357a7ebb3fe57",
+      "text": "9fd71fa60b865b8c40c525ce9fd49d35ce3d865ea66c5d1d302ade3e5fa4a110",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
@@ -560,22 +582,22 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "238b0efdaef33ce249b49cae950cc5e26c4d1a5524e15e685350fe6c4fc55507",
+      "text": "b458c718847fb7dd7027840561f31d3b93dc2e1efd95dc81be39e36520ed6e5b",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "6bc44067e4568677ad515eab96299c6930d7a6bfa51d6e8152eca38a87d8c972",
-      "text": "12fbd2608c5a0513fa68cd6ac8643122213438e9d1de98999e387282e1ef5669",
+      "text": "9b986ad70ce3715f31919372224576a7082ccc7570bbae1acc0edae6a7ee5ac0",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "b4b3714f83982bbd48017f0bd03028468c6bbceff8f09dfb5cf62c3f1436f0bb",
-      "text": "14351382ef86f9b0143b8f1fc54655f7d12b5277937ee2af7b55c96ff9a53664",
+      "text": "208f0190b20157ffb5356600cacbfba19a3b220329a609ac6f938b00f6c7c35c",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
       "images": "bd95057d5f1efb2ab01c886bcada885429a5ae8c5e1c32db758a0823c2c9edb8",
-      "text": "7ea1a1f2e9d80722753f121a30e97ca63b527e35b5c7bf2dc30aedfb15cca219",
+      "text": "f9ba1ee9d80f7ccf8c44b8dad025d3f554c472bac471209f2897be224c9ef542",
       "title": "コレクション: 春満開！サクラコレクション"
     },
     "https://i-bloom.shop/collections/surprise-egg-collection": {
@@ -600,7 +622,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "e078505351be45cb0f7cddbeb581c573f774f691f6dd1c35d755a8f1053d3cb6",
+      "text": "bd847ffea984c7025899fe3368ce6a9ca6f9da153e680664764ba872af11fc30",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -1737,7 +1759,7 @@
       "url": "https://i-bloom.shop/products/marmo-sox",
       "variants": {
         "67999533695251": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "ピンクくつした"
@@ -2339,7 +2361,7 @@
       "url": "https://i-bloom.shop/products/melon-bread-queen",
       "variants": {
         "53846464954643": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "Default Title"
@@ -3879,7 +3901,7 @@
       "url": "https://i-bloom.shop/products/chimitan",
       "variants": {
         "67827725107475": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1463",
           "title": "Default Title"
@@ -6797,7 +6819,7 @@
       "url": "https://i-bloom.shop/products/i-love-peach-queen-2",
       "variants": {
         "68099932389651": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "ピンク"
