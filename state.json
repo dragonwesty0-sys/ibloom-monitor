@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-18T05:55:36.075736+00:00",
+  "catalog_checked_at": "2026-12-18T06:35:10.318140+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,7 +56,10 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "9324417fc248ff6249dc334a6b057e1247eb3310ac6e7c9e8815bccae264438d",
@@ -560,12 +563,12 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "f86bfa338ea9645f363cd7547b93f01797b96ad35b920a7c161812905e77b91e",
+      "text": "d24431122d2c403b8ada53ccf2ba6992cd059a971136926e85438fa27ef32d87",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "6bc44067e4568677ad515eab96299c6930d7a6bfa51d6e8152eca38a87d8c972",
-      "text": "9b986ad70ce3715f31919372224576a7082ccc7570bbae1acc0edae6a7ee5ac0",
+      "text": "7bde95e17db2f6b262e8f01843ad5baeb65e0cbe86dd1132302f3ba77899ef19",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
