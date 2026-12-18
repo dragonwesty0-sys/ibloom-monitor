@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-18T11:20:10.832902+00:00",
+  "catalog_checked_at": "2026-12-18T11:58:05.114802+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -56,11 +56,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜もっちりだるま / プチベビーベア（福）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822861967635",
+    "売り切れ｜プチもなか / いちごプチもなか（ピンク）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248393491",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "90c4ace98c72075df32208bf2a92a99ea5f271678ae482985d21b089e7826a43",
-      "text": "87645c73cb2c09b29306ecdf3140797485d1c2ab11436a21ab8e20257ecfc46e",
+      "text": "e7f2600876579dbbc2d89bd1ac1f37187b85fc1f9f4f29b23e85d30525351a15",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -150,7 +159,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "e4c233b583c64511a56ec544f00adf6a74c055e1e2379ade6709099b3f7f1426",
+      "text": "4a572eedb4e4b657ad04164619e760caa5cd26a5317b42200161deec96ea643c",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -205,7 +214,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "fccd5302a69505ad5933e01dba3eb4ddbb5f6a1573d2faf40c3b198c7ebf058f",
-      "text": "ca70f422be6008d954014b71349ec731e6953798523f87b9495beb1551f0322b",
+      "text": "31619911faf4ec365939ccb3ff857f2a90be57ef569a9715f03e303a916ab0ee",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -255,7 +264,7 @@
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "3edac8729148932553e9885fadb7fdecb1f685f9046efbb8e372b52a25c85df9",
+      "text": "8b1d0a0f5c849f38575ad84649d478df074b6863021f26972d1fab53be9605ee",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -560,7 +569,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "74a3b40db389be25036c9abfcb1246bd0288e16fd48f30097b33653a4b6944f9",
+      "text": "f1a5237ccba62ada9c2d9bfb44df65f32bfb1f369050c29c60c36164ec8b90c2",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -570,7 +579,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "0229bea1a4b9573f8e583d6c2f2f9fb2a41a7f7c7938df3ea52d62072a6eab20",
-      "text": "eab6ecbd1515641b5c69ac448373a8dd96b3226f6c7d1ea817e89753ba707c2f",
+      "text": "d691525645d677eb269fa885e32aebd4fa97e790518a06f2df6b2a266cfd941e",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2325,7 +2334,7 @@
           "title": "プチ（ハート）"
         },
         "53822861967635": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "プチベビーベア（福）"
@@ -2875,7 +2884,7 @@
           "title": "プチもなか（白）"
         },
         "54069248393491": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "いちごプチもなか（ピンク）"
