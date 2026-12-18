@@ -56,15 +56,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
-    "本文を更新｜コレクション: フルーツコレクション\nhttps://i-bloom.shop/collections/fruitscollection",
-    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
-    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "90c4ace98c72075df32208bf2a92a99ea5f271678ae482985d21b089e7826a43",
