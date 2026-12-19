@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-19T04:59:55.884414+00:00",
+  "catalog_checked_at": "2026-12-19T05:31:48.728190+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -59,11 +59,18 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜もっちりだるま / プチベビーベア（福）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822861967635",
+    "売り切れ｜パオパオ飯店 / パオ店主\nhttps://i-bloom.shop/products/paopao-restaurant?variant=50758485999891",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "28cc1eb04901c037437aceb6b3c2836bb44a5040a54b224d4e0b791760d87cf6",
-      "text": "199fb362a438b5768ccd6eef35342fc650ad569c947da256208b93ec2b9a6c87",
+      "text": "6965c43b9d54ff4aa22cabe5794906e2e51b44e1e2bebd77bbc41458b7a484d2",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -208,7 +215,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "2f83dcc4359fcc1abbc36049ce0ec474dc981d7988b54fb5e57aa927c60d3dc4",
-      "text": "9d17f79316717d42601864951695283fda3a71bf860c148100564c8049f57ee8",
+      "text": "37f7e72b5f4c7d26209661b2c63556d7b2ba0bd88d9b53f5766dbcfb2bce264e",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -563,7 +570,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "3bc45099824d0040f87e20e78264c42af74a38659fb5100b7973da4321c6127b",
+      "text": "ed80659c7a83fbd3b467a5d6199031b29d35f5f9d417fc4c415faef966996d3e",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -573,7 +580,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "3f43e1e1ec415499e2991be4f2cd71deafd476e661b5324d42f0afa23eb0a755",
-      "text": "ddc6d4459601ddc0b760aa47212f6c98f9b05c151e3350cd80f0e60dbda36202",
+      "text": "64a5257e540e945a7776338e73efbc20924bdfd13d615c0aee735f41359a0189",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2328,7 +2335,7 @@
           "title": "プチ（ハート）"
         },
         "53822861967635": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "プチベビーベア（福）"
@@ -8606,7 +8613,7 @@
       "url": "https://i-bloom.shop/products/paopao-restaurant",
       "variants": {
         "50758485999891": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1628",
           "title": "パオ店主"
