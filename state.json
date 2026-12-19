@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-19T16:51:13.222068+00:00",
+  "catalog_checked_at": "2026-12-19T17:15:59.024126+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -60,11 +60,17 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜もっちりだるま / マーモ（苺）\nhttps://i-bloom.shop/products/mocchiri-daruma-2?variant=53822857478419",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "28cc1eb04901c037437aceb6b3c2836bb44a5040a54b224d4e0b791760d87cf6",
-      "text": "6b0c8681481a468ef889af6ff7d1299073c2ca11aa4a1758dd41fdc7d219f68b",
+      "text": "b3ad11834167e8379fe58c0acdf701a18cb3d758b7edc98f3f57c181c149f21a",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -209,7 +215,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "2f83dcc4359fcc1abbc36049ce0ec474dc981d7988b54fb5e57aa927c60d3dc4",
-      "text": "a2c6a77c4cdc8df843ba21c87fb448d93a93e8268896b9708dd68ea0ceca6121",
+      "text": "163d44f002ebd95b8e49a3d03a4af4b14129562bb74e360e80dfdf3f1e65a80b",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -564,7 +570,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "0357e55e9920791188acbca33e128ec2c526c63b6aac396c2fba91236da85008",
+      "text": "8c072289adb302c2e126b6959e0f64dcd5d2bf4fd92970a986f3bc2c34ba959e",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -574,7 +580,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "3f43e1e1ec415499e2991be4f2cd71deafd476e661b5324d42f0afa23eb0a755",
-      "text": "36fdd54a39bdb5e82fdbb6f655f38e033596f7480b7a4fb0095f15a6d6b456e4",
+      "text": "54fc6598fa3ecb6d2fbf8007fefa8638c48322e8c27fe45c651ff2e60548a531",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2311,7 +2317,7 @@
       "url": "https://i-bloom.shop/products/mocchiri-daruma-2",
       "variants": {
         "53822857478419": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "マーモ（苺）"
