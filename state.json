@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-19T12:18:32.949075+00:00",
+  "catalog_checked_at": "2026-12-19T13:08:36.071187+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -60,11 +60,24 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜プチパン / こんがりプチパン\nhttps://i-bloom.shop/products/puchi-bread?variant=52542566629651",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文を更新｜コレクション: ★12月以降発送 のご予約商品\nhttps://i-bloom.shop/collections/pre-order-qr",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "28cc1eb04901c037437aceb6b3c2836bb44a5040a54b224d4e0b791760d87cf6",
-      "text": "4ad3a6f80ef46df98be54797b5f3f8284de7b212c5d8ab33b0f7bf33a0492eda",
+      "text": "44840c9e2fcf21571086e0e083f0a72132e20773800db1733348e793839c630b",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -154,7 +167,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "aa32edf7e61ddcb2c057c39d9e8e92ebefbf775e28d8d727465e6f8ffff3c4c7",
+      "text": "456c037d001fba7b3df74f81e63e5839f2864ee412abfde931b510ce20e2c8d8",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -209,7 +222,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "2f83dcc4359fcc1abbc36049ce0ec474dc981d7988b54fb5e57aa927c60d3dc4",
-      "text": "79b1d025120bf0c285569430993d1fd4ed97ed1e877dea72eaaf98e8784eb040",
+      "text": "e272d50bfa4379a6e27b78b8e3ff5f395403a0ab61cefe519ecd98800be9fd5d",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -224,12 +237,12 @@
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "586b90bf0a875e94374495cc8d95f46b83cb1519a4164269afad61775752db5b",
+      "text": "28bcaa2ad632471a1f574a6b70f5cc2d0bd01f4abc27f2b50bfe81a4eaf8338b",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "6122fd7b3e15c76acdf517db130adbaa5cf4b39a70220855bee2d9c6c5c840d2",
+      "text": "774caf9e58cabffba71e7ec5e7780e259ed7052035e43b0bdd68ef658dcfc2db",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -254,12 +267,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "eabfe37ffe14ead538d9dc9012b4015febf28d560d4e0bed732a529ef547fd77",
+      "text": "959fef7b8052520fbe4fa913891d1db39b2623fb1d46576ec787b3db0759b6bd",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "28ad64182e97f1b04a78bfe298e05b7344b6660b016168469b43a02b30723723",
+      "text": "8b1d0a0f5c849f38575ad84649d478df074b6863021f26972d1fab53be9605ee",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -469,7 +482,7 @@
     },
     "https://i-bloom.shop/collections/collab": {
       "images": "35237f0bd1632f7f9bfe140220793d93d69d7a5c95ea4216872271e9e90c9f7b",
-      "text": "b10c0529ee9b590fd69db128c4ab0de3dd4916e2ffa8aadd3462ce47eb848088",
+      "text": "6612410f5c8344d2a52c4c7ee08e6496750f4604f9efc3b38565d29b87a5a7ce",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -559,12 +572,12 @@
     },
     "https://i-bloom.shop/collections/pre-order-qr": {
       "images": "a72f079974ce575ec06897bc32aa2f89b213e537a8fd4d3fe0a2876b865b09aa",
-      "text": "f5b415366f39ce681d260f48635f9a153cdbdd645fe2d78a4ebf57aa1a5f4a6d",
+      "text": "9907cce8983ff82747fd2769c6b36823351bb385953645fe55f9d2a97554aff0",
       "title": "コレクション: ★12月以降発送 のご予約商品"
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "c425734e8e8217f2624a6d7c9d22c9a709c7fbeadd44759c3ac079da1c417179",
+      "text": "f2d7de8fc2c2811f69450ec39e45ea36be66e96fdddd6bb780322d1daee5c3ea",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -574,7 +587,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "3f43e1e1ec415499e2991be4f2cd71deafd476e661b5324d42f0afa23eb0a755",
-      "text": "ad62bf568ce9353418856c640d3be09d9be19e8909d008cf6eaa766f67489972",
+      "text": "ed7ca7312d8958ef898714e24cb1ab0f2ff47cd9f49a27d257ae02c5eca895d5",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -1721,7 +1734,7 @@
           "title": "プチパン"
         },
         "52542566629651": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1958",
           "title": "こんがりプチパン"
