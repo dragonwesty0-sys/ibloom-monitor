@@ -60,11 +60,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜ふっくらおにぎり / マーモ明太子(赤)\nhttps://i-bloom.shop/products/fukkura-onigiri-5?variant=67850961387795",
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "28cc1eb04901c037437aceb6b3c2836bb44a5040a54b224d4e0b791760d87cf6",
