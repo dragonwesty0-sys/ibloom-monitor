@@ -60,14 +60,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "再入荷｜プチもなか / いちごプチもなか（ピンク）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248393491",
-    "本文・画像を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
-    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "368640f042b29ded7f84d2e8974ab9c4399b2d0187d54f654fa7d5d304e630c8",
