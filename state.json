@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-19T02:28:21.793115+00:00",
+  "catalog_checked_at": "2026-12-19T03:09:39.225602+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -37,8 +37,9 @@
     "https://i-bloom.shop/collections/xmas"
   ],
   "instagram": {
-    "latest": 1797495128,
+    "latest": 1797649259,
     "seen": [
+      "DhHUDasuFdR",
       "DhCuHQmDt4Q",
       "DhCt5m4ApgW",
       "DhCtqFHFGl4",
@@ -56,7 +57,14 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜プチもなか / いちごプチもなか（ピンク）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248393491",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "Instagram 新規投稿｜❣モッシュ2027年福袋❣ 年始は、スクイーズが詰まったおトクな福袋を限定数量販売！ 予約はなし・モッシュ各店でゲットしてね（オンラインでの発売はありません） ★原宿店★ 1/2発売：限定30個 キングピーチが入ったビッグ!!な福袋🍑 税込￥11,000円（→約15,000円相当のスクイーズ入り✨ ★年末年始の店舗営業時間について 12/31(木) → 16:00まで営業 1/1(金) → 終日休業 1/2(土) → 通常営業（10:3\nhttps://www.instagram.com/reel/DhHUDasuFdR/"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "05b4ed8a32afd44b619776123705fee2c44b83347a4c3759f05073a817e718a4",
@@ -150,7 +158,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "e4c233b583c64511a56ec544f00adf6a74c055e1e2379ade6709099b3f7f1426",
+      "text": "4a572eedb4e4b657ad04164619e760caa5cd26a5317b42200161deec96ea643c",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -205,7 +213,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "c1b67e23f1656ba2dc4a94e1cdc6e2512d1789a0d2bf52797346b870cd8a6364",
-      "text": "5dad170f24fa553138167668b0cc128cc210a9c6cbfb61903e8bd26c43f8bbac",
+      "text": "c92f3797cf0c824254819d9dd99d5f9924940632d55b299915d449cef149b0c7",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -255,7 +263,7 @@
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "3edac8729148932553e9885fadb7fdecb1f685f9046efbb8e372b52a25c85df9",
+      "text": "8b1d0a0f5c849f38575ad84649d478df074b6863021f26972d1fab53be9605ee",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -560,7 +568,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "c74e167a4d38f977efd7616ef30b7e8bcc015196a240d4400c0541faceaa8e07",
+      "text": "f1a5237ccba62ada9c2d9bfb44df65f32bfb1f369050c29c60c36164ec8b90c2",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -2875,7 +2883,7 @@
           "title": "プチもなか（白）"
         },
         "54069248393491": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1298",
           "title": "いちごプチもなか（ピンク）"
