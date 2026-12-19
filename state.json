@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-19T15:13:58.042811+00:00",
+  "catalog_checked_at": "2026-12-19T15:44:13.710334+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -60,11 +60,15 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜ふっくらおにぎり / マーモ明太子(赤)\nhttps://i-bloom.shop/products/fukkura-onigiri-5?variant=67850961387795",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "28cc1eb04901c037437aceb6b3c2836bb44a5040a54b224d4e0b791760d87cf6",
-      "text": "44840c9e2fcf21571086e0e083f0a72132e20773800db1733348e793839c630b",
+      "text": "fb82d556947f39e457fdb2c20c7511946d030bcdbca064c30697a2d0b1661744",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -209,7 +213,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "2f83dcc4359fcc1abbc36049ce0ec474dc981d7988b54fb5e57aa927c60d3dc4",
-      "text": "e272d50bfa4379a6e27b78b8e3ff5f395403a0ab61cefe519ecd98800be9fd5d",
+      "text": "fa33c0a42c375c5dba94ce82b91008474c2a7fd172db55aec3c3baf690007d48",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -1823,7 +1827,7 @@
       "url": "https://i-bloom.shop/products/fukkura-onigiri-5",
       "variants": {
         "67850961387795": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1100",
           "title": "マーモ明太子(赤)"
