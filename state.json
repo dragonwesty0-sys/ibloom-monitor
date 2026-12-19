@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-19T18:09:26.025779+00:00",
+  "catalog_checked_at": "2026-12-19T18:45:19.318138+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -60,11 +60,18 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜プチもなか / いちごプチもなか（ピンク）\nhttps://i-bloom.shop/products/puchi-monaka?variant=54069248393491",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "28cc1eb04901c037437aceb6b3c2836bb44a5040a54b224d4e0b791760d87cf6",
-      "text": "b3ad11834167e8379fe58c0acdf701a18cb3d758b7edc98f3f57c181c149f21a",
+      "images": "368640f042b29ded7f84d2e8974ab9c4399b2d0187d54f654fa7d5d304e630c8",
+      "text": "bd16d977d77576962295389ea7c12c572c4075def9b24e06865afbeb7cfc20a3",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -154,7 +161,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "b24872de0d6debc19ad4e263ac13310d36b0d050cb51205f6ca95c05e3093cc1",
+      "text": "6488940ef9190139e13100b588d97cb6d0e5faee4407fc35ae0af35fa3399afb",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -208,8 +215,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "2f83dcc4359fcc1abbc36049ce0ec474dc981d7988b54fb5e57aa927c60d3dc4",
-      "text": "163d44f002ebd95b8e49a3d03a4af4b14129562bb74e360e80dfdf3f1e65a80b",
+      "images": "87f536e56bf7141d608aeeec9291df835e7ea954589d32db168f49d22813b818",
+      "text": "1d88a4364e26e6487f7256e154cba4f175c269f92bcbfda75af67106067115a5",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -259,7 +266,7 @@
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "8b1d0a0f5c849f38575ad84649d478df074b6863021f26972d1fab53be9605ee",
+      "text": "3edac8729148932553e9885fadb7fdecb1f685f9046efbb8e372b52a25c85df9",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -564,7 +571,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "93a246d811b9f8ed5e5bde89becbae9b5230656ba2cefee6f62226759347dcd6",
-      "text": "8c072289adb302c2e126b6959e0f64dcd5d2bf4fd92970a986f3bc2c34ba959e",
+      "text": "92635896131b4c1013a8292df84767e372915a1cf540ec991266cc05c629cae7",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -2879,7 +2886,7 @@
           "title": "プチもなか（白）"
         },
         "54069248393491": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1298",
           "title": "いちごプチもなか（ピンク）"
