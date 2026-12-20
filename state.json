@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-20T02:01:41.658121+00:00",
+  "catalog_checked_at": "2026-12-20T02:39:22.776329+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -60,11 +60,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜アイラブストロベリー クイーン / Default Title\nhttps://i-bloom.shop/products/i-love-strawberry-queen?variant=52542566793491",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: フルーツコレクション\nhttps://i-bloom.shop/collections/fruitscollection",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: クリスマス特集\nhttps://i-bloom.shop/collections/xmas"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "368640f042b29ded7f84d2e8974ab9c4399b2d0187d54f654fa7d5d304e630c8",
-      "text": "fa17897e4759ea895ead65bdc48b5928c8c95d21d1d7e1ccc1efe3c6d63529bf",
+      "text": "b2a61623233c08ae2b0166060fc01e484bb67d2191ea3893b128d48745bb5cdc",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -194,7 +203,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "d1d97692f10c324e732ea60362a0dcb231e03acaea695dc94213b6df925579e2",
+      "text": "4a2eace3d08094d0192888cba1af803e5e556fea57c0617037c9084448a15985",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -209,7 +218,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "87f536e56bf7141d608aeeec9291df835e7ea954589d32db168f49d22813b818",
-      "text": "199375801286ef0be821b57ab4111f2f0c515e55eb8f3d1f28b70575b133206f",
+      "text": "bcdf04c1413e952c50c950b8e280e89a622bc952160bf293d665f3279ec020d7",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -219,7 +228,7 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "fd2a26f2c6bb4636c8e4c6cd540f7260ea4c07b415514bb30ba555b8993e42c4",
-      "text": "088783bf6372848e05b1313bc212699e38abc80837cec73b0a23ff770b4702ca",
+      "text": "b2ee2507106a93805e5afefa32950915c100fb151b99c430955c76df62813558",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
@@ -479,7 +488,7 @@
     },
     "https://i-bloom.shop/collections/fruitscollection": {
       "images": "251f9950eef4fdedc1d3daa2c85d8ff090f8d17e1f01c4479111e46c9359575e",
-      "text": "59f27763ab67b976e55d3bd4dc653323955a981159b891d480cb9640d28265e3",
+      "text": "81a8d9dbb53386f04512e5b5befd755b1726272f7a815df838cdf08fbc0647cc",
       "title": "コレクション: フルーツコレクション"
     },
     "https://i-bloom.shop/collections/halloween_collection": {
@@ -569,7 +578,7 @@
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "6bc44067e4568677ad515eab96299c6930d7a6bfa51d6e8152eca38a87d8c972",
-      "text": "b4a6a19d0cc4d240c7e2a8ee89bebff64afcbeada33cd6b46c1426e5ce73840a",
+      "text": "71b101dda8f08f599866358bfca4e6c9ee286b88d86f119280fefed4e3c44a6c",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
@@ -604,7 +613,7 @@
     },
     "https://i-bloom.shop/collections/xmas": {
       "images": "8c4c2b24f950dfd42a28d750d6c541de96597a4bfe8fa7eedccbbd8e8351a6d2",
-      "text": "b7d9b8234eb3e96547eeed07d3d88278cbc33f99d20a6ff00fac1b325c87cc07",
+      "text": "40cbc80b63662b7c3a24b2942f87ce1310650483a2e5f42e6b8013fcf9a7a490",
       "title": "コレクション: クリスマス特集"
     },
     "https://i-bloom.shop/pages/%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89-keywords": {
@@ -1767,7 +1776,7 @@
       "url": "https://i-bloom.shop/products/i-love-strawberry-queen",
       "variants": {
         "52542566793491": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "Default Title"
