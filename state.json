@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-20T00:25:38.821553+00:00",
+  "catalog_checked_at": "2026-12-20T01:25:34.724558+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -60,11 +60,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: キャラスイーツ特集\nhttps://i-bloom.shop/collections/chara_sweets",
+    "本文を更新｜コレクション: ★12月以降発送 のご予約商品\nhttps://i-bloom.shop/collections/pre-order-qr",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "368640f042b29ded7f84d2e8974ab9c4399b2d0187d54f654fa7d5d304e630c8",
-      "text": "9269a0501966140f6002557b339231e4346723a6c86a808ce1a601892c77b667",
+      "text": "fa17897e4759ea895ead65bdc48b5928c8c95d21d1d7e1ccc1efe3c6d63529bf",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -209,7 +218,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "87f536e56bf7141d608aeeec9291df835e7ea954589d32db168f49d22813b818",
-      "text": "43e93eab2e8c0357cb28544e139441731c00747f309202ad6eec6a35db6e3e87",
+      "text": "199375801286ef0be821b57ab4111f2f0c515e55eb8f3d1f28b70575b133206f",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -224,12 +233,12 @@
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "28bcaa2ad632471a1f574a6b70f5cc2d0bd01f4abc27f2b50bfe81a4eaf8338b",
+      "text": "586b90bf0a875e94374495cc8d95f46b83cb1519a4164269afad61775752db5b",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "774caf9e58cabffba71e7ec5e7780e259ed7052035e43b0bdd68ef658dcfc2db",
+      "text": "6122fd7b3e15c76acdf517db130adbaa5cf4b39a70220855bee2d9c6c5c840d2",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -254,12 +263,12 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "959fef7b8052520fbe4fa913891d1db39b2623fb1d46576ec787b3db0759b6bd",
+      "text": "2fb43804c89d4a3cbaad1d3b679bc35d4d989608c050468496f76458404bafe7",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
       "images": "12076162a5075fb995fd5926c83880e8e0a3797b23ef27e5ac2a5b62cfda3938",
-      "text": "8b1d0a0f5c849f38575ad84649d478df074b6863021f26972d1fab53be9605ee",
+      "text": "28ad64182e97f1b04a78bfe298e05b7344b6660b016168469b43a02b30723723",
       "title": "コレクション: キャラスイーツ特集"
     },
     "https://i-bloom.shop/collections/character-ab": {
@@ -559,7 +568,7 @@
     },
     "https://i-bloom.shop/collections/pre-order-qr": {
       "images": "a72f079974ce575ec06897bc32aa2f89b213e537a8fd4d3fe0a2876b865b09aa",
-      "text": "9907cce8983ff82747fd2769c6b36823351bb385953645fe55f9d2a97554aff0",
+      "text": "f5b415366f39ce681d260f48635f9a153cdbdd645fe2d78a4ebf57aa1a5f4a6d",
       "title": "コレクション: ★12月以降発送 のご予約商品"
     },
     "https://i-bloom.shop/collections/r-anking": {
@@ -574,7 +583,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "3f43e1e1ec415499e2991be4f2cd71deafd476e661b5324d42f0afa23eb0a755",
-      "text": "54fc6598fa3ecb6d2fbf8007fefa8638c48322e8c27fe45c651ff2e60548a531",
+      "text": "dd620f12714f600dcbc70d336608eb390353a378cabef2d208342b07766f28c7",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
