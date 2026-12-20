@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-20T09:39:16.576824+00:00",
+  "catalog_checked_at": "2026-12-20T10:12:10.569851+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -61,7 +61,9 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜プチパン / プチパン\nhttps://i-bloom.shop/products/puchi-bread?variant=52542566596883"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "368640f042b29ded7f84d2e8974ab9c4399b2d0187d54f654fa7d5d304e630c8",
@@ -1716,7 +1718,7 @@
       "url": "https://i-bloom.shop/products/puchi-bread",
       "variants": {
         "52542566596883": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1958",
           "title": "プチパン"
