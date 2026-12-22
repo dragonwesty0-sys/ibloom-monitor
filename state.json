@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-21T18:14:18.924737+00:00",
+  "catalog_checked_at": "2026-12-22T00:39:54.063503+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -62,11 +62,15 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "afac3196010ebd34d3bcff847d4c3b1181536ed17f5d7951649a6dd29ae55798",
-      "text": "7be3b0fd601cf73aac5580dc347d92fe379aa376824a12c72ac3c46c23deb550",
+      "images": "added021206b17d4448bdc3ddb90c5b8369978a08c9282a398f5dddf93443dc7",
+      "text": "a8f9a1922281158eea86f4d57a2442ea826874f672657112ccfa805c468b3cb1",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -210,8 +214,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "f8c5b5bacf835bd2c4e7d22481a77a21a95c1a7f9faa2cbe2a19087c7f373e66",
-      "text": "db893575f3873c33e0a8d5ca713210db849ff909d0a76d06e71ae1e0902fa1af",
+      "images": "39c91e8f0f0b7e1d2ca98b6d536335a7af767ba36d8cd42d1c03e2a0ba780380",
+      "text": "a09519c5bdf9196578625e8ebe8f0380d26ba6188363730f2f386fec6328c413",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -575,8 +579,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "4008fc12182fa1787d7a47684bf6879c24a6e4956123c767e7185ed8b96b4f13",
-      "text": "5b2ff38577f8cb1c9bc1423b3eda2867c57c44908e1088e45fb95112a6240639",
+      "images": "7e2bcba7d14b2c7d9ec0c1f51676d6830e8f3e08d9ebccfaeb6e34649ecfe1dd",
+      "text": "13732620f9677c3819b7370a578e9dd1e3c956cf87fce4eda574e27b3969b941",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
