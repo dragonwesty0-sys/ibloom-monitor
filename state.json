@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-22T20:38:21.040533+00:00",
+  "catalog_checked_at": "2026-12-23T00:45:12.186529+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -62,11 +62,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜アイラブピーチ クイーン / イエロー\nhttps://i-bloom.shop/products/i-love-peach-queen-2?variant=68099932422419",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文・画像を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "45c2f072e9b4c8d4af27846fc32d24f00ec0be2f559367104637333ee3301afc",
-      "text": "acb27090b176dd2a64ca52b7686000f12665745af6618733c5ecbffff5686475",
+      "images": "bcaa9afb84742b9820fa113d0204004e17054f21dd7f418920d63b611f32669f",
+      "text": "1c9553168d46b75e83441259f29c737a100e7d81bc93755243d0db0b86db5fdd",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -156,7 +165,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "b48f1db7ea28c8f4eedb3a8b28403c05b3b44485f210c261b1a40dddc1e8770d",
+      "text": "4bec1ac9889e003b86942daa29899d13096fb03b4b6b5a73520a76c42715227a",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -210,8 +219,8 @@
       "title": "コレクション: 501円〜1,000円"
     },
     "https://i-bloom.shop/collections/all-items": {
-      "images": "aa5215cb0d9b6dd7abb83009632774831aa781ff6d9d58208c4694429584b0d8",
-      "text": "be85acc60b896d5cbd4c1e23df75080d1a897a4ed206080590900a81cdbb026c",
+      "images": "0daef7b91eb1c57d27a1bedfa31ea10e131f29c749d0a34629b1b10d727fa6ed",
+      "text": "a92b3d6f3ca35af63527971b7be79b95ed83022da3b7d5210d8261a91c21f687",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -256,7 +265,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "42c4c41c48beb0592025db9bcedc2c59f13c992aaca0f1b9ddbdc0cd5853e52c",
+      "text": "df02a16065ef48b04cd16d3dd93f254c4e576a9325a9e2ccdc4c351b8780eddb",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -471,7 +480,7 @@
     },
     "https://i-bloom.shop/collections/collab": {
       "images": "35237f0bd1632f7f9bfe140220793d93d69d7a5c95ea4216872271e9e90c9f7b",
-      "text": "336967b7fef739296509ecae519f2a3624afa360a9ea1c7b989ada20b4d1c4c2",
+      "text": "70cd6a3cb9714b995cddf21bbc2aef4227e35bed7c4f00fd03f74b43cfd8d803",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -566,7 +575,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "d61370c6b09776054bf746a4486e529e97667dfed7248c3ecea4765b860e7ca2",
-      "text": "41d043fdb1bd125c406c4565836bab372ebde086abbc4c9718f167b4b60cb1dd",
+      "text": "e7716aa91a2d36fe5826c8771cb55b33ee662755a5aad1f9841c7813d1c52a66",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -575,8 +584,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "8837d2a00475d942c5c3f782ce49264d16ae4fa233552a2f653830b80e481737",
-      "text": "ef17d76d464f42bbf2e5b2f1d4bb137a0b0e2871744744662b1e8028b8631431",
+      "images": "ca1ea9eb53ebcd1f6143b412c5694b3a0943ac371b8a2b5d804027cf1125bc70",
+      "text": "e814553ca253196a267137188795ccb4b405ddb1079686c89aceee56dd29dba2",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -6809,7 +6818,7 @@
           "title": "ピンク"
         },
         "68099932422419": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "イエロー"
