@@ -73,15 +73,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜ピエニウニパン / いちごピエニウニパン\nhttps://i-bloom.shop/products/pieniuni-bread?variant=51958101049619",
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: 2024 年間人気ランキング\nhttps://i-bloom.shop/collections/2024_ranking",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: ねこの日コレクション\nhttps://i-bloom.shop/collections/cat-collection",
-    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
-    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "bd26ff569198468934f8b673a061bb307188b703c40ab2ade112df5f88f7add0",
