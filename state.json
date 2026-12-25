@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-25T10:54:18.668452+00:00",
+  "catalog_checked_at": "2026-12-25T17:26:40.259972+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -73,11 +73,19 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜ピエニウニパン / いちごピエニウニパン\nhttps://i-bloom.shop/products/pieniuni-bread?variant=51958101049619",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 2024 年間人気ランキング\nhttps://i-bloom.shop/collections/2024_ranking",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: ねこの日コレクション\nhttps://i-bloom.shop/collections/cat-collection",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "bd26ff569198468934f8b673a061bb307188b703c40ab2ade112df5f88f7add0",
-      "text": "bc4748998596360df364368cc378f0e155f7351122c914e0c0c6e49be4597b1e",
+      "text": "ea211caa41c1556c571649139cc6eb4307432bec9c54c17dcbe16ad362899cff",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -177,7 +185,7 @@
     },
     "https://i-bloom.shop/collections/2024_ranking": {
       "images": "715c11885365596a1d00b1dfc1638deb9b7b178840fdfe007a33be1ff41b14b2",
-      "text": "85cc67e753cbf8c4546657c81ceec138fb4d33b0e592fc2e492a3e6a641785d9",
+      "text": "bf8402cd1215a42576146c7f56cf8efb06f879b128912f6586188824fd552467",
       "title": "コレクション: 2024 年間人気ランキング"
     },
     "https://i-bloom.shop/collections/2025-%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E5%95%86%E5%93%81%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0": {
@@ -222,7 +230,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "1abaf32c0206856f9304873948b555f549b3374630368bbc4b95bf06c6eaa323",
-      "text": "ccbcd8e785d03fe5fc82b2acbf0e10ecb17faf8b05616c1fd8740a8ed7b401c4",
+      "text": "da7f74ee1e0fabd13907fc9cc6f980000b742f237479135f7ded4dd71161b829",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -257,7 +265,7 @@
     },
     "https://i-bloom.shop/collections/cat-collection": {
       "images": "90faf3a50fc5e76ec91ded5458d0d724bac5fec47062dd9e461eb0caae970f2a",
-      "text": "33dbe915aea92e5559f6be9f5b71dc82c949403c06ebb4eddd12594587578548",
+      "text": "72ae90658ac08471ec43b13c56eecf540f8be7f78cdfb8682b6762c08da6dff5",
       "title": "コレクション: ねこの日コレクション"
     },
     "https://i-bloom.shop/collections/cats_collection": {
@@ -267,7 +275,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "4334e109365b131acf868659a4291acfc2d410bc2cce5475ae463d05ee55be11",
+      "text": "f48aa95ff950092ce29dcaf0a108860bd5b18aa18564054349e8d54dbc380d07",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -587,7 +595,7 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "23f8b2aa4ed1c014513e6683764a059e5543cd87f5a60e94a95aa727a63f2a77",
-      "text": "80613c055f59cdd063344432805ece43dda062385ff8c22545618741e71a99be",
+      "text": "a939dd9f2306e673b6b096609effdd3e0506834113d397defbac3aee13355cb3",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -922,7 +930,7 @@
           "title": "こんがりピエニウニパン"
         },
         "51958101049619": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1958",
           "title": "いちごピエニウニパン"
