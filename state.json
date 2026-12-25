@@ -68,12 +68,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "売り切れ｜ふっくらおにぎり / 天むすおにぎり\nhttps://i-bloom.shop/products/fukkura-onigiri-3?variant=49970674762003",
-    "本文を更新｜\nhttps://i-bloom.shop/",
-    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c732d875a6b5eff9876449941ab9a664eef31c3dffb55b5549fa3548633477e2",
