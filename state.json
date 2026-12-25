@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-24T23:41:38.090655+00:00",
+  "catalog_checked_at": "2026-12-25T03:23:35.782004+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -68,11 +68,16 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜ふっくらおにぎり / 天むすおにぎり\nhttps://i-bloom.shop/products/fukkura-onigiri-3?variant=49970674762003",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "c732d875a6b5eff9876449941ab9a664eef31c3dffb55b5549fa3548633477e2",
-      "text": "4b46a03978a61d320862d0592f5ad1237f00bb2177053f1c97ae25e504431d5a",
+      "text": "6158992ee8f6bebeb991ef6c16cd404fd237591badfc61470a27c92289467ae1",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -217,7 +222,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "8ce071af58854c71c73ffa18a77d2e1a1cebbf6f745fb602d65563e7e8b8a279",
-      "text": "5db6935aed56ab73b2cabc464578012d8b22e901c2e7c495d16f75ea642c3834",
+      "text": "6d9f558800f230506eddf541b5713c90c5f7c2b32e285622d54ac9ba48cf96b8",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -572,7 +577,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "d61370c6b09776054bf746a4486e529e97667dfed7248c3ecea4765b860e7ca2",
-      "text": "bb46911447fee64484e7622fe2178a0f63093a809ab0b159920818e1a1f33717",
+      "text": "a23effa3e0079ac5e5e0ea59a33d38ba905efbc6ce5679b95864ef3f5e68ad74",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -7687,7 +7692,7 @@
           "title": "桜でんぶおにぎり"
         },
         "49970674762003": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1100",
           "title": "天むすおにぎり"
