@@ -76,15 +76,7 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [
-    "本文を更新｜コレクション: モンスター・恐竜特集\nhttps://i-bloom.shop/collections/monster",
-    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
-    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
-    "本文を更新｜コレクション: 春満開！サクラコレクション\nhttps://i-bloom.shop/collections/spring-color",
-    "本文を更新｜コレクション: サプライズエッグ★コレクション\nhttps://i-bloom.shop/collections/surprise-egg-collection",
-    "本文を更新｜コレクション: iBLOOMキャラクターコレクション\nhttps://i-bloom.shop/collections/thankyou_collection",
-    "本文を更新｜2025 年間ランキング\nhttps://i-bloom.shop/pages/2025ranking"
-  ],
+  "outbox": [],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "a79281e5b0e9c04629a4eb76b0e6986aa5f6d401446a4b8bdec4217af00cdf00",
