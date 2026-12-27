@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-27T02:11:21.265082+00:00",
+  "catalog_checked_at": "2026-12-27T08:47:46.701421+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -76,11 +76,27 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜ハラジュクモンスター デゴラ / デゴラ ピンク\nhttps://i-bloom.shop/products/harajuku-monster-degora?variant=54728933179667",
+    "売り切れ｜【ブラインド】マシュロスクイーズ ミケパンフレンズ / 単品（1個）\nhttps://i-bloom.shop/products/mikepan-friends?variant=68652121063699",
+    "売り切れ｜［サプライズエッグ］はむたま / 単品（1個）\nhttps://i-bloom.shop/products/baby-hamster-surprise-egg-2?variant=68015453077779",
+    "売り切れ｜ふっくらおにぎり / 天むすおにぎり\nhttps://i-bloom.shop/products/fukkura-onigiri-3?variant=49970674762003",
+    "売り切れ｜【ブラインド】【国内限定】バーバパパ マシュロマシュマロ / Default Title\nhttps://i-bloom.shop/products/barbapapa-mashlo-marshmallow?variant=48411479671059",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 2024 年間人気ランキング\nhttps://i-bloom.shop/collections/2024_ranking",
+    "本文を更新｜コレクション: 第5回アイブルームキャラクターズ総選挙！\nhttps://i-bloom.shop/collections/2025_character_election",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: 一緒におでかけ！ボールチェーンつき特集\nhttps://i-bloom.shop/collections/ball-chain_collection",
+    "本文を更新｜コレクション: モンスター・恐竜特集\nhttps://i-bloom.shop/collections/monster",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: 春満開！サクラコレクション\nhttps://i-bloom.shop/collections/spring-color",
+    "本文を更新｜コレクション: iBLOOMキャラクターコレクション\nhttps://i-bloom.shop/collections/thankyou_collection"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "a79281e5b0e9c04629a4eb76b0e6986aa5f6d401446a4b8bdec4217af00cdf00",
-      "text": "8a2aedc22df64ffdf11f4168befd4f41ce4728e800f16e05a8a940efcdd153d2",
+      "text": "a05ce5c92afdb549d60896789a624c554c920fc6bf8b08567b218a61883ea5cb",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -180,7 +196,7 @@
     },
     "https://i-bloom.shop/collections/2024_ranking": {
       "images": "715c11885365596a1d00b1dfc1638deb9b7b178840fdfe007a33be1ff41b14b2",
-      "text": "f12a22d16ed89a4031dd36273b760433068e760af7aa00e23cff7670d0085407",
+      "text": "bf8402cd1215a42576146c7f56cf8efb06f879b128912f6586188824fd552467",
       "title": "コレクション: 2024 年間人気ランキング"
     },
     "https://i-bloom.shop/collections/2025-%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E5%95%86%E5%93%81%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0": {
@@ -195,7 +211,7 @@
     },
     "https://i-bloom.shop/collections/2025_character_election": {
       "images": "0aef22e0998735ea80a5b0ba7b0a820476031a7552788c0efd32fa231ae16933",
-      "text": "ab97184364c8573d3b8c95cfba54164a0204a89b0a40a401f872c5abcfd68a5d",
+      "text": "42cd09cd8f4d57794a342854b014ce9b437dcfa4fc1e758e9fbe0123d0a5f46d",
       "title": "コレクション: 第5回アイブルームキャラクターズ総選挙！"
     },
     "https://i-bloom.shop/collections/2026_newyear_collection": {
@@ -225,12 +241,12 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "4931f38cf01bd683f53a320dc4ebc7ab2146339c85792da599144bb703ec427d",
-      "text": "298c9ffa232f8c7d85f9b710661bc72c50d70c37cfd6ade7cdcbd99d7d41caff",
+      "text": "5433ad3ebe993baa2ddc71ea61fcbe1ec970fdc746b7d95bb37203f76dcbf410",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
       "images": "904bfa5a57dfe9742cab81445a327f44ebed3f12a697b27e6a288b2bbec488eb",
-      "text": "dcd6d296332e0e56c18489fa5a652e721f7616e2e84279d13f6f2f6467139317",
+      "text": "e7c3910d1eeb67f58c88025f7dee393cc8ff4791a139524a34b3fe3eb59bd11d",
       "title": "コレクション: 一緒におでかけ！ボールチェーンつき特集"
     },
     "https://i-bloom.shop/collections/big-squishy": {
@@ -550,7 +566,7 @@
     },
     "https://i-bloom.shop/collections/monster": {
       "images": "3bf3f5e7c5f3de39f26f65fe7f8d7e2d4574c28e87895d745b2c43ff64e12703",
-      "text": "a49cde37a5b28de589c386d3b0712a2545fb5d510596bbb07e3ca11756666450",
+      "text": "25e7eac0b6d501d99da333235e953bb5225c8fb5eb1e12c8c36d2f2c79deb7ef",
       "title": "コレクション: モンスター・恐竜特集"
     },
     "https://i-bloom.shop/collections/narikiri-collection": {
@@ -580,7 +596,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "d61370c6b09776054bf746a4486e529e97667dfed7248c3ecea4765b860e7ca2",
-      "text": "896c65ca54654cd07e598e5fa35892bae1c699626f088869189e1a3818647643",
+      "text": "5c5afc1f6e71ef76a2eb02c027e875d1300f39c4b41bb0c7b1e3436ba973beef",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -590,12 +606,12 @@
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "48aa55c757e5c59e125ed6bd6402c3ee048f2a5e4fae6154ab3a21840d78a0fd",
-      "text": "08de8921392127e68d59db906856ad9a9de96f388cc10e3f682b181173ac184b",
+      "text": "8edc5cff54e021d0974c4abd0748c2a6319b84058e8da7aced08f83d1a177bf7",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
       "images": "bd95057d5f1efb2ab01c886bcada885429a5ae8c5e1c32db758a0823c2c9edb8",
-      "text": "79c54e7604e93de9e9aa722ee68e8cd026f331f915c72734330b79bf8024672d",
+      "text": "89c46d914f1b22f719b096559853f6ae537763c6ea2b400bf45dd88a40e853fa",
       "title": "コレクション: 春満開！サクラコレクション"
     },
     "https://i-bloom.shop/collections/surprise-egg-collection": {
@@ -605,7 +621,7 @@
     },
     "https://i-bloom.shop/collections/thankyou_collection": {
       "images": "c8649c2240ae321ab2b76d4bba73d99a79e843488a022ceb0a6f7055f5765bfc",
-      "text": "090083ced4bac5b7da53158c89faae950a2d28132a625cda26378a163f03c6ed",
+      "text": "0c14d41b235908aedaef0ce124b1853aa2f72bf955a01ad325767adc8b90e8ac",
       "title": "コレクション: iBLOOMキャラクターコレクション"
     },
     "https://i-bloom.shop/collections/valentine-collection": {
@@ -5929,7 +5945,7 @@
       "url": "https://i-bloom.shop/products/barbapapa-mashlo-marshmallow",
       "variants": {
         "48411479671059": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "748",
           "title": "Default Title"
@@ -6487,7 +6503,7 @@
           "title": "デゴラ パン"
         },
         "54728933179667": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1848",
           "title": "デゴラ ピンク"
@@ -6735,7 +6751,7 @@
       "url": "https://i-bloom.shop/products/mikepan-friends",
       "variants": {
         "68652121063699": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1078",
           "title": "単品（1個）"
@@ -7521,7 +7537,7 @@
       "url": "https://i-bloom.shop/products/baby-hamster-surprise-egg-2",
       "variants": {
         "68015453077779": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "770",
           "title": "単品（1個）"
@@ -7695,7 +7711,7 @@
           "title": "桜でんぶおにぎり"
         },
         "49970674762003": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1100",
           "title": "天むすおにぎり"
