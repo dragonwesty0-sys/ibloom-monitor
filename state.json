@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-28T03:23:46.818409+00:00",
+  "catalog_checked_at": "2026-12-28T11:59:22.467796+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -76,11 +76,24 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "アイブルームキャラクターズカレンダー2027｜商品画像を更新\nhttps://i-bloom.shop/products/ibloom-characters-calendar-2027",
+    "売り切れ｜【ブラインド】マシュロスクイーズ ミケパンフレンズ / 単品（1個）\nhttps://i-bloom.shop/products/mikepan-friends?variant=68652121063699",
+    "Dr.STONE マシュマロほっぺ ムームードール｜商品画像を更新\nhttps://i-bloom.shop/products/drstone",
+    "売り切れ｜メロンパン　クイーン / Default Title\nhttps://i-bloom.shop/products/melon-bread-queen?variant=53846464954643",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 10月新商品&再入荷 第1弾こちら★\nhttps://i-bloom.shop/collections/2026october-01",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文・画像を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: パン マルシェ\nhttps://i-bloom.shop/collections/bread_collection",
+    "本文を更新｜コレクション: パン マルシェ vol.2\nhttps://i-bloom.shop/collections/bread_collection2",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "d488699e3aceda351cd41cc56a55e1bf7a61a23465baf146a7e7c77af033b897",
-      "text": "d9f42d55f9bc32a0d20c78217d569c20fdee26dd48b277d3e4c2118caa82f143",
+      "images": "4549800d769155850f5fb639b472be0efb292a9ca22161063fe6d0dc3139f95d",
+      "text": "29ba87a52f6bef08bb38982f3f99c75c900c030c148a81bc46dbd1cd6f89c3d3",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -205,12 +218,12 @@
     },
     "https://i-bloom.shop/collections/2026october-01": {
       "images": "e1d4ca8c6da4ba8df5bba32cd496d38832b2f714f2a974f29ab61d242fa951a7",
-      "text": "cbb1db2aa2c15f4dbbe93e8a62edf57a6411f6048c2bdea745a9b565785d26ec",
+      "text": "1b1b1fd07acf0583ad5df068e89c028e3cd975260e6791b36686fe73cb79ef7f",
       "title": "コレクション: 10月新商品&再入荷 第1弾こちら★"
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "ebde31ea9ca7c3c1cad1176b6455fabd0a2a5c2f86d0da858ee81211698d5436",
+      "text": "bd408ae0223e8d5d1a54408b459d51adc067a130bbaf096611be8de2a17d2a60",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -225,7 +238,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "395b499dc5980dbcbc7e4cc946ba252c3b65be667a6869f213b4078d65c28d92",
-      "text": "14ebf831dbda26835aa14253220cf1791e365052670d6609917b6832e36ce30b",
+      "text": "fe72f84222d73dccdb94e086cc269c1a1959d65e269b8e504112caa3def2944c",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -234,18 +247,18 @@
       "title": "コレクション: 一緒におでかけ！ボールチェーンつき特集"
     },
     "https://i-bloom.shop/collections/big-squishy": {
-      "images": "f3e5675652771919e08f7d5116675cfd5ff52dbce71cc303efd00168a1b64d3f",
-      "text": "955ddd8f0a9131075231414881f7ad38d6f9f599b3bcdf3c31d12585a799e3c8",
+      "images": "6f00be061629b929e081233737ca9d40ba62d9f8832c0993dab14710527c082b",
+      "text": "92a76ab3e9e5a2fc0cabba00dc034126992c13551bcc4910582bcb45fbb8eb9b",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
       "images": "9f6acd86866f960afe3cbc3677d2e1cb4513ae5096c5d7056131a99c9ed9fd9a",
-      "text": "5baf9642963286fa878c24cd64ca0f1bb465c774acdc0251a2df76f5b2d26eeb",
+      "text": "bc3dac7c0ec55e27bf2c1491c7096536fa9418af3a7027430ca6b7e1d8fe0947",
       "title": "コレクション: パン マルシェ"
     },
     "https://i-bloom.shop/collections/bread_collection2": {
       "images": "33e6c001c7b46d5d1327b5f9dc53584540e86d4052d84b0dfe3b92824d4cf742",
-      "text": "162829fb5cbbfa9e9a1eb7919277375e2a26537855bf95e81c3bc60bfba83247",
+      "text": "94dcbb7cc894548cf813d6c8a73e34305988f2452c7828c3a1ffc77c4327dfdc",
       "title": "コレクション: パン マルシェ vol.2"
     },
     "https://i-bloom.shop/collections/capsuletoy": {
@@ -589,8 +602,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "3a1ade11cb4dabdf39e7ca05ead446e80d9333bbc9ad4534d2082fe0f50eba2c",
-      "text": "03927613a90cda887a5f41388d18981019747907091a7ca36932bd939e2f1a4d",
+      "images": "a07a3188acbb2db77494e9363b0274a65030dc7b3fefa9eec31b00d0be613706",
+      "text": "3af89c0550d5390637eda9e997ad796ea1f00fcd2275612a2ba580cfb6c181c1",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2359,7 +2372,7 @@
       "url": "https://i-bloom.shop/products/melon-bread-queen",
       "variants": {
         "53846464954643": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "6600",
           "title": "Default Title"
@@ -3461,7 +3474,7 @@
       }
     },
     "10464790905107": {
-      "images": "4d03d24fd4a4684b098e495958146c71477bfc3bad61f011690676513683d353",
+      "images": "5140da8c3debf798bacb48b7626dd669d52262062c58c466f43bc3ef72f78963",
       "text": "3e97b8ffa766f0ed4839da3cc54e18a820b765203981d65fcb4671ced91c318a",
       "title": "Dr.STONE マシュマロほっぺ ムームードール",
       "url": "https://i-bloom.shop/products/drstone",
@@ -3935,7 +3948,7 @@
       }
     },
     "15602115641619": {
-      "images": "bba8831aa30599c526033607dcb24eeec5b338e2dda3430cee07f239c1f2599b",
+      "images": "546a797816ccc20cef792886bdc0aca97e63db65d2573f069dca78f2539df4d9",
       "text": "f63f7c4546c4efde1fc9fcdce4bbcb2ced8a5fb5768ef6d8bbe410b6e5a6601f",
       "title": "アイブルームキャラクターズカレンダー2027",
       "url": "https://i-bloom.shop/products/ibloom-characters-calendar-2027",
@@ -6749,7 +6762,7 @@
       "url": "https://i-bloom.shop/products/mikepan-friends",
       "variants": {
         "68652121063699": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "1078",
           "title": "単品（1個）"
