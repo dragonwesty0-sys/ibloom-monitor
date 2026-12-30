@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-30T08:14:53.933993+00:00",
+  "catalog_checked_at": "2026-12-30T16:11:44.289437+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -76,11 +76,20 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "再入荷｜上の空怪獣ボー マシュロスクイーズ / ゆめかわ\nhttps://i-bloom.shop/products/uwanosorakajiu-bou?variant=53846465315091",
+    "本文・画像を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 1,001円〜2,000円\nhttps://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: キャラクター＆動物\nhttps://i-bloom.shop/collections/chara-animals",
+    "本文を更新｜コレクション: コラボ商品\nhttps://i-bloom.shop/collections/collab",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文・画像を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
-      "images": "56fd1387673d8864c4c702b2cc23670f0f48babc18fe7f953cbbd4f5dad4e617",
-      "text": "539415b2605d38023a02130885ecdcb7f1a1128de6bdbaee9491349cbf56c742",
+      "images": "f7d8026019ad7a9ff978c0481325d8925f7ce151c882faf35b65c7206ff4f1f1",
+      "text": "daf01f11ee41904550f71cf2d6fa4eab814def4a56492c0b1f2f92e1e3303344",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -170,7 +179,7 @@
     },
     "https://i-bloom.shop/collections/1-001%E5%86%86-2-000%E5%86%86": {
       "images": "5383a9a81b59f95b1b31e962a4eb80920720f33143698c4b82697294a5dd9aa8",
-      "text": "0158eef0cc6c88caa44f0c1c0f2fec4c9358cb3f02b4caec4cef511fe12ca199",
+      "text": "3270b0176170c77f306237c18c8b14c705786bfc8652714b3cd71ed921d68146",
       "title": "コレクション: 1,001円〜2,000円"
     },
     "https://i-bloom.shop/collections/2-001%E5%86%86-3-000%E5%86%86": {
@@ -225,7 +234,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "c09b5228ddbe7cbbce92442facd2d47d25dd73d0b4403df28a2b2bf2eb6db52a",
-      "text": "b3fe6db3b90f8513ddc744453c2ffa177028ea428b68acbbc4516113ff3eb67c",
+      "text": "b34a4b23ab4d68215deab39bf0648617d8e73c4b2428c33b66d9d1d81d3e9b4a",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -270,7 +279,7 @@
     },
     "https://i-bloom.shop/collections/chara-animals": {
       "images": "bb557be2a955133bfe944ee2d49f2ac797f176a5e7c12e0a1b3f893c1ef72cf9",
-      "text": "e43ebee598edbaac8cfb8eef429ee9eebb35e3930f3031fed65c11de837c4641",
+      "text": "85c982b370efd6d14236c3f306e646da7bf6391fdcd32c22b3d504105089b4c9",
       "title": "コレクション: キャラクター＆動物"
     },
     "https://i-bloom.shop/collections/chara_sweets": {
@@ -485,7 +494,7 @@
     },
     "https://i-bloom.shop/collections/collab": {
       "images": "a8235aeceed8d4b5ff24f38ce0a723050b4451a1cd0d0b71e9237f8f8aea25ee",
-      "text": "fb52a1bd727cbae8683e7ecbbe70a0c8dfb266286f0b3981d28afae0d9a19b8e",
+      "text": "6c6b459438911db4eb688c052923e9ca8995cb3b0bc9db32ddfef68accf9c56b",
       "title": "コレクション: コラボ商品"
     },
     "https://i-bloom.shop/collections/diner_collections": {
@@ -580,7 +589,7 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "a0ec7f919718a3b935b167b5953aca909dbebb0c602c554a3874cc0506449441",
-      "text": "279c83852ba642a02e2cc9db7040cc7bced66bf929f70509f01789fde3dee360",
+      "text": "42a07e6d73877b50600af070056e3a7364bd91e0f9d294e885151c07fa83c69f",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
@@ -589,8 +598,8 @@
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
-      "images": "1df20e384b12ca9374735530a9ae0b1f0d6ed6c4d2042c1365cf5cda636d28d7",
-      "text": "0adb1afd2fe7edbb1a334fec5e7ee6d627a7011f71955de08d8ef68d1a4b57ad",
+      "images": "a106a18c63c2a7dfdea916bda08cfcc7559a204ea33853b2876a446a60198518",
+      "text": "f610e4e709981f06932fbbfb37ddf092ab9aaa130e8fd314dcc9b436ebd2bf82",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
@@ -2465,7 +2474,7 @@
           "title": "白"
         },
         "53846465315091": {
-          "available": false,
+          "available": true,
           "compare_at_price": null,
           "price": "1430",
           "title": "ゆめかわ"
