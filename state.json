@@ -1,5 +1,5 @@
 {
-  "catalog_checked_at": "2026-12-30T22:04:42.017451+00:00",
+  "catalog_checked_at": "2026-12-31T02:31:03.700804+00:00",
   "initial_pages": [
     "https://i-bloom.shop/collections/character-uu",
     "https://i-bloom.shop/collections/character-wc",
@@ -76,11 +76,25 @@
       "DgW52RitBn_"
     ]
   },
-  "outbox": [],
+  "outbox": [
+    "売り切れ｜アイラブピーチ キング / Default Title\nhttps://i-bloom.shop/products/i-love-peach-king-2?variant=49728046072083",
+    "売り切れ｜ビッグハンバーガータワー / Default Title\nhttps://i-bloom.shop/products/big-burger-tower?variant=49586154635539",
+    "本文を更新｜\nhttps://i-bloom.shop/",
+    "本文を更新｜コレクション: 3,001円〜\nhttps://i-bloom.shop/collections/3-001%E5%86%86",
+    "本文を更新｜コレクション: すべての商品\nhttps://i-bloom.shop/collections/all-items",
+    "本文を更新｜コレクション: Big Squishy\nhttps://i-bloom.shop/collections/big-squishy",
+    "本文を更新｜コレクション: ダイナーコレクション\nhttps://i-bloom.shop/collections/diner_collections",
+    "本文を更新｜コレクション: フルーツコレクション\nhttps://i-bloom.shop/collections/fruitscollection",
+    "本文を更新｜コレクション: 新商品\nhttps://i-bloom.shop/collections/new-items",
+    "本文を更新｜コレクション: 先週の人気ランキング\nhttps://i-bloom.shop/collections/r-anking",
+    "本文を更新｜コレクション: リアルフード\nhttps://i-bloom.shop/collections/real-food",
+    "本文を更新｜コレクション: 再入荷\nhttps://i-bloom.shop/collections/restocked",
+    "本文を更新｜コレクション: 春満開！サクラコレクション\nhttps://i-bloom.shop/collections/spring-color"
+  ],
   "pages": {
     "https://i-bloom.shop/": {
       "images": "f7d8026019ad7a9ff978c0481325d8925f7ce151c882faf35b65c7206ff4f1f1",
-      "text": "daf01f11ee41904550f71cf2d6fa4eab814def4a56492c0b1f2f92e1e3303344",
+      "text": "885447cadb49978c147804ceed59439cc8501cd8f3d828d66fad8de9a30847f1",
       "title": ""
     },
     "https://i-bloom.shop/blogs/%E6%AF%8E%E6%9C%88%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%9F%E3%83%8B%E3%81%B2%E3%81%9F%E3%81%97%E3%83%91%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88": {
@@ -210,7 +224,7 @@
     },
     "https://i-bloom.shop/collections/3-001%E5%86%86": {
       "images": "77bb49172bbd710460d990fba464ef1ad558d91879bde2d59dedd0b3ed6d85ee",
-      "text": "d9735a3a9c46b13c207a633bdebcfab7788cc9b32f11ff44948b1468a8840055",
+      "text": "36d96ac20400938c3c02ca994ae2af462db1614daa0a7c9ae1e4d5ce5122206d",
       "title": "コレクション: 3,001円〜"
     },
     "https://i-bloom.shop/collections/500%E5%86%86": {
@@ -225,7 +239,7 @@
     },
     "https://i-bloom.shop/collections/all-items": {
       "images": "c09b5228ddbe7cbbce92442facd2d47d25dd73d0b4403df28a2b2bf2eb6db52a",
-      "text": "b34a4b23ab4d68215deab39bf0648617d8e73c4b2428c33b66d9d1d81d3e9b4a",
+      "text": "00b20a03c4267f95771cc8bf90434bee09165f37a4fc79982dd59fcb87fcfa07",
       "title": "コレクション: すべての商品"
     },
     "https://i-bloom.shop/collections/ball-chain_collection": {
@@ -235,7 +249,7 @@
     },
     "https://i-bloom.shop/collections/big-squishy": {
       "images": "6f00be061629b929e081233737ca9d40ba62d9f8832c0993dab14710527c082b",
-      "text": "d1023237037fc78cfb6c6f341e8a5c5af4a5e13f6697464d16b794c8a8e15d32",
+      "text": "024a866cd1d498db3f6dcb3d70749b9b42931f4e44214906732cb3bf2a19c2eb",
       "title": "コレクション: Big Squishy"
     },
     "https://i-bloom.shop/collections/bread_collection": {
@@ -490,12 +504,12 @@
     },
     "https://i-bloom.shop/collections/diner_collections": {
       "images": "00a5266a6def3de47032414ca027bb20434df31cb75b6d25e6d4dafcc13671c5",
-      "text": "737c152fbc651e432a5145410a938fa8197332692479890179211c1ed76addaf",
+      "text": "4fee722f8e3c71bebbac60e2171fb87a7fa72636f5d9831eab480743ac233136",
       "title": "コレクション: ダイナーコレクション"
     },
     "https://i-bloom.shop/collections/fruitscollection": {
       "images": "251f9950eef4fdedc1d3daa2c85d8ff090f8d17e1f01c4479111e46c9359575e",
-      "text": "99410c52ad39640978d09bc6624c9280e411b27311973eb2192038d1a0b7ce2e",
+      "text": "824dd78b3abd591e2d020f0ed6c408c4e0c808f07a17ca40c38b27b063c50412",
       "title": "コレクション: フルーツコレクション"
     },
     "https://i-bloom.shop/collections/halloween_collection": {
@@ -560,7 +574,7 @@
     },
     "https://i-bloom.shop/collections/new-items": {
       "images": "59e3618650444d3c571f3f0a48bbb6a56334ecf6e6c64bdfc177f0af042e7a08",
-      "text": "5c80c34ce5d3468703d673ba4a1dac432d829f5246771d094bd61223bc519768",
+      "text": "c30645610cf572fc01ae9314c16c1d4c788596f8b51e2b415d9a86b3e4610b02",
       "title": "コレクション: 新商品"
     },
     "https://i-bloom.shop/collections/other-goods": {
@@ -580,22 +594,22 @@
     },
     "https://i-bloom.shop/collections/r-anking": {
       "images": "a0ec7f919718a3b935b167b5953aca909dbebb0c602c554a3874cc0506449441",
-      "text": "42a07e6d73877b50600af070056e3a7364bd91e0f9d294e885151c07fa83c69f",
+      "text": "038437764d5b47b0b771acaa7feeee2d928724d2018e0f5fe648da374aa78970",
       "title": "コレクション: 先週の人気ランキング"
     },
     "https://i-bloom.shop/collections/real-food": {
       "images": "6bc44067e4568677ad515eab96299c6930d7a6bfa51d6e8152eca38a87d8c972",
-      "text": "c7a50f7212806a03029121572d2858fd301c3a1d0633ca8618aef28cc3e5f311",
+      "text": "577c2c4f1cc61d17fa8228a4da75aa2accfb9beef38b3b3b02ed8c6ed6dc4b5c",
       "title": "コレクション: リアルフード"
     },
     "https://i-bloom.shop/collections/restocked": {
       "images": "a106a18c63c2a7dfdea916bda08cfcc7559a204ea33853b2876a446a60198518",
-      "text": "f610e4e709981f06932fbbfb37ddf092ab9aaa130e8fd314dcc9b436ebd2bf82",
+      "text": "77cf66e7800b91acfdb0af946a78e9fb8ce44fa8980ca6c907cc8ac9c7f846ad",
       "title": "コレクション: 再入荷"
     },
     "https://i-bloom.shop/collections/spring-color": {
       "images": "bd95057d5f1efb2ab01c886bcada885429a5ae8c5e1c32db758a0823c2c9edb8",
-      "text": "89c46d914f1b22f719b096559853f6ae537763c6ea2b400bf45dd88a40e853fa",
+      "text": "ad14604eaeb74f5f3eba5d9b07f65f8dab796a66918ae533a14f5fdbdd492669",
       "title": "コレクション: 春満開！サクラコレクション"
     },
     "https://i-bloom.shop/collections/surprise-egg-collection": {
@@ -6783,7 +6797,7 @@
       "url": "https://i-bloom.shop/products/big-burger-tower",
       "variants": {
         "49586154635539": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "3850",
           "title": "Default Title"
@@ -6929,7 +6943,7 @@
       "url": "https://i-bloom.shop/products/i-love-peach-king-2",
       "variants": {
         "49728046072083": {
-          "available": true,
+          "available": false,
           "compare_at_price": null,
           "price": "11000",
           "title": "Default Title"
